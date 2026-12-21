@@ -1,0 +1,82 @@
+
+##### NGRIP_d18O_and_dust_5cm.xls: 3 sheet(s)
+
+--- sheet 'Description': 43 rows x 1 columns
+                                          0
+0   NGRIP d18O and dust records in 5 cm ...
+1            Version: 25th of February 2017
+2                                       NaN
+3            MAIN REFERENCES WATER ISOTOPES
+4   NGRIP members: High-resolution recor...
+5   Gkinis, V., Simonsen, S. B., Buchard...
+6                                       NaN
+7               MAIN REFERENCE DUST PROFILE
+8   Ruth, U., Wagenbach, D., Steffensen,...
+9                                       NaN
+10             GICC05 TIME SCALE REFERENCES
+11  The GICC05 chronology extends to 60....
+12   - Main Holocene part: Vinther et al...
+13   - Late glacial / Early Holocene par...
+
+--- sheet 'NGRIP-1 d18O': 34366 rows x 4 columns
+                    0                   1                 2                3
+0   NGRIP-1 depth (m)  Delta O18 (permil)  GICC05 age (b2k)  GICC05 MCE (yr)
+1                9.85              -35.52             26.75                1
+2               9.875              -36.62            26.875                1
+3                 9.9              -37.21                27                1
+4               9.925              -37.41           27.0625                1
+5                9.95              -37.12            27.125                1
+6               9.975              -36.52           27.1875                1
+7                  10              -36.03             27.25                1
+8              10.025              -35.51           27.3125                1
+9               10.05              -35.18            27.375                1
+10             10.075              -35.29           27.4375                1
+11               10.1              -35.61              27.5                1
+12             10.125              -36.37           27.5625                1
+13              10.15              -37.35            27.625                1
+
+--- sheet 'NGRIP-2 d18O and Dust': 21593 rows x 5 columns
+                    0                   1                   2                    3                4
+0   NGRIP-2 depth (m)  Delta O18 (permil)  Dust count (ml^-1)  GICC05 age (yr b2k)  GICC05 MCE (yr)
+1             1346.45              -34.47                 NaN          9527.333333               73
+2              1346.5              -34.77                 NaN          9527.888889               73
+3             1346.55              -35.14                 NaN                 9529               73
+4              1346.6              -35.18                 NaN          9529.555556               73
+5             1346.65              -35.41                 NaN          9530.142857        73.142857
+6              1346.7              -35.74                 NaN          9530.857143        73.857143
+7             1346.75              -35.37                 NaN               9531.5               74
+8              1346.8              -34.64                 NaN          9532.166667               74
+9             1346.85              -33.61                 NaN                 9533               74
+10             1346.9               -33.5                 NaN          9533.714286               74
+11            1346.95              -34.65                 NaN          9534.333333               74
+12               1347              -34.98                 NaN          9534.888889               74
+13            1347.05              -34.99                 NaN          9535.666667               74
+
+##### Rasmussen_et_al_2014_QSR_Table_2.xlsx: 3 sheet(s)
+
+--- sheet 'Sheet1': 139 rows x 6 columns
+                                          0    1    2    3    4    5
+0   The refined and extended INTIMATE ev...  NaN  NaN  NaN  NaN  NaN
+1                                       NaN  NaN  NaN  NaN  NaN  NaN
+2                                 REFERENCE  NaN  NaN  NaN  NaN  NaN
+3   Rasmussen, S.O., Bigler, M., Blockle...  NaN  NaN  NaN  NaN  NaN
+4   Johnsen, S., Fischer, H., Gkinis, V....  NaN  NaN  NaN  NaN  NaN
+5   Steffensen, J., Svensson, A., Vallel...  NaN  NaN  NaN  NaN  NaN
+6   A stratigraphic framework for abrupt...  NaN  NaN  NaN  NaN  NaN
+7   synchronized Greenland ice-core reco...  NaN  NaN  NaN  NaN  NaN
+8   Quaternary Science Reviews, 4th INTI...  NaN  NaN  NaN  NaN  NaN
+9                                       NaN  NaN  NaN  NaN  NaN  NaN
+10  The files contains the event ages an...  NaN  NaN  NaN  NaN  NaN
+11                    please see the paper.  NaN  NaN  NaN  NaN  NaN
+12                                      NaN  NaN  NaN  NaN  NaN  NaN
+13  In column 4, the notes refer to thes...  NaN  NaN  NaN  NaN  NaN
+
+--- sheet 'Sheet2': 0 rows x 0 columns
+Empty DataFrame
+Columns: []
+Index: []
+
+--- sheet 'Sheet3': 0 rows x 0 columns
+Empty DataFrame
+Columns: []
+Index: []

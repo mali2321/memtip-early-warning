@@ -1,0 +1,181 @@
+arm,truth,method,verdict,share
+base,stable,Rolling variance,Stability-loss warning,0.092
+base,stable,Rolling variance,Mixed mechanism,0.0
+base,stable,Rolling variance,Memory-driven change,0.0
+base,stable,Rolling variance,Stable,0.908
+base,stable,Rolling variance,Unidentifiable,0.0
+base,stable,Lag-1 autocorrelation,Stability-loss warning,0.072
+base,stable,Lag-1 autocorrelation,Mixed mechanism,0.0
+base,stable,Lag-1 autocorrelation,Memory-driven change,0.0
+base,stable,Lag-1 autocorrelation,Stable,0.928
+base,stable,Lag-1 autocorrelation,Unidentifiable,0.0
+base,stable,DFA exponent (Livina-Lenton),Stability-loss warning,0.072
+base,stable,DFA exponent (Livina-Lenton),Mixed mechanism,0.0
+base,stable,DFA exponent (Livina-Lenton),Memory-driven change,0.0
+base,stable,DFA exponent (Livina-Lenton),Stable,0.928
+base,stable,DFA exponent (Livina-Lenton),Unidentifiable,0.0
+base,stable,PS exponent (Prettyman),Stability-loss warning,0.04
+base,stable,PS exponent (Prettyman),Mixed mechanism,0.0
+base,stable,PS exponent (Prettyman),Memory-driven change,0.0
+base,stable,PS exponent (Prettyman),Stable,0.96
+base,stable,PS exponent (Prettyman),Unidentifiable,0.0
+base,stable,Morr-Boers OU red noise,Stability-loss warning,0.076
+base,stable,Morr-Boers OU red noise,Mixed mechanism,0.0
+base,stable,Morr-Boers OU red noise,Memory-driven change,0.0
+base,stable,Morr-Boers OU red noise,Stable,0.924
+base,stable,Morr-Boers OU red noise,Unidentifiable,0.0
+base,stable,Time-varying OU (lambda only),Stability-loss warning,0.04
+base,stable,Time-varying OU (lambda only),Mixed mechanism,0.0
+base,stable,Time-varying OU (lambda only),Memory-driven change,0.0
+base,stable,Time-varying OU (lambda only),Stable,0.96
+base,stable,Time-varying OU (lambda only),Unidentifiable,0.0
+base,stable,Time-varying fGn (H only),Stability-loss warning,0.008
+base,stable,Time-varying fGn (H only),Mixed mechanism,0.0
+base,stable,Time-varying fGn (H only),Memory-driven change,0.0
+base,stable,Time-varying fGn (H only),Stable,0.992
+base,stable,Time-varying fGn (H only),Unidentifiable,0.0
+base,stable,MemTip full (adaptive),Stability-loss warning,0.032
+base,stable,MemTip full (adaptive),Mixed mechanism,0.0
+base,stable,MemTip full (adaptive),Memory-driven change,0.008
+base,stable,MemTip full (adaptive),Stable,0.352
+base,stable,MemTip full (adaptive),Unidentifiable,0.608
+base,stable,MemTip full + noise,Stability-loss warning,0.02
+base,stable,MemTip full + noise,Mixed mechanism,0.0
+base,stable,MemTip full + noise,Memory-driven change,0.012
+base,stable,MemTip full + noise,Stable,0.524
+base,stable,MemTip full + noise,Unidentifiable,0.444
+memory,memory,Rolling variance,Stability-loss warning,0.348
+memory,memory,Rolling variance,Mixed mechanism,0.0
+memory,memory,Rolling variance,Memory-driven change,0.0
+memory,memory,Rolling variance,Stable,0.652
+memory,memory,Rolling variance,Unidentifiable,0.0
+memory,memory,Lag-1 autocorrelation,Stability-loss warning,0.048
+memory,memory,Lag-1 autocorrelation,Mixed mechanism,0.0
+memory,memory,Lag-1 autocorrelation,Memory-driven change,0.0
+memory,memory,Lag-1 autocorrelation,Stable,0.952
+memory,memory,Lag-1 autocorrelation,Unidentifiable,0.0
+memory,memory,DFA exponent (Livina-Lenton),Stability-loss warning,0.14
+memory,memory,DFA exponent (Livina-Lenton),Mixed mechanism,0.0
+memory,memory,DFA exponent (Livina-Lenton),Memory-driven change,0.0
+memory,memory,DFA exponent (Livina-Lenton),Stable,0.86
+memory,memory,DFA exponent (Livina-Lenton),Unidentifiable,0.0
+memory,memory,PS exponent (Prettyman),Stability-loss warning,0.06
+memory,memory,PS exponent (Prettyman),Mixed mechanism,0.0
+memory,memory,PS exponent (Prettyman),Memory-driven change,0.0
+memory,memory,PS exponent (Prettyman),Stable,0.94
+memory,memory,PS exponent (Prettyman),Unidentifiable,0.0
+memory,memory,Morr-Boers OU red noise,Stability-loss warning,0.26
+memory,memory,Morr-Boers OU red noise,Mixed mechanism,0.0
+memory,memory,Morr-Boers OU red noise,Memory-driven change,0.0
+memory,memory,Morr-Boers OU red noise,Stable,0.74
+memory,memory,Morr-Boers OU red noise,Unidentifiable,0.0
+memory,memory,Time-varying OU (lambda only),Stability-loss warning,0.02
+memory,memory,Time-varying OU (lambda only),Mixed mechanism,0.0
+memory,memory,Time-varying OU (lambda only),Memory-driven change,0.0
+memory,memory,Time-varying OU (lambda only),Stable,0.98
+memory,memory,Time-varying OU (lambda only),Unidentifiable,0.0
+memory,memory,Time-varying fGn (H only),Stability-loss warning,0.012
+memory,memory,Time-varying fGn (H only),Mixed mechanism,0.0
+memory,memory,Time-varying fGn (H only),Memory-driven change,0.0
+memory,memory,Time-varying fGn (H only),Stable,0.988
+memory,memory,Time-varying fGn (H only),Unidentifiable,0.0
+memory,memory,MemTip full (adaptive),Stability-loss warning,0.036
+memory,memory,MemTip full (adaptive),Mixed mechanism,0.004
+memory,memory,MemTip full (adaptive),Memory-driven change,0.008
+memory,memory,MemTip full (adaptive),Stable,0.304
+memory,memory,MemTip full (adaptive),Unidentifiable,0.648
+memory,memory,MemTip full + noise,Stability-loss warning,0.036
+memory,memory,MemTip full + noise,Mixed mechanism,0.0
+memory,memory,MemTip full + noise,Memory-driven change,0.0
+memory,memory,MemTip full + noise,Stable,0.452
+memory,memory,MemTip full + noise,Unidentifiable,0.512
+slowing,tipping,Rolling variance,Stability-loss warning,0.276
+slowing,tipping,Rolling variance,Mixed mechanism,0.0
+slowing,tipping,Rolling variance,Memory-driven change,0.0
+slowing,tipping,Rolling variance,Stable,0.724
+slowing,tipping,Rolling variance,Unidentifiable,0.0
+slowing,tipping,Lag-1 autocorrelation,Stability-loss warning,0.0
+slowing,tipping,Lag-1 autocorrelation,Mixed mechanism,0.0
+slowing,tipping,Lag-1 autocorrelation,Memory-driven change,0.0
+slowing,tipping,Lag-1 autocorrelation,Stable,1.0
+slowing,tipping,Lag-1 autocorrelation,Unidentifiable,0.0
+slowing,tipping,DFA exponent (Livina-Lenton),Stability-loss warning,0.144
+slowing,tipping,DFA exponent (Livina-Lenton),Mixed mechanism,0.0
+slowing,tipping,DFA exponent (Livina-Lenton),Memory-driven change,0.0
+slowing,tipping,DFA exponent (Livina-Lenton),Stable,0.856
+slowing,tipping,DFA exponent (Livina-Lenton),Unidentifiable,0.0
+slowing,tipping,PS exponent (Prettyman),Stability-loss warning,0.084
+slowing,tipping,PS exponent (Prettyman),Mixed mechanism,0.0
+slowing,tipping,PS exponent (Prettyman),Memory-driven change,0.0
+slowing,tipping,PS exponent (Prettyman),Stable,0.916
+slowing,tipping,PS exponent (Prettyman),Unidentifiable,0.0
+slowing,tipping,Morr-Boers OU red noise,Stability-loss warning,0.076
+slowing,tipping,Morr-Boers OU red noise,Mixed mechanism,0.0
+slowing,tipping,Morr-Boers OU red noise,Memory-driven change,0.0
+slowing,tipping,Morr-Boers OU red noise,Stable,0.924
+slowing,tipping,Morr-Boers OU red noise,Unidentifiable,0.0
+slowing,tipping,Time-varying OU (lambda only),Stability-loss warning,0.0
+slowing,tipping,Time-varying OU (lambda only),Mixed mechanism,0.0
+slowing,tipping,Time-varying OU (lambda only),Memory-driven change,0.0
+slowing,tipping,Time-varying OU (lambda only),Stable,1.0
+slowing,tipping,Time-varying OU (lambda only),Unidentifiable,0.0
+slowing,tipping,Time-varying fGn (H only),Stability-loss warning,0.004
+slowing,tipping,Time-varying fGn (H only),Mixed mechanism,0.0
+slowing,tipping,Time-varying fGn (H only),Memory-driven change,0.0
+slowing,tipping,Time-varying fGn (H only),Stable,0.996
+slowing,tipping,Time-varying fGn (H only),Unidentifiable,0.0
+slowing,tipping,MemTip full (adaptive),Stability-loss warning,0.016
+slowing,tipping,MemTip full (adaptive),Mixed mechanism,0.0
+slowing,tipping,MemTip full (adaptive),Memory-driven change,0.0
+slowing,tipping,MemTip full (adaptive),Stable,0.24
+slowing,tipping,MemTip full (adaptive),Unidentifiable,0.744
+slowing,tipping,MemTip full + noise,Stability-loss warning,0.012
+slowing,tipping,MemTip full + noise,Mixed mechanism,0.0
+slowing,tipping,MemTip full + noise,Memory-driven change,0.0
+slowing,tipping,MemTip full + noise,Stable,0.236
+slowing,tipping,MemTip full + noise,Unidentifiable,0.752
+both,tipping,Rolling variance,Stability-loss warning,0.548
+both,tipping,Rolling variance,Mixed mechanism,0.0
+both,tipping,Rolling variance,Memory-driven change,0.0
+both,tipping,Rolling variance,Stable,0.452
+both,tipping,Rolling variance,Unidentifiable,0.0
+both,tipping,Lag-1 autocorrelation,Stability-loss warning,0.0
+both,tipping,Lag-1 autocorrelation,Mixed mechanism,0.0
+both,tipping,Lag-1 autocorrelation,Memory-driven change,0.0
+both,tipping,Lag-1 autocorrelation,Stable,1.0
+both,tipping,Lag-1 autocorrelation,Unidentifiable,0.0
+both,tipping,DFA exponent (Livina-Lenton),Stability-loss warning,0.304
+both,tipping,DFA exponent (Livina-Lenton),Mixed mechanism,0.0
+both,tipping,DFA exponent (Livina-Lenton),Memory-driven change,0.0
+both,tipping,DFA exponent (Livina-Lenton),Stable,0.696
+both,tipping,DFA exponent (Livina-Lenton),Unidentifiable,0.0
+both,tipping,PS exponent (Prettyman),Stability-loss warning,0.14
+both,tipping,PS exponent (Prettyman),Mixed mechanism,0.0
+both,tipping,PS exponent (Prettyman),Memory-driven change,0.0
+both,tipping,PS exponent (Prettyman),Stable,0.86
+both,tipping,PS exponent (Prettyman),Unidentifiable,0.0
+both,tipping,Morr-Boers OU red noise,Stability-loss warning,0.232
+both,tipping,Morr-Boers OU red noise,Mixed mechanism,0.0
+both,tipping,Morr-Boers OU red noise,Memory-driven change,0.0
+both,tipping,Morr-Boers OU red noise,Stable,0.768
+both,tipping,Morr-Boers OU red noise,Unidentifiable,0.0
+both,tipping,Time-varying OU (lambda only),Stability-loss warning,0.0
+both,tipping,Time-varying OU (lambda only),Mixed mechanism,0.0
+both,tipping,Time-varying OU (lambda only),Memory-driven change,0.0
+both,tipping,Time-varying OU (lambda only),Stable,1.0
+both,tipping,Time-varying OU (lambda only),Unidentifiable,0.0
+both,tipping,Time-varying fGn (H only),Stability-loss warning,0.004
+both,tipping,Time-varying fGn (H only),Mixed mechanism,0.0
+both,tipping,Time-varying fGn (H only),Memory-driven change,0.0
+both,tipping,Time-varying fGn (H only),Stable,0.996
+both,tipping,Time-varying fGn (H only),Unidentifiable,0.0
+both,tipping,MemTip full (adaptive),Stability-loss warning,0.008
+both,tipping,MemTip full (adaptive),Mixed mechanism,0.0
+both,tipping,MemTip full (adaptive),Memory-driven change,0.0
+both,tipping,MemTip full (adaptive),Stable,0.036
+both,tipping,MemTip full (adaptive),Unidentifiable,0.956
+both,tipping,MemTip full + noise,Stability-loss warning,0.008
+both,tipping,MemTip full + noise,Mixed mechanism,0.0
+both,tipping,MemTip full + noise,Memory-driven change,0.0
+both,tipping,MemTip full + noise,Stable,0.076
+both,tipping,MemTip full + noise,Unidentifiable,0.916

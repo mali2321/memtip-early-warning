@@ -1,0 +1,37 @@
+arm,arm_label,truth,method,stat,n_eval,alarm_real,alarm_sim,abstain
+base,Real background,stable,Rolling variance,tau_var,250,0.092,0.118,
+base,Real background,stable,Lag-1 autocorrelation,tau_ac1,250,0.072,0.086,
+base,Real background,stable,DFA exponent (Livina-Lenton),tau_dfa,250,0.072,0.038,
+base,Real background,stable,PS exponent (Prettyman),tau_ps,250,0.04,0.09,
+base,Real background,stable,Morr-Boers OU red noise,mb_stat,250,0.076,0.356,
+base,Real background,stable,Time-varying OU (lambda only),z_lam,250,0.04,0.094,
+base,Real background,stable,Time-varying fGn (H only),z_hon,250,0.008,0.364,
+base,Real background,stable,MemTip full (adaptive),memtip,250,0.032,0.088,0.608
+base,Real background,stable,MemTip full + noise,memtip_noise,250,0.028,0.082,0.444
+memory,+ memory drift,memory,Rolling variance,tau_var,250,0.348,0.432,
+memory,+ memory drift,memory,Lag-1 autocorrelation,tau_ac1,250,0.048,0.096,
+memory,+ memory drift,memory,DFA exponent (Livina-Lenton),tau_dfa,250,0.14,0.118,
+memory,+ memory drift,memory,PS exponent (Prettyman),tau_ps,250,0.06,0.144,
+memory,+ memory drift,memory,Morr-Boers OU red noise,mb_stat,250,0.26,0.68,
+memory,+ memory drift,memory,Time-varying OU (lambda only),z_lam,250,0.02,0.03,
+memory,+ memory drift,memory,Time-varying fGn (H only),z_hon,250,0.012,0.368,
+memory,+ memory drift,memory,MemTip full (adaptive),memtip,250,0.064,0.134,0.648
+memory,+ memory drift,memory,MemTip full + noise,memtip_noise,250,0.128,0.178,0.512
+slowing,+ slowing (t$_c$ × 4),tipping,Rolling variance,tau_var,250,0.276,0.346,
+slowing,+ slowing (t$_c$ × 4),tipping,Lag-1 autocorrelation,tau_ac1,250,0.0,0.002,
+slowing,+ slowing (t$_c$ × 4),tipping,DFA exponent (Livina-Lenton),tau_dfa,250,0.144,0.08,
+slowing,+ slowing (t$_c$ × 4),tipping,PS exponent (Prettyman),tau_ps,250,0.084,0.164,
+slowing,+ slowing (t$_c$ × 4),tipping,Morr-Boers OU red noise,mb_stat,250,0.076,0.506,
+slowing,+ slowing (t$_c$ × 4),tipping,Time-varying OU (lambda only),z_lam,250,0.0,0.0,
+slowing,+ slowing (t$_c$ × 4),tipping,Time-varying fGn (H only),z_hon,250,0.004,0.294,
+slowing,+ slowing (t$_c$ × 4),tipping,MemTip full (adaptive),memtip,250,0.02,0.078,0.744
+slowing,+ slowing (t$_c$ × 4),tipping,MemTip full + noise,memtip_noise,250,0.036,0.074,0.752
+both,+ both,tipping,Rolling variance,tau_var,250,0.548,0.634,
+both,+ both,tipping,Lag-1 autocorrelation,tau_ac1,250,0.0,0.002,
+both,+ both,tipping,DFA exponent (Livina-Lenton),tau_dfa,250,0.304,0.18,
+both,+ both,tipping,PS exponent (Prettyman),tau_ps,250,0.14,0.248,
+both,+ both,tipping,Morr-Boers OU red noise,mb_stat,250,0.232,0.748,
+both,+ both,tipping,Time-varying OU (lambda only),z_lam,250,0.0,0.0,
+both,+ both,tipping,Time-varying fGn (H only),z_hon,250,0.004,0.258,
+both,+ both,tipping,MemTip full (adaptive),memtip,250,0.008,0.04,0.956
+both,+ both,tipping,MemTip full + noise,memtip_noise,250,0.016,0.034,0.916

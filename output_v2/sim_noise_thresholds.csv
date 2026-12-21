@@ -1,0 +1,27 @@
+n,stat,method,thr_N1
+900,tau_var,Rolling variance,0.6732844932844932
+900,tau_ac1,Lag-1 autocorrelation,0.6846398046398046
+900,tau_dfa,DFA exponent (Livina-Lenton),0.5806097560975608
+900,tau_ps,PS exponent (Prettyman),0.6196341463414633
+900,mb_stat,Morr-Boers OU red noise,0.9792421433061406
+900,z_lam,Time-varying OU (lambda only),2.1896765401639504
+900,z_hon,Time-varying fGn (H only),1.8233375108607233
+900,memtip,MemTip full (adaptive),1.934862281317401
+900,memtip_noise,MemTip full + noise,1.8767175650212036
+900,z_full_raw,z_full,1.934862281317401
+900,z_memdrift_raw,z_memdrift,2.6529864233897036
+900,z_fn_raw,z_fn,1.8767175650212036
+900,z_memdrift_fn_raw,z_memdrift_fn,2.612505741285357
+1800,tau_var,Rolling variance,0.7047759361571516
+1800,tau_ac1,Lag-1 autocorrelation,0.7187354205033762
+1800,tau_dfa,DFA exponent (Livina-Lenton),0.5979268292682923
+1800,tau_ps,PS exponent (Prettyman),0.6441463414634144
+1800,mb_stat,Morr-Boers OU red noise,0.7088918888348557
+1800,z_lam,Time-varying OU (lambda only),2.2210447014156496
+1800,z_hon,Time-varying fGn (H only),1.748864976151059
+1800,memtip,MemTip full (adaptive),2.3506680591846427
+1800,memtip_noise,MemTip full + noise,2.1210497628079503
+1800,z_full_raw,z_full,2.3506680591846427
+1800,z_memdrift_raw,z_memdrift,2.6771575439809903
+1800,z_fn_raw,z_fn,2.1210497628079503
+1800,z_memdrift_fn_raw,z_memdrift_fn,2.8447938186492694

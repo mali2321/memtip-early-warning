@@ -1,0 +1,91 @@
+n,code,scenario,method,stat,replicates,alarm_N1cal,abstain
+900,A1,"A1 tipping, Markov (t_c x4)",Rolling variance,tau_var,500,0.876,
+900,A1,"A1 tipping, Markov (t_c x4)",Lag-1 autocorrelation,tau_ac1,500,0.792,
+900,A1,"A1 tipping, Markov (t_c x4)",DFA exponent (Livina-Lenton),tau_dfa,500,0.456,
+900,A1,"A1 tipping, Markov (t_c x4)",PS exponent (Prettyman),tau_ps,500,0.194,
+900,A1,"A1 tipping, Markov (t_c x4)",Morr-Boers OU red noise,mb_stat,500,0.676,
+900,A1,"A1 tipping, Markov (t_c x4)",Time-varying OU (lambda only),z_lam,500,0.654,
+900,A1,"A1 tipping, Markov (t_c x4)",Time-varying fGn (H only),z_hon,500,0.056,
+900,A1,"A1 tipping, Markov (t_c x4)",MemTip full (adaptive),memtip,500,0.252,0.218
+900,A1,"A1 tipping, Markov (t_c x4)",MemTip full + noise,memtip_noise,500,0.224,0.156
+900,A5,A5 tipping plus measurement noise,Rolling variance,tau_var,500,0.702,
+900,A5,A5 tipping plus measurement noise,Lag-1 autocorrelation,tau_ac1,500,0.658,
+900,A5,A5 tipping plus measurement noise,DFA exponent (Livina-Lenton),tau_dfa,500,0.452,
+900,A5,A5 tipping plus measurement noise,PS exponent (Prettyman),tau_ps,500,0.14,
+900,A5,A5 tipping plus measurement noise,Morr-Boers OU red noise,mb_stat,500,0.48,
+900,A5,A5 tipping plus measurement noise,Time-varying OU (lambda only),z_lam,500,0.612,
+900,A5,A5 tipping plus measurement noise,Time-varying fGn (H only),z_hon,500,0.606,
+900,A5,A5 tipping plus measurement noise,MemTip full (adaptive),memtip,500,0.036,0.834
+900,A5,A5 tipping plus measurement noise,MemTip full + noise,memtip_noise,500,0.014,0.766
+900,N1,N1 stable Markov,Rolling variance,tau_var,500,0.05,
+900,N1,N1 stable Markov,Lag-1 autocorrelation,tau_ac1,500,0.05,
+900,N1,N1 stable Markov,DFA exponent (Livina-Lenton),tau_dfa,500,0.05,
+900,N1,N1 stable Markov,PS exponent (Prettyman),tau_ps,500,0.05,
+900,N1,N1 stable Markov,Morr-Boers OU red noise,mb_stat,500,0.05,
+900,N1,N1 stable Markov,Time-varying OU (lambda only),z_lam,500,0.05,
+900,N1,N1 stable Markov,Time-varying fGn (H only),z_hon,500,0.05,
+900,N1,N1 stable Markov,MemTip full (adaptive),memtip,500,0.05,0.186
+900,N1,N1 stable Markov,MemTip full + noise,memtip_noise,500,0.05,0.144
+900,N3,N3 forcing memory drifts (H 0.55 to 0.90),Rolling variance,tau_var,500,0.482,
+900,N3,N3 forcing memory drifts (H 0.55 to 0.90),Lag-1 autocorrelation,tau_ac1,500,0.8,
+900,N3,N3 forcing memory drifts (H 0.55 to 0.90),DFA exponent (Livina-Lenton),tau_dfa,500,0.364,
+900,N3,N3 forcing memory drifts (H 0.55 to 0.90),PS exponent (Prettyman),tau_ps,500,0.15,
+900,N3,N3 forcing memory drifts (H 0.55 to 0.90),Morr-Boers OU red noise,mb_stat,500,0.612,
+900,N3,N3 forcing memory drifts (H 0.55 to 0.90),Time-varying OU (lambda only),z_lam,500,0.648,
+900,N3,N3 forcing memory drifts (H 0.55 to 0.90),Time-varying fGn (H only),z_hon,500,0.038,
+900,N3,N3 forcing memory drifts (H 0.55 to 0.90),MemTip full (adaptive),memtip,500,0.132,0.208
+900,N3,N3 forcing memory drifts (H 0.55 to 0.90),MemTip full + noise,memtip_noise,500,0.142,0.22
+900,N7,N7 measurement noise,Rolling variance,tau_var,500,0.098,
+900,N7,N7 measurement noise,Lag-1 autocorrelation,tau_ac1,500,0.092,
+900,N7,N7 measurement noise,DFA exponent (Livina-Lenton),tau_dfa,500,0.082,
+900,N7,N7 measurement noise,PS exponent (Prettyman),tau_ps,500,0.07,
+900,N7,N7 measurement noise,Morr-Boers OU red noise,mb_stat,500,0.064,
+900,N7,N7 measurement noise,Time-varying OU (lambda only),z_lam,500,0.128,
+900,N7,N7 measurement noise,Time-varying fGn (H only),z_hon,500,0.136,
+900,N7,N7 measurement noise,MemTip full (adaptive),memtip,500,0.022,0.738
+900,N7,N7 measurement noise,MemTip full + noise,memtip_noise,500,0.022,0.668
+1800,A1,"A1 tipping, Markov (t_c x4)",Rolling variance,tau_var,500,0.966,
+1800,A1,"A1 tipping, Markov (t_c x4)",Lag-1 autocorrelation,tau_ac1,500,0.932,
+1800,A1,"A1 tipping, Markov (t_c x4)",DFA exponent (Livina-Lenton),tau_dfa,500,0.676,
+1800,A1,"A1 tipping, Markov (t_c x4)",PS exponent (Prettyman),tau_ps,500,0.222,
+1800,A1,"A1 tipping, Markov (t_c x4)",Morr-Boers OU red noise,mb_stat,500,0.882,
+1800,A1,"A1 tipping, Markov (t_c x4)",Time-varying OU (lambda only),z_lam,500,0.902,
+1800,A1,"A1 tipping, Markov (t_c x4)",Time-varying fGn (H only),z_hon,500,0.058,
+1800,A1,"A1 tipping, Markov (t_c x4)",MemTip full (adaptive),memtip,500,0.362,0.072
+1800,A1,"A1 tipping, Markov (t_c x4)",MemTip full + noise,memtip_noise,500,0.344,0.034
+1800,A5,A5 tipping plus measurement noise,Rolling variance,tau_var,500,0.896,
+1800,A5,A5 tipping plus measurement noise,Lag-1 autocorrelation,tau_ac1,500,0.846,
+1800,A5,A5 tipping plus measurement noise,DFA exponent (Livina-Lenton),tau_dfa,500,0.72,
+1800,A5,A5 tipping plus measurement noise,PS exponent (Prettyman),tau_ps,500,0.22,
+1800,A5,A5 tipping plus measurement noise,Morr-Boers OU red noise,mb_stat,500,0.714,
+1800,A5,A5 tipping plus measurement noise,Time-varying OU (lambda only),z_lam,500,0.854,
+1800,A5,A5 tipping plus measurement noise,Time-varying fGn (H only),z_hon,500,0.852,
+1800,A5,A5 tipping plus measurement noise,MemTip full (adaptive),memtip,500,0.07,0.652
+1800,A5,A5 tipping plus measurement noise,MemTip full + noise,memtip_noise,500,0.05,0.434
+1800,N1,N1 stable Markov,Rolling variance,tau_var,500,0.05,
+1800,N1,N1 stable Markov,Lag-1 autocorrelation,tau_ac1,500,0.05,
+1800,N1,N1 stable Markov,DFA exponent (Livina-Lenton),tau_dfa,500,0.05,
+1800,N1,N1 stable Markov,PS exponent (Prettyman),tau_ps,500,0.05,
+1800,N1,N1 stable Markov,Morr-Boers OU red noise,mb_stat,500,0.05,
+1800,N1,N1 stable Markov,Time-varying OU (lambda only),z_lam,500,0.05,
+1800,N1,N1 stable Markov,Time-varying fGn (H only),z_hon,500,0.05,
+1800,N1,N1 stable Markov,MemTip full (adaptive),memtip,500,0.05,0.066
+1800,N1,N1 stable Markov,MemTip full + noise,memtip_noise,500,0.05,0.06
+1800,N3,N3 forcing memory drifts (H 0.55 to 0.90),Rolling variance,tau_var,500,0.67,
+1800,N3,N3 forcing memory drifts (H 0.55 to 0.90),Lag-1 autocorrelation,tau_ac1,500,0.942,
+1800,N3,N3 forcing memory drifts (H 0.55 to 0.90),DFA exponent (Livina-Lenton),tau_dfa,500,0.5,
+1800,N3,N3 forcing memory drifts (H 0.55 to 0.90),PS exponent (Prettyman),tau_ps,500,0.168,
+1800,N3,N3 forcing memory drifts (H 0.55 to 0.90),Morr-Boers OU red noise,mb_stat,500,0.798,
+1800,N3,N3 forcing memory drifts (H 0.55 to 0.90),Time-varying OU (lambda only),z_lam,500,0.88,
+1800,N3,N3 forcing memory drifts (H 0.55 to 0.90),Time-varying fGn (H only),z_hon,500,0.024,
+1800,N3,N3 forcing memory drifts (H 0.55 to 0.90),MemTip full (adaptive),memtip,500,0.064,0.066
+1800,N3,N3 forcing memory drifts (H 0.55 to 0.90),MemTip full + noise,memtip_noise,500,0.098,0.068
+1800,N7,N7 measurement noise,Rolling variance,tau_var,500,0.052,
+1800,N7,N7 measurement noise,Lag-1 autocorrelation,tau_ac1,500,0.05,
+1800,N7,N7 measurement noise,DFA exponent (Livina-Lenton),tau_dfa,500,0.042,
+1800,N7,N7 measurement noise,PS exponent (Prettyman),tau_ps,500,0.058,
+1800,N7,N7 measurement noise,Morr-Boers OU red noise,mb_stat,500,0.054,
+1800,N7,N7 measurement noise,Time-varying OU (lambda only),z_lam,500,0.116,
+1800,N7,N7 measurement noise,Time-varying fGn (H only),z_hon,500,0.134,
+1800,N7,N7 measurement noise,MemTip full (adaptive),memtip,500,0.012,0.43
+1800,N7,N7 measurement noise,MemTip full + noise,memtip_noise,500,0.022,0.312

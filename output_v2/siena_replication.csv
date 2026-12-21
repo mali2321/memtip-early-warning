@@ -1,0 +1,23 @@
+comparison,test,parameter,alternative,n_cases,median_case_difference,cases_higher_preictal,p,p_holm
+primary: clock-matched within 2 h,H1,st_H,less,1,0.39497589199637506,1,,1.0
+primary: clock-matched within 2 h,H2,log_tc,greater,1,-4.3243349988176405,0,,1.0
+primary: clock-matched within 2 h,H3,st_chi,less,1,0.14675718552664274,1,,
+primary: clock-matched within 2 h,st_alpha,st_alpha,two-sided,1,0.031358363645556886,1,,
+primary: clock-matched within 2 h,z_full,z_full,two-sided,1,2.458882468412853,1,,
+primary: clock-matched within 2 h,z_memdrift,z_memdrift,two-sided,1,17.9210927997375,1,,
+primary: clock-matched within 2 h,tau_var,tau_var,two-sided,1,-0.0326242833336091,0,,
+primary: clock-matched within 2 h,tau_ac1,tau_ac1,two-sided,1,0.24767339657562623,1,,
+primary: clock-matched within 2 h,mb_stat,mb_stat,two-sided,1,2.6112619020499617,1,,
+primary: clock-matched within 2 h,ac1_level,ac1_level,two-sided,1,0.08359631299972536,1,,
+primary: clock-matched within 2 h,logvar_level,logvar_level,two-sided,1,-0.891639614105225,0,,
+unmatched (descriptive / sensitivity),H1,st_H,less,5,-0.09837959272885233,2,0.5,1.0
+unmatched (descriptive / sensitivity),H2,log_tc,greater,5,-1.211539702701482,1,0.90625,1.0
+unmatched (descriptive / sensitivity),H3,st_chi,less,5,-0.10239300093268755,2,0.3125,
+unmatched (descriptive / sensitivity),st_alpha,st_alpha,two-sided,5,-0.1710681860148151,1,0.125,
+unmatched (descriptive / sensitivity),z_full,z_full,two-sided,5,0.890576613806714,5,0.0625,
+unmatched (descriptive / sensitivity),z_memdrift,z_memdrift,two-sided,5,4.26225906098278,3,0.8125,
+unmatched (descriptive / sensitivity),tau_var,tau_var,two-sided,5,-0.02481887811792448,2,1.0,
+unmatched (descriptive / sensitivity),tau_ac1,tau_ac1,two-sided,5,0.00992186416175947,3,0.8125,
+unmatched (descriptive / sensitivity),mb_stat,mb_stat,two-sided,5,0.17592625146174093,4,0.3125,
+unmatched (descriptive / sensitivity),ac1_level,ac1_level,two-sided,5,-0.11553638335317373,1,0.125,
+unmatched (descriptive / sensitivity),logvar_level,logvar_level,two-sided,5,0.7195831855138142,4,0.3125,
