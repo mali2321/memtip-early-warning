@@ -16,6 +16,8 @@ ORCID 0000-0003-1465-7153). License: MIT (code). Data are not redistributed; dow
    `bash run_v2_eeg_sens.sh`. Every number in the paper is in `output_v2/`.
 4. `python prepare_submission.py` writes the figures in manuscript order and the supplementary tables.
 
+Quick check that the code runs (about a minute, no data needed): `python check_package.py`.
+
 Figures in the paper: Fig. 1 `fig1_twin_series.png`, Fig. 2 `fig6_honesty_plane.png`, Fig. 3
 `fig7_verdict_waffle.png`, Fig. 4 `fig3_abstention_identifiability.png`, Fig. 5 `fig10_vitaldb_audit.png`,
 Fig. 6 `fig9_real_background_benchmark.png`, Fig. 7 `fig5_eeg_levels_and_auroc.png`; Fig. S1

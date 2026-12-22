@@ -2,6 +2,7 @@
 
 Each simulated series is transformed before every method is applied:
   clip   winsorized at median +- 4 * 1.4826 * MAD (sim_robustness.clip_mad), as used for outliers (N9c)
+  clip3, clip6  the same winsorizing at 3 and 6 MAD (sensitivity of the choice k = 4)
   ns     rank-based normal scores, Phi^{-1}((rank - 3/8) / (n + 1/4)) (Blom), a monotone map to a Gaussian
          marginal that keeps the ordering of the values
 Because the transform changes the null distribution of every statistic, thresholds are recalibrated within
@@ -57,7 +58,8 @@ def normal_scores(X):
     return norm.ppf((rankdata(X, axis=1) - 0.375) / (n + 0.25))
 
 
-TRANSFORM = {"clip": clip_mad, "ns": normal_scores}
+TRANSFORM = {"clip": clip_mad, "ns": normal_scores,
+             "clip3": lambda X: clip_mad(X, 3.0), "clip6": lambda X: clip_mad(X, 6.0)}
 
 
 def generate(code, n, reps, rng):
