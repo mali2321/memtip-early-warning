@@ -1,4 +1,4 @@
-"""Print every number quoted in the manuscript text, read directly from the stored result files.
+"""Print key numbers quoted in the manuscript text, read directly from the stored result files.
 
 Usage:
     python manuscript_numbers.py [OUT_V2=output_v2] [OUT_V1=output]
@@ -77,11 +77,12 @@ head("VitalDB: windows and fitted t_c above the window length (900 samples)")
 vr = rd(V2, "vitaldb_compare_raw.csv")
 tc = vr.st_tc.astype(float)
 print(f"windows={len(vr)}  t_c > 900: {(tc > 900).sum()}")
+print("Within 0.01 of upper bound:", (tc.sub(10000).abs() <= .01).sum())
 print(rd(V2, "vitaldb_compare_methods.csv")[["method", "auroc", "auroc_lo", "auroc_hi"]].round(3).to_string(index=False))
 
 # 5. EEG
-head("CHB-MIT AUROC (v2) and Siena AUROC (pre-registered v1, winsorized v2)")
-for folder, name in ((V2, "eeg_methods.csv"), (V1, "siena_methods.csv"), (V2, "siena_methods.csv")):
+head("CHB-MIT AUROC (v2, 22 participants) and Siena AUROC (pre-registered v1, winsorized v2)")
+for folder, name in ((V2, "eeg_person_methods.csv"), (V1, "siena_methods.csv"), (V2, "siena_methods.csv")):
     print(folder, name)
     print(rd(folder, name)[["method", "auroc", "auroc_lo", "auroc_hi", "n_preictal", "n_interictal"]]
           .round(4).to_string(index=False))
@@ -117,3 +118,15 @@ for name in ("siena30hz", "siena_noexcl"):
               .round(4).to_string(index=False))
         r = rd(V1, name + "_replication.csv")
         print(r[r.test.isin(["H1", "H2", "H3"])].round(4).to_string(index=False))
+
+head("Paired counts (Table V) and sensitivity to abstention (Table S26)")
+for src in ("paired_map_counts.csv","gate_sensitivity.csv"):
+    print(rd(V2,src).to_string(index=False))
+
+head("Post hoc checks (Sections IV.A, V.A and V.B, Table S27)")
+for src in ("crossfit_summary.csv", "pressure_auc_sensitivity.csv"):
+    print(rd(V2, src).to_string(index=False))
+from scipy.stats import binomtest
+discordant = rd(V2, "paired_map_counts.csv").iloc[:, 1:].to_numpy()
+gained, lost = int(discordant[0, 1]), int(discordant[1, 0])
+print("Exact two-sided McNemar p =", binomtest(gained, gained + lost).pvalue)

@@ -3,7 +3,18 @@
 Code and result tables for: M. A. BALCI, "Memory or tipping point? Identifiability limits of early-warning
 signals under fractional dynamics". Author: Mehmet Ali BALCI, Department of Mathematics, Faculty of Science,
 Mugla Sitki Kocman University, Mugla, Turkiye (mehmetalibalci@mu.edu.tr, ORCID 0000-0003-1465-7153).
-License: MIT (code). Data are not redistributed; download scripts are included.
+The MIT license covers the code. The package contains derived scores, coded window identifiers, summary tables, figures and processed ice-core segments. It contains no raw clinical waveforms.
+
+## Data sources and scope
+
+The pressure and EEG analyses use existing, publicly released, de-identified recordings. No new clinical recordings were obtained. The semisynthetic experiment adds filters to real pressure backgrounds. Cite the original providers and follow their terms when using these resources.
+
+- [VitalDB](https://physionet.org/content/vitaldb/1.0.0/), CC BY 4.0. The scripts use the [VitalDB API](https://vitaldb.net/).
+- [CHB-MIT](https://physionet.org/content/chbmit/1.0.0/), Open Data Commons Attribution License 1.0.
+- [Siena](https://physionet.org/content/siena-scalp-eeg/1.0.0/), CC BY 4.0.
+- [NGRIP and Greenland chronology](https://nbi.ku.dk/english/research/pice/centre-for-ice-and-climate/data/). See the manuscript for source publications.
+
+The original Siena protocol is preserved at commit `946d325`. Its background counts CHB-MIT case codes. The final analysis groups two recordings of the same individual for participant-level resampling. The Siena matched analysis did not reach the protocol minimum of six people.
 
 ## Quick check
 
@@ -22,16 +33,24 @@ Run every command from this folder; the data folders are written beside it.
 | --- | --- | --- |
 | 1 | `python download_vitaldb.py ../vitaldb_data`, `python download_chbmit.py ../chbmit_data`, `python download_siena.py ../siena_data` | raw data |
 | 2 | `bash run_prepare.sh` | VitalDB windows (`work/`), NGRIP data, Fig. 4 simulation, check of Theorem 1, Table S20 |
-| 3 | `bash run_v2.sh` | all winsorized analyses and figures (`output_v2/`), the version reported in the paper |
-| 4 | `bash run_v2_eeg_sens.sh` | CHB-MIT sensitivity analyses (Table S16) |
-| 5 | `bash run_v1.sh` | the analyses without winsorizing (`output/`; Tables S11-S13 and the discovery analysis behind the pre-registration) |
-| 6 | `bash run_siena.sh`, `bash run_siena_sensitivity.sh` | pre-registered Siena analysis and its sensitivity analyses (Fig. 7f, Tables S17, S25) |
-| 7 | `bash run_robustness.sh` | Tables S21-S24 |
+| 3 | `bash run_v1.sh` | the analyses without winsorizing (`output/`; Tables S11-S13 and the discovery analysis behind the Siena protocol) |
+| 4 | `bash run_siena.sh`, `bash run_siena_sensitivity.sh` | prespecified Siena analysis and its sensitivity analyses (Fig. 7f, Tables S17, S25) |
+| 5 | `bash run_v2.sh` | all winsorized analyses and figures (`output_v2/`), the version reported in the paper |
+| 6 | `bash run_v2_eeg_sens.sh` | CHB-MIT sensitivity analyses (Table S16) |
+| 7 | `bash run_robustness.sh` | Tables S21-S24, S26 and S27 |
 | 8 | `python prepare_submission.py` | figures in manuscript order, supplementary tables, this package |
 
+Run in a clean directory without the distributed output folders to force new fits. To redraw only the figures from the supplied outputs, use
+
+    python participant_checks.py
+    python make_paper_figures.py output_v2
+    python make_paper_figures2.py output_v2
+    python make_paper_figures3.py output_v2
+
+The CHB-MIT panel uses 22 participant clusters, pooling chb01 and chb21. The original 23-case results remain in eeg_methods.csv. The added script also checks the linked pairs in Table V. Figure labels use slowing for the simulation class called tipping in the code.
 Panel f of Fig. 7 is read from `output/siena_methods.csv`: rerun step 18 of `run_v2.sh` (delete
-`output_v2/.done/18_figures` and run it again) after step 6 when starting from raw data.
-`python manuscript_numbers.py` prints the numbers quoted in the text from the stored result files. It needs only the
+`output_v2/.done/18_figures` and run it again) after step 4 if the primary Siena outputs change.
+`python manuscript_numbers.py` prints key numbers quoted in the text from the stored result files. It needs only the
 tables in this package, as does `bash run_robustness.sh --summary`. The other steps need the data of step 1.
 
 ## Two versions of the pre-processing
@@ -39,7 +58,7 @@ tables in this package, as does `bash run_robustness.sh --summary`. The other st
 - Version 2 (`output_v2/`, reported in the paper): every series is winsorized at its median +- 4 x 1.4826 x MAD
   before every method.
 - Version 1 (`output/`): no winsorizing (`MEMTIP_CLIP_K=0`, set inside the scripts). The Siena analysis was
-  pre-registered with version 1 (`PREREGISTRATION_siena.md`); its winsorized run is a sensitivity analysis.
+  specified in advance with version 1 (`PREREGISTRATION_siena.md`); its winsorized run is a sensitivity analysis.
 
 ## Definitions
 
@@ -79,3 +98,9 @@ Figure files: Fig. 1 `fig1_twin_series.png`, Fig. 2 `fig6_honesty_plane.png`, Fi
 Fig. 4 `fig3_abstention_identifiability.png`, Fig. 5 `fig10_vitaldb_audit.png`, Fig. 6
 `fig9_real_background_benchmark.png`, Fig. 7 `fig5_eeg_levels_and_auroc.png`, Fig. S1
 `figS2_verdict_waffle_3600.png`, Fig. S2 `fig8_ngrip_atlas.png`.
+
+## Additional reproducibility notes
+
+Run `python validation_checks.py` after `python participant_checks.py` to reproduce Table S27 and the exact paired test using the distributed files. Each simulated record is tested once, with thresholds learned on the other four folds. The file `output_v2/crossfit_cells.csv` contains counts for each scenario. To recompute the two pressure AUROCs from the locally built cohort, run `python validation_checks.py work/vitaldb_pilot_cohort.csv` after steps 2 and 5. The package includes the aggregate comparison in `output_v2/pressure_auc_sensitivity.csv`. It does not include the local cohort file.
+
+Run python gate_sensitivity.py for the post hoc cutoff analysis (Table S26). The 0.5 cutoff at n=450 leaves fewer than 5% of each null eligible. That threshold is undefined as a finite calibrated score and is omitted. Table S26 and the main analysis are based on the same records. The comparison is descriptive. The robustness script disables the automatic second clipping step for the explicit clip3 and clip6 transformations. This preserves the intended k values on fresh runs. Stored model scores were unchanged. Run python participant_checks.py before recreating figures. Refer to the Supplementary Material for formatted tables. Generated Markdown contains intermediate results, including variants not shown in the article.

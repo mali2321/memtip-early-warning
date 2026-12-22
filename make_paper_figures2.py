@@ -6,7 +6,7 @@ Usage:
 Reads from OUT_DIR (each figure is skipped if its inputs are missing):
   compare_summary.csv, compare_thresholds.csv, compare_verdicts.csv   (sim_compare.py)
   ngrip_verdicts.csv, ngrip_segments.csv, ngrip_segments_main.npz      (ngrip_analyze.py)
-  eeg_windows_with_clock.csv, eeg_methods.csv, siena_methods.csv       (EEG and Siena runs)
+  eeg_windows_with_clock.csv, eeg_person_methods.csv, ../output/siena_methods.csv       (EEG and Siena runs)
 Writes:
   fig1_twin_series.png      two simulated series, one with memory drift and one tipping: colour stripes,
                             segment spectrograms and every method's verdict (n = 3600)
@@ -66,13 +66,13 @@ def _have(out, *names):
 
 def _tile(ax, x, y, w, h, verdict, text=None, fs=7):
     ax.add_patch(Rectangle((x, y), w, h, facecolor=VCOL[verdict], edgecolor="#999999" if verdict == "Unidentifiable"
-                           else "white", lw=0.6, hatch="////" if verdict == "Unidentifiable" else None))
+                           else "white", lw=0.6, hatch=None))
     if text:
         ax.text(x + w / 2, y + h / 2, text, ha="center", va="center", fontsize=fs, color=VFONT[verdict])
 
 
 def _verdict_legend(fig, y=-0.02, ncol=5):
-    h = [Patch(facecolor=VCOL[v], edgecolor="#999999", hatch="////" if v == "Unidentifiable" else None,
+    h = [Patch(facecolor=VCOL[v], edgecolor="#999999", hatch=None,
                label=VTXT[v]) for v in cp.VERDICTS]
     fig.legend(handles=h, loc="upper center", bbox_to_anchor=(0.5, y), ncol=ncol, handlelength=1.2)
 
@@ -124,7 +124,7 @@ def fig1_twin(out, n=3600, L=128, tries=40):
     outer = GridSpec(2, 1, figure=fig, height_ratios=[1.3, 1.25], hspace=0.3)
     gs = outer[0].subgridspec(2, 3, height_ratios=[0.18, 1.0], width_ratios=[1, 1, 0.04], hspace=0.12, wspace=0.12)
     titles = ["a  Memory drifts (H 0.55 \u2192 0.90), t$_c$ fixed",
-              "b  Tipping (t$_c$ \u00d7 4), memory fixed"]
+              "b  Slowing (t$_c$ \u00d7 4), memory fixed"]
     specs = []
     for z in (za, zb):
         I, w, u = mc.seg_periodograms(z, L)
@@ -160,7 +160,7 @@ def fig1_twin(out, n=3600, L=128, tries=40):
     ax3.set_xlim(-0.02, 2.0); ax3.set_ylim(-0.1, len(labs) + 0.1)
     ax3.set_yticks(np.arange(len(labs)) + 0.45)
     ax3.set_yticklabels(labs[::-1])
-    ax3.set_xticks([0.48, 1.48]); ax3.set_xticklabels(["series a (no tipping)", "series b (tipping)"])
+    ax3.set_xticks([0.48, 1.48]); ax3.set_xticklabels(["series a (memory drift)", "series b (slowing)"])
     ax3.tick_params(length=0)
     for sp in ax3.spines.values():
         sp.set_visible(False)
@@ -199,7 +199,7 @@ def fig6_honesty(out):
         ax.set_xticks([0.01, 0.05, 0.2, 1]); ax.set_xticklabels(["0.01", "0.05", "0.2", "1"])
         ax.set_title(f"n = {n}")
         ax.set_xlabel("Worst false-alarm rate")
-    axes[0].set_ylabel("Mean power, tipping scenarios")
+    axes[0].set_ylabel("Mean power, slowing scenarios")
     hs = [Line2D([], [], ls="", marker=mk, color=col, ms=5, label=lab.replace("\n", " "))
           for (_, lab), col, mk in zip(sc.METHODS, MCOL, MMRK)]
     hs += [Line2D([], [], ls="", marker="o", color="black", ms=5, label="filled: 5% under N1"),
@@ -230,7 +230,7 @@ def fig7_waffle(out, n, fname):
         print("no rows")
         return
     codes = {tr: sorted(v[v.truth == tr].code.unique()) for tr in ("stable", "memory", "tipping")}
-    names = {"stable": "No change", "memory": "Memory drift", "tipping": "Tipping"}
+    names = {"stable": "Fixed memory and recovery", "memory": "Memory drift", "tipping": "Slowing"}
     share = v.groupby(["truth", "method", "verdict"]).share.mean()
     fig, axes = plt.subplots(3, len(sc.METHODS), figsize=(7.2, 3.4), gridspec_kw=dict(wspace=0.15, hspace=0.12))
     for i, tr in enumerate(("stable", "memory", "tipping")):
@@ -318,7 +318,7 @@ def _case_diffs(d, col, maxd=2.0):
 
 def fig5_v2(out):
     print("Fig. 5: ", end="")
-    if not _have(out, "eeg_windows_with_clock.csv", "eeg_methods.csv", "siena_methods.csv"):
+    if not _have(out, "eeg_windows_with_clock.csv", "eeg_person_methods.csv"):
         return
     d = pd.read_csv(_p(out, "eeg_windows_with_clock.csv"))
     fig = plt.figure(figsize=(7.2, 4.9))
@@ -343,11 +343,11 @@ def fig5_v2(out):
     prereg = os.environ.get("SIENA_PREREG_DIR",
                             os.path.join(os.path.dirname(os.path.abspath(out)), "output"))
     if not os.path.exists(os.path.join(prereg, "siena_methods.csv")):
-        print(f"(pre-registered Siena results not found in {prereg}; panel f uses {out}) ", end="")
-        prereg = out
-    for ax, path, title in ((a1, _p(out, "eeg_methods.csv"), "e  CHB-MIT, discovery"),
+        print(f"(pre-registered Siena results not found in {prereg}; cannot draw panel f) ", end="")
+        raise FileNotFoundError("Run the prespecified Siena analysis before preparing Fig. 7")
+    for ax, path, title in ((a1, _p(out, "eeg_person_methods.csv"), "e  CHB-MIT, discovery"),
                             (a2, os.path.join(prereg, "siena_methods.csv"),
-                             "f  Siena, pre-registered replication")):
+                             "f  Siena, prespecified analysis")):
         m = pd.read_csv(path)
         m = m[~m.method.isin(["MemTip basic", "MemTip noise-robust"])].reset_index(drop=True)
         y = np.arange(len(m))[::-1]
@@ -356,7 +356,7 @@ def fig5_v2(out):
         ax.axvline(0.5, color="#BBBBBB", lw=0.6, ls=":", zorder=0)
         ax.set_xlim(0.2, 0.85)
         ax.set_yticks(y); ax.set_yticklabels(m.method)
-        ax.set_xlabel("AUROC, 95% case-bootstrap CI")
+        ax.set_xlabel("AUROC, 95% cluster bootstrap CI")
         ax.set_title(f"{title}\n{int(m.n_preictal[0])} pre-ictal, {int(m.n_interictal[0])} interictal windows",
                      fontsize=7)
     plt.setp(a2.get_yticklabels(), visible=False)

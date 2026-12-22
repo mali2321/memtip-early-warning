@@ -45,12 +45,12 @@ def fig_abstention(out):
     x = 1.0 / v.T_over_tc_median
     lo, hi = wilson(v.abstention.values, v.n.values)
     ax.errorbar(x, v.abstention, yerr=[v.abstention - lo, hi - v.abstention], fmt="D", color=ORANGE, ms=5,
-                lw=0.8, capsize=0, label="VitalDB tertiles of fitted t_c/T")
+                lw=0.8, capsize=0, label="VitalDB tertiles of fitted $t_c/T$")
     ax.set_xscale("log")
-    ax.set_xlabel("t_c / T (window length T = 900 samples)")
+    ax.set_xlabel("$t_c/T$  (900 samples per window)")
     ax.set_ylabel("Share of windows where MemTip abstains")
     ax.set_ylim(-0.03, 1.05)
-    ax.set_title("Abstention tracks identifiability")
+    ax.set_title("Abstention by recovery timescale")
     ax.legend(loc="lower right")
     fig.savefig(os.path.join(out, "fig3_abstention_identifiability.png"))
     plt.close(fig)

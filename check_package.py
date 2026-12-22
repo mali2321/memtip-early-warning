@@ -19,10 +19,13 @@ sys.path.insert(0, HERE)
 MODULES = ["memtip_core", "comparators", "sim_compare", "sim_noise", "sim_offmodel", "sim_robust_tails",
            "sim_robustness", "vitaldb_compare", "vitaldb_abstention", "semisynth", "eeg_build", "eeg_analyze",
            "eeg_compare", "eeg_clock_match", "siena_build", "siena_match", "ngrip_analyze", "fisher_trend", "power_ci",
-           "power_sensitivity", "prepare_submission"]
+           "power_sensitivity", "prepare_submission", "gate_sensitivity", "validation_checks"]
 TABLES = ["compare_summary.csv", "compare_thresholds.csv", "offmodel_summary.csv", "sim_noise_thresholds.csv",
           "vitaldb_compare_methods.csv", "semisynth_summary.csv", "eeg_methods.csv", "siena_methods.csv",
-          "ngrip_verdicts.csv", "power_ci.csv", "fisher_trend_summary.csv", "clipk_summary.csv"]
+          "ngrip_verdicts.csv", "power_ci.csv", "fisher_trend_summary.csv", "clipk_summary.csv",
+          "paired_map_counts.csv", "eeg_person_methods.csv", "gate_sensitivity.csv",
+          "crossfit_cells.csv", "crossfit_summary.csv", "pressure_auc_sensitivity.csv",
+          "power_sensitivity/paired_recalibration.csv"]
 TABLES_V1 = ["compare_summary.csv", "offmodel_summary.csv", "robtails_summary.csv", "siena_methods.csv",
              "siena_replication.csv", "siena30hz_replication.csv", "siena_noexcl_replication.csv",
              "propofol_feasibility.csv"]

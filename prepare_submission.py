@@ -5,7 +5,7 @@ Usage:
 
 Writes:
   OUT_DIR/figures/          Fig1.png ... Fig7.png and FigS1.png, FigS2.png in the order of the manuscript
-  OUT_DIR/supplementary_tables.md   Tables S1-S25 (markdown), read from output_v2/ and output/
+  OUT_DIR/supplementary_tables.md   Tables S1-S27 (markdown), read from output_v2/ and output/
   OUT_DIR/replication_package/      code, documentation and result tables for GitHub and the journal
   OUT_DIR/replication_package.zip
 """
@@ -208,6 +208,12 @@ def tables():
             if t is not None:
                 out += [f"## Table S{k}. Siena, pre-specified sensitivity analysis, band {band}: {what}", "",
                         md(t, False), ""]
+    gate = read(V2, "gate_sensitivity.csv")
+    if gate is not None:
+        out += ["## Table S26. Post hoc sensitivity to the abstention cutoff", "", md(gate, False), ""]
+    folds = read(V2, "crossfit_summary.csv")
+    if folds is not None:
+        out += ["## Table S27. Fivefold calibration check (post hoc)", "", md(folds, False), ""]
     return "\n".join(out) + "\n"
 
 

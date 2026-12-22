@@ -46,6 +46,9 @@ step 16_siena_match  python siena_match.py "$W2" "$OUT/siena_windows.csv" "$OUT/
 # NGRIP (supplementary material)
 step 17_ngrip        python ngrip_analyze.py ../ngrip_data "$OUT/ngrip" "$NW"
 
+# Participant bootstrap for CHB-MIT and paired MAP counts
+step 17b_checks python participant_checks.py
+step 17c_validation python validation_checks.py work/vitaldb_pilot_cohort.csv
 # Figures
 step 18_figures      bash -c "python make_paper_figures2.py $OUT && python make_paper_figures3.py $OUT && \
                          python -c \"import make_paper_figures as m; m.fig_abstention('$OUT')\""

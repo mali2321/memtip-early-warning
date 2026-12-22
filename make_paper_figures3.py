@@ -67,7 +67,7 @@ def fig10(out):
         return
     m = pd.read_csv(os.path.join(out, "vitaldb_compare_methods.csv"))
     fig, (a1, a2) = plt.subplots(1, 2, figsize=(7.2, 3.0), gridspec_kw=dict(wspace=0.85, width_ratios=[1, 1]))
-    lo = 0.004
+    lo = 0.0018
     a1.axvspan(lo, 0.05, color="#efefef", zorder=0, lw=0)
     for (stat, lab), col, mk in zip(cp.METHODS_ALL, MCOL9, MMRK9):
         r = m[m.stat == stat]

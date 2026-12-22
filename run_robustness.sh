@@ -14,9 +14,12 @@ else
     echo "== fisher_trend ($(date '+%H:%M'))"
     python fisher_trend.py output_v2/fisher_trend 200 "$NW"
     echo "== winsorizing constant ($(date '+%H:%M'))"
-    python sim_robust_tails.py output_v2/clipk 500 "$NW" clip3,clip6
+    MEMTIP_CLIP_K=0 python sim_robust_tails.py output_v2/clipk 500 "$NW" clip3,clip6
 fi
 echo "== power_ci ($(date '+%H:%M'))"
+python gate_sensitivity.py
+python participant_checks.py
+python validation_checks.py
 python power_ci.py output_v2 2000
 echo "== power_sensitivity ($(date '+%H:%M'))"
 python power_sensitivity.py output_v2 output_v2/power_sensitivity
