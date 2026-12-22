@@ -48,12 +48,13 @@ def run(d, maxd, label):
                          cases_higher_preictal=int((s > 0).sum()), p=p))
     r = pd.DataFrame(rows)
     prim = r.test.isin(["H1", "H2"])
-    ps = r.loc[prim, "p"].values
-    order = np.argsort(ps)
-    holm = np.empty_like(ps)
+    ps = r.loc[prim, "p"].values.astype(float)
+    holm = np.full_like(ps, np.nan)  # NA where a p-value could not be computed (fewer than 5 cases)
+    fin = np.flatnonzero(np.isfinite(ps))
+    order = fin[np.argsort(ps[fin])]
     run_max = 0.0
     for rank, i in enumerate(order):
-        run_max = max(run_max, min(1.0, (len(ps) - rank) * ps[i]))
+        run_max = max(run_max, min(1.0, (len(order) - rank) * ps[i]))
         holm[i] = run_max
     r["p_holm"] = np.nan
     r.loc[prim, "p_holm"] = holm

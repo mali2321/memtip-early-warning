@@ -3,6 +3,7 @@
 # Run after run_all.sh, with the virtual environment active.
 set -euo pipefail
 cd "$(dirname "$0")"
+export MEMTIP_CLIP_K=0   # version 1 analyses: no winsorizing (version 2 is run_v2.sh)
 NW=$(python -c "import os; print(max(1, (os.cpu_count() or 2) - 1))")
 
 echo "== 1/3 Detrending check (slowing down vs mean drift), 30 min windows"

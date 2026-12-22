@@ -3,6 +3,7 @@
 # propofol feasibility (timing and data quality only), new figures. Resumable: rerun the same command.
 set -uo pipefail
 cd "$(dirname "$0")"
+export MEMTIP_CLIP_K=0   # version 1 analyses: no winsorizing (version 2 is run_v2.sh)
 NW=$(python -c "import os; print(max(1, (os.cpu_count() or 2) - 1))")
 mkdir -p output
 

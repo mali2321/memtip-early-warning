@@ -338,9 +338,17 @@ def fig5_v2(out):
         if k == 0:
             ax.set_ylabel("Pre-ictal minus clock-matched\ninterictal (case mean)")
     a1 = fig.add_subplot(gs[1, :2]); a2 = fig.add_subplot(gs[1, 2:], sharey=a1)
-    for ax, fn, title in ((a1, "eeg_methods.csv", "e  CHB-MIT, discovery"),
-                          (a2, "siena_methods.csv", "f  Siena, pre-registered replication")):
-        m = pd.read_csv(_p(out, fn))
+    # Panel f shows the pre-registered Siena analysis (version 1, no winsorizing), read from SIENA_PREREG_DIR
+    # (default: the output/ folder beside OUT_DIR); the winsorized version is a sensitivity analysis only.
+    prereg = os.environ.get("SIENA_PREREG_DIR",
+                            os.path.join(os.path.dirname(os.path.abspath(out)), "output"))
+    if not os.path.exists(os.path.join(prereg, "siena_methods.csv")):
+        print(f"(pre-registered Siena results not found in {prereg}; panel f uses {out}) ", end="")
+        prereg = out
+    for ax, path, title in ((a1, _p(out, "eeg_methods.csv"), "e  CHB-MIT, discovery"),
+                            (a2, os.path.join(prereg, "siena_methods.csv"),
+                             "f  Siena, pre-registered replication")):
+        m = pd.read_csv(path)
         m = m[~m.method.isin(["MemTip basic", "MemTip noise-robust"])].reset_index(drop=True)
         y = np.arange(len(m))[::-1]
         ax.errorbar(m.auroc, y, xerr=[m.auroc - m.auroc_lo, m.auroc_hi - m.auroc], fmt="o", color=BLUE, ms=4.5,

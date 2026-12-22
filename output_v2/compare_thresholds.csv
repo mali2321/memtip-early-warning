@@ -7,8 +7,8 @@ n,method,stat,thr_N1,thr_worst,worst_null
 450,Time-varying OU (lambda only),z_lam,2.2669240118242775,2.9548129207015874,N3
 450,Time-varying fGn (H only),z_hon,1.8873195632305917,3.0149507693518904,N6
 450,MemTip full (adaptive),memtip,1.2776977219719696,1.9265923859598548,N3
-450,MemTip b1 test (raw z),z_full_raw,1.8989062140284139,,
-450,MemTip memory-drift test,z_memdrift,2.5398387990404423,,
+450,MemTip b1 test (verdict),z_full_raw,1.2776977219719696,,
+450,MemTip memory-drift test,z_memdrift,2.094661733651328,,
 900,Rolling variance,tau_var,0.7612454212454212,0.9658119658119657,N5
 900,Lag-1 autocorrelation,tau_ac1,0.7446153846153845,0.9189255189255189,N3
 900,DFA exponent (Livina-Lenton),tau_dfa,0.5756097560975609,0.7489024390243901,N3
@@ -17,8 +17,8 @@ n,method,stat,thr_N1,thr_worst,worst_null
 900,Time-varying OU (lambda only),z_lam,2.3162561928626273,4.014053942441954,N9
 900,Time-varying fGn (H only),z_hon,2.0027902365954358,4.40925278385551,N9
 900,MemTip full (adaptive),memtip,1.9637031248952483,2.550261215770732,N3
-900,MemTip b1 test (raw z),z_full_raw,1.9799472367259738,,
-900,MemTip memory-drift test,z_memdrift,2.4971944676002265,,
+900,MemTip b1 test (verdict),z_full_raw,1.9637031248952483,,
+900,MemTip memory-drift test,z_memdrift,2.398547781051947,,
 1800,Rolling variance,tau_var,0.7302025782688766,0.9760650705954574,N5
 1800,Lag-1 autocorrelation,tau_ac1,0.724376918354819,0.9493247391037447,N3
 1800,DFA exponent (Livina-Lenton),tau_dfa,0.5952439024390243,0.7829268292682926,N3
@@ -27,8 +27,8 @@ n,method,stat,thr_N1,thr_worst,worst_null
 1800,Time-varying OU (lambda only),z_lam,2.0612402894504154,4.969939198227892,N3
 1800,Time-varying fGn (H only),z_hon,1.6431535811909384,2.245675149900251,N4
 1800,MemTip full (adaptive),memtip,2.247341112080594,2.5983393925652107,N3
-1800,MemTip b1 test (raw z),z_full_raw,2.26188265257592,,
-1800,MemTip memory-drift test,z_memdrift,2.6353616353549905,,
+1800,MemTip b1 test (verdict),z_full_raw,2.247341112080594,,
+1800,MemTip memory-drift test,z_memdrift,2.621991813291036,,
 3600,Rolling variance,tau_var,0.741605109264389,0.9841505078485688,N5
 3600,Lag-1 autocorrelation,tau_ac1,0.7500554016620494,0.9699384425977223,N3
 3600,DFA exponent (Livina-Lenton),tau_dfa,0.578292682926829,0.8220731707317072,N3
@@ -37,5 +37,5 @@ n,method,stat,thr_N1,thr_worst,worst_null
 3600,Time-varying OU (lambda only),z_lam,2.320665785258651,6.248063825901866,N3
 3600,Time-varying fGn (H only),z_hon,1.7002632204055064,2.3360474183920394,N4
 3600,MemTip full (adaptive),memtip,2.209147748432874,2.8802173807749263,N4
-3600,MemTip b1 test (raw z),z_full_raw,2.248294391693375,,
+3600,MemTip b1 test (verdict),z_full_raw,2.209147748432874,,
 3600,MemTip memory-drift test,z_memdrift,2.7018357558128296,,

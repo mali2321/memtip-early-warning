@@ -11,7 +11,7 @@ n,stat,method,thr_N1
 900,z_full_raw,z_full,1.934862281317401
 900,z_memdrift_raw,z_memdrift,2.6529864233897036
 900,z_fn_raw,z_fn,1.8767175650212036
-900,z_memdrift_fn_raw,z_memdrift_fn,2.612505741285357
+900,z_memdrift_fn_raw,z_memdrift_fn,2.607432954143894
 1800,tau_var,Rolling variance,0.7047759361571516
 1800,tau_ac1,Lag-1 autocorrelation,0.7187354205033762
 1800,tau_dfa,DFA exponent (Livina-Lenton),0.5979268292682923

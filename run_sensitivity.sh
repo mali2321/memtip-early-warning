@@ -3,6 +3,7 @@
 # Run after run_all.sh, with the virtual environment active.
 set -euo pipefail
 cd "$(dirname "$0")"
+export MEMTIP_CLIP_K=0   # version 1 analyses: no winsorizing (version 2 is run_v2.sh)
 WORK=work
 OUT=output
 COH="$WORK/vitaldb_pilot_cohort.csv"

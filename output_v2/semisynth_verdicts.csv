@@ -34,15 +34,15 @@ base,stable,Time-varying fGn (H only),Mixed mechanism,0.0
 base,stable,Time-varying fGn (H only),Memory-driven change,0.0
 base,stable,Time-varying fGn (H only),Stable,0.968
 base,stable,Time-varying fGn (H only),Unidentifiable,0.0
-base,stable,MemTip full (adaptive),Stability-loss warning,0.032
-base,stable,MemTip full (adaptive),Mixed mechanism,0.0
-base,stable,MemTip full (adaptive),Memory-driven change,0.008
-base,stable,MemTip full (adaptive),Stable,0.324
+base,stable,MemTip full (adaptive),Stability-loss warning,0.036
+base,stable,MemTip full (adaptive),Mixed mechanism,0.016
+base,stable,MemTip full (adaptive),Memory-driven change,0.016
+base,stable,MemTip full (adaptive),Stable,0.296
 base,stable,MemTip full (adaptive),Unidentifiable,0.636
-base,stable,MemTip full + noise,Stability-loss warning,0.024
-base,stable,MemTip full + noise,Mixed mechanism,0.0
-base,stable,MemTip full + noise,Memory-driven change,0.012
-base,stable,MemTip full + noise,Stable,0.488
+base,stable,MemTip full + noise,Stability-loss warning,0.048
+base,stable,MemTip full + noise,Mixed mechanism,0.004
+base,stable,MemTip full + noise,Memory-driven change,0.032
+base,stable,MemTip full + noise,Stable,0.44
 base,stable,MemTip full + noise,Unidentifiable,0.476
 memory,memory,Rolling variance,Stability-loss warning,0.356
 memory,memory,Rolling variance,Mixed mechanism,0.0
@@ -79,15 +79,15 @@ memory,memory,Time-varying fGn (H only),Mixed mechanism,0.0
 memory,memory,Time-varying fGn (H only),Memory-driven change,0.0
 memory,memory,Time-varying fGn (H only),Stable,0.988
 memory,memory,Time-varying fGn (H only),Unidentifiable,0.0
-memory,memory,MemTip full (adaptive),Stability-loss warning,0.06
-memory,memory,MemTip full (adaptive),Mixed mechanism,0.004
-memory,memory,MemTip full (adaptive),Memory-driven change,0.008
-memory,memory,MemTip full (adaptive),Stable,0.24
+memory,memory,MemTip full (adaptive),Stability-loss warning,0.08
+memory,memory,MemTip full (adaptive),Mixed mechanism,0.016
+memory,memory,MemTip full (adaptive),Memory-driven change,0.028
+memory,memory,MemTip full (adaptive),Stable,0.188
 memory,memory,MemTip full (adaptive),Unidentifiable,0.688
-memory,memory,MemTip full + noise,Stability-loss warning,0.076
+memory,memory,MemTip full + noise,Stability-loss warning,0.116
 memory,memory,MemTip full + noise,Mixed mechanism,0.0
-memory,memory,MemTip full + noise,Memory-driven change,0.0
-memory,memory,MemTip full + noise,Stable,0.364
+memory,memory,MemTip full + noise,Memory-driven change,0.016
+memory,memory,MemTip full + noise,Stable,0.308
 memory,memory,MemTip full + noise,Unidentifiable,0.56
 slowing,tipping,Rolling variance,Stability-loss warning,0.3
 slowing,tipping,Rolling variance,Mixed mechanism,0.0
@@ -124,15 +124,15 @@ slowing,tipping,Time-varying fGn (H only),Mixed mechanism,0.0
 slowing,tipping,Time-varying fGn (H only),Memory-driven change,0.0
 slowing,tipping,Time-varying fGn (H only),Stable,0.988
 slowing,tipping,Time-varying fGn (H only),Unidentifiable,0.0
-slowing,tipping,MemTip full (adaptive),Stability-loss warning,0.02
+slowing,tipping,MemTip full (adaptive),Stability-loss warning,0.064
 slowing,tipping,MemTip full (adaptive),Mixed mechanism,0.0
-slowing,tipping,MemTip full (adaptive),Memory-driven change,0.0
-slowing,tipping,MemTip full (adaptive),Stable,0.244
+slowing,tipping,MemTip full (adaptive),Memory-driven change,0.004
+slowing,tipping,MemTip full (adaptive),Stable,0.196
 slowing,tipping,MemTip full (adaptive),Unidentifiable,0.736
-slowing,tipping,MemTip full + noise,Stability-loss warning,0.032
+slowing,tipping,MemTip full + noise,Stability-loss warning,0.08
 slowing,tipping,MemTip full + noise,Mixed mechanism,0.0
 slowing,tipping,MemTip full + noise,Memory-driven change,0.0
-slowing,tipping,MemTip full + noise,Stable,0.248
+slowing,tipping,MemTip full + noise,Stable,0.2
 slowing,tipping,MemTip full + noise,Unidentifiable,0.72
 both,tipping,Rolling variance,Stability-loss warning,0.524
 both,tipping,Rolling variance,Mixed mechanism,0.0
@@ -169,13 +169,13 @@ both,tipping,Time-varying fGn (H only),Mixed mechanism,0.0
 both,tipping,Time-varying fGn (H only),Memory-driven change,0.0
 both,tipping,Time-varying fGn (H only),Stable,0.988
 both,tipping,Time-varying fGn (H only),Unidentifiable,0.0
-both,tipping,MemTip full (adaptive),Stability-loss warning,0.028
+both,tipping,MemTip full (adaptive),Stability-loss warning,0.048
 both,tipping,MemTip full (adaptive),Mixed mechanism,0.0
 both,tipping,MemTip full (adaptive),Memory-driven change,0.0
-both,tipping,MemTip full (adaptive),Stable,0.08
+both,tipping,MemTip full (adaptive),Stable,0.06
 both,tipping,MemTip full (adaptive),Unidentifiable,0.892
-both,tipping,MemTip full + noise,Stability-loss warning,0.024
+both,tipping,MemTip full + noise,Stability-loss warning,0.044
 both,tipping,MemTip full + noise,Mixed mechanism,0.0
 both,tipping,MemTip full + noise,Memory-driven change,0.0
-both,tipping,MemTip full + noise,Stable,0.092
+both,tipping,MemTip full + noise,Stable,0.072
 both,tipping,MemTip full + noise,Unidentifiable,0.884

@@ -3,6 +3,7 @@
 # Data: ~/ilk/vitaldb_data (written by download_vitaldb.py)
 set -euo pipefail
 cd "$(dirname "$0")"
+export MEMTIP_CLIP_K=0   # version 1 analyses: no winsorizing (version 2 is run_v2.sh)
 DATA=../vitaldb_data
 WORK=work
 OUT=output

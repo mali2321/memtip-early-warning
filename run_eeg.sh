@@ -2,6 +2,7 @@
 # EEG application (CHB-MIT). Run after download_chbmit.py has finished, with the virtual environment active.
 set -euo pipefail
 cd "$(dirname "$0")"
+export MEMTIP_CLIP_K=0   # version 1 analyses: no winsorizing (version 2 is run_v2.sh)
 DATA=../chbmit_data
 WORK=work
 OUT=output

@@ -42,10 +42,11 @@ def thresholds(raw):
         ref = dn[dn.code == "N1"]
         for stat, lab in cp.METHODS_ALL:
             rows.append(dict(n=n, stat=stat, method=lab, thr_N1=float(np.quantile(cp.eff_stat(ref, stat), 0.95))))
-        for stat in ("z_full", "z_memdrift", "z_fn", "z_memdrift_fn"):
-            rows.append(dict(n=n, stat=stat + "_raw", method=stat,
-                             thr_N1=float(np.nanquantile(ref[stat].astype(float).abs() if "memdrift" in stat
-                                                         else ref[stat].astype(float), 0.95))))
+        # verdict thresholds, abstention-aware (comparators.verdict_thresholds)
+        for variant, zb, zm in (("memtip", "z_full", "z_memdrift"), ("memtip_noise", "z_fn", "z_memdrift_fn")):
+            tb, tm = cp.verdict_thresholds(ref, variant)
+            rows.append(dict(n=n, stat=zb + "_raw", method=zb, thr_N1=tb))
+            rows.append(dict(n=n, stat=zm + "_raw", method=zm, thr_N1=tm))
     return pd.DataFrame(rows)
 
 

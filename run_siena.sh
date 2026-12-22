@@ -2,6 +2,7 @@
 # Pre-specified replication on the Siena Scalp EEG Database (see PREREGISTRATION_siena.md).
 set -euo pipefail
 cd "$(dirname "$0")"
+export MEMTIP_CLIP_K=0   # version 1 analyses: no winsorizing (version 2 is run_v2.sh)
 DATA=../siena_data
 WORK=work_siena
 OUT=output

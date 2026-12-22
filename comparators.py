@@ -228,6 +228,28 @@ def verdicts_table(df, stat, thr, thr_b=None, thr_m=None):
     return np.where(eff_stat(df, stat) > thr, "Stability-loss warning", "Stable")
 
 
+def verdict_thresholds(ref, variant="memtip", q=0.95, se_max=1.0):
+    """Thresholds (thr_b, thr_m) for the five-way MemTip verdict, set on the calibration rows `ref`.
+
+    Both are q-quantiles of abstention-aware statistics: a row whose se(b1) exceeds se_max, or whose fit
+    failed, counts as no signal (NEG), exactly as in eff_stat. thr_b therefore equals the MemTip alarm
+    threshold, and the share of 'Stability-loss warning' plus 'Mixed mechanism' verdicts equals the alarm
+    rate reported for the same rows. thr_m is the same rule applied to |z_memdrift|.
+    """
+    zc, sc_, mc_ = (("z_full", "se_b1_full", "z_memdrift") if variant == "memtip"
+                    else ("z_fn", "se_b1_fn", "z_memdrift_fn"))
+    se = ref[sc_].astype(float).values
+    ok = np.isfinite(se) & (se <= se_max)
+    out = []
+    for col, use_abs in ((zc, False), (mc_, True)):
+        s = ref[col].astype(float).values.copy()
+        if use_abs:
+            s = np.abs(s)
+        s[~ok | ~np.isfinite(s)] = NEG
+        out.append(float(np.quantile(s, q)))
+    return out[0], out[1]
+
+
 def memtip_verdict(z_full, se, z_md, thr_b, thr_m, se_max=1.0):
     """Five-way MemTip verdict (same rule as analyze_pilot.py and eeg_compare.py)."""
     z_full = np.asarray(z_full, float); se = np.asarray(se, float); z_md = np.abs(np.asarray(z_md, float))

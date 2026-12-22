@@ -34,10 +34,10 @@ n,code,truth,method,verdict,share
 900,O1,stable,Time-varying fGn (H only),Memory-driven change,0.0
 900,O1,stable,Time-varying fGn (H only),Stable,0.946
 900,O1,stable,Time-varying fGn (H only),Unidentifiable,0.0
-900,O1,stable,MemTip full (adaptive),Stability-loss warning,0.014
+900,O1,stable,MemTip full (adaptive),Stability-loss warning,0.018
 900,O1,stable,MemTip full (adaptive),Mixed mechanism,0.018
-900,O1,stable,MemTip full (adaptive),Memory-driven change,0.056
-900,O1,stable,MemTip full (adaptive),Stable,0.68
+900,O1,stable,MemTip full (adaptive),Memory-driven change,0.06
+900,O1,stable,MemTip full (adaptive),Stable,0.672
 900,O1,stable,MemTip full (adaptive),Unidentifiable,0.232
 900,O2,memory,Rolling variance,Stability-loss warning,0.378
 900,O2,memory,Rolling variance,Mixed mechanism,0.0
@@ -74,10 +74,10 @@ n,code,truth,method,verdict,share
 900,O2,memory,Time-varying fGn (H only),Memory-driven change,0.0
 900,O2,memory,Time-varying fGn (H only),Stable,0.958
 900,O2,memory,Time-varying fGn (H only),Unidentifiable,0.0
-900,O2,memory,MemTip full (adaptive),Stability-loss warning,0.086
-900,O2,memory,MemTip full (adaptive),Mixed mechanism,0.002
-900,O2,memory,MemTip full (adaptive),Memory-driven change,0.192
-900,O2,memory,MemTip full (adaptive),Stable,0.476
+900,O2,memory,MemTip full (adaptive),Stability-loss warning,0.082
+900,O2,memory,MemTip full (adaptive),Mixed mechanism,0.006
+900,O2,memory,MemTip full (adaptive),Memory-driven change,0.2
+900,O2,memory,MemTip full (adaptive),Stable,0.468
 900,O2,memory,MemTip full (adaptive),Unidentifiable,0.244
 900,O3,stable,Rolling variance,Stability-loss warning,0.038
 900,O3,stable,Rolling variance,Mixed mechanism,0.0
@@ -114,10 +114,10 @@ n,code,truth,method,verdict,share
 900,O3,stable,Time-varying fGn (H only),Memory-driven change,0.0
 900,O3,stable,Time-varying fGn (H only),Stable,0.982
 900,O3,stable,Time-varying fGn (H only),Unidentifiable,0.0
-900,O3,stable,MemTip full (adaptive),Stability-loss warning,0.028
+900,O3,stable,MemTip full (adaptive),Stability-loss warning,0.03
 900,O3,stable,MemTip full (adaptive),Mixed mechanism,0.02
-900,O3,stable,MemTip full (adaptive),Memory-driven change,0.048
-900,O3,stable,MemTip full (adaptive),Stable,0.832
+900,O3,stable,MemTip full (adaptive),Memory-driven change,0.056
+900,O3,stable,MemTip full (adaptive),Stable,0.822
 900,O3,stable,MemTip full (adaptive),Unidentifiable,0.072
 900,O4,memory,Rolling variance,Stability-loss warning,0.178
 900,O4,memory,Rolling variance,Mixed mechanism,0.0
@@ -154,10 +154,10 @@ n,code,truth,method,verdict,share
 900,O4,memory,Time-varying fGn (H only),Memory-driven change,0.0
 900,O4,memory,Time-varying fGn (H only),Stable,0.99
 900,O4,memory,Time-varying fGn (H only),Unidentifiable,0.0
-900,O4,memory,MemTip full (adaptive),Stability-loss warning,0.094
-900,O4,memory,MemTip full (adaptive),Mixed mechanism,0.02
-900,O4,memory,MemTip full (adaptive),Memory-driven change,0.142
-900,O4,memory,MemTip full (adaptive),Stable,0.642
+900,O4,memory,MemTip full (adaptive),Stability-loss warning,0.092
+900,O4,memory,MemTip full (adaptive),Mixed mechanism,0.024
+900,O4,memory,MemTip full (adaptive),Memory-driven change,0.154
+900,O4,memory,MemTip full (adaptive),Stable,0.628
 900,O4,memory,MemTip full (adaptive),Unidentifiable,0.102
 900,O5,stable,Rolling variance,Stability-loss warning,0.046
 900,O5,stable,Rolling variance,Mixed mechanism,0.0
@@ -195,9 +195,9 @@ n,code,truth,method,verdict,share
 900,O5,stable,Time-varying fGn (H only),Stable,0.812
 900,O5,stable,Time-varying fGn (H only),Unidentifiable,0.0
 900,O5,stable,MemTip full (adaptive),Stability-loss warning,0.046
-900,O5,stable,MemTip full (adaptive),Mixed mechanism,0.052
-900,O5,stable,MemTip full (adaptive),Memory-driven change,0.108
-900,O5,stable,MemTip full (adaptive),Stable,0.622
+900,O5,stable,MemTip full (adaptive),Mixed mechanism,0.056
+900,O5,stable,MemTip full (adaptive),Memory-driven change,0.122
+900,O5,stable,MemTip full (adaptive),Stable,0.604
 900,O5,stable,MemTip full (adaptive),Unidentifiable,0.172
 900,T1,tipping,Rolling variance,Stability-loss warning,0.926
 900,T1,tipping,Rolling variance,Mixed mechanism,0.0
@@ -234,10 +234,10 @@ n,code,truth,method,verdict,share
 900,T1,tipping,Time-varying fGn (H only),Memory-driven change,0.0
 900,T1,tipping,Time-varying fGn (H only),Stable,0.918
 900,T1,tipping,Time-varying fGn (H only),Unidentifiable,0.0
-900,T1,tipping,MemTip full (adaptive),Stability-loss warning,0.134
-900,T1,tipping,MemTip full (adaptive),Mixed mechanism,0.03
-900,T1,tipping,MemTip full (adaptive),Memory-driven change,0.046
-900,T1,tipping,MemTip full (adaptive),Stable,0.52
+900,T1,tipping,MemTip full (adaptive),Stability-loss warning,0.126
+900,T1,tipping,MemTip full (adaptive),Mixed mechanism,0.04
+900,T1,tipping,MemTip full (adaptive),Memory-driven change,0.058
+900,T1,tipping,MemTip full (adaptive),Stable,0.506
 900,T1,tipping,MemTip full (adaptive),Unidentifiable,0.27
 900,T2,tipping,Rolling variance,Stability-loss warning,0.77
 900,T2,tipping,Rolling variance,Mixed mechanism,0.0
@@ -274,10 +274,10 @@ n,code,truth,method,verdict,share
 900,T2,tipping,Time-varying fGn (H only),Memory-driven change,0.0
 900,T2,tipping,Time-varying fGn (H only),Stable,0.874
 900,T2,tipping,Time-varying fGn (H only),Unidentifiable,0.0
-900,T2,tipping,MemTip full (adaptive),Stability-loss warning,0.15
-900,T2,tipping,MemTip full (adaptive),Mixed mechanism,0.026
-900,T2,tipping,MemTip full (adaptive),Memory-driven change,0.042
-900,T2,tipping,MemTip full (adaptive),Stable,0.534
+900,T2,tipping,MemTip full (adaptive),Stability-loss warning,0.146
+900,T2,tipping,MemTip full (adaptive),Mixed mechanism,0.032
+900,T2,tipping,MemTip full (adaptive),Memory-driven change,0.05
+900,T2,tipping,MemTip full (adaptive),Stable,0.524
 900,T2,tipping,MemTip full (adaptive),Unidentifiable,0.248
 900,T3,tipping,Rolling variance,Stability-loss warning,0.556
 900,T3,tipping,Rolling variance,Mixed mechanism,0.0
@@ -315,9 +315,9 @@ n,code,truth,method,verdict,share
 900,T3,tipping,Time-varying fGn (H only),Stable,0.908
 900,T3,tipping,Time-varying fGn (H only),Unidentifiable,0.0
 900,T3,tipping,MemTip full (adaptive),Stability-loss warning,0.256
-900,T3,tipping,MemTip full (adaptive),Mixed mechanism,0.018
-900,T3,tipping,MemTip full (adaptive),Memory-driven change,0.03
-900,T3,tipping,MemTip full (adaptive),Stable,0.428
+900,T3,tipping,MemTip full (adaptive),Mixed mechanism,0.022
+900,T3,tipping,MemTip full (adaptive),Memory-driven change,0.036
+900,T3,tipping,MemTip full (adaptive),Stable,0.418
 900,T3,tipping,MemTip full (adaptive),Unidentifiable,0.268
 900,T4,tipping,Rolling variance,Stability-loss warning,0.872
 900,T4,tipping,Rolling variance,Mixed mechanism,0.0
@@ -354,10 +354,10 @@ n,code,truth,method,verdict,share
 900,T4,tipping,Time-varying fGn (H only),Memory-driven change,0.0
 900,T4,tipping,Time-varying fGn (H only),Stable,0.89
 900,T4,tipping,Time-varying fGn (H only),Unidentifiable,0.0
-900,T4,tipping,MemTip full (adaptive),Stability-loss warning,0.3
-900,T4,tipping,MemTip full (adaptive),Mixed mechanism,0.046
-900,T4,tipping,MemTip full (adaptive),Memory-driven change,0.136
-900,T4,tipping,MemTip full (adaptive),Stable,0.15
+900,T4,tipping,MemTip full (adaptive),Stability-loss warning,0.292
+900,T4,tipping,MemTip full (adaptive),Mixed mechanism,0.056
+900,T4,tipping,MemTip full (adaptive),Memory-driven change,0.146
+900,T4,tipping,MemTip full (adaptive),Stable,0.138
 900,T4,tipping,MemTip full (adaptive),Unidentifiable,0.368
 3600,O1,stable,Rolling variance,Stability-loss warning,0.04
 3600,O1,stable,Rolling variance,Mixed mechanism,0.0
@@ -434,10 +434,10 @@ n,code,truth,method,verdict,share
 3600,O2,memory,Time-varying fGn (H only),Memory-driven change,0.0
 3600,O2,memory,Time-varying fGn (H only),Stable,0.982
 3600,O2,memory,Time-varying fGn (H only),Unidentifiable,0.0
-3600,O2,memory,MemTip full (adaptive),Stability-loss warning,0.078
+3600,O2,memory,MemTip full (adaptive),Stability-loss warning,0.082
 3600,O2,memory,MemTip full (adaptive),Mixed mechanism,0.014
 3600,O2,memory,MemTip full (adaptive),Memory-driven change,0.556
-3600,O2,memory,MemTip full (adaptive),Stable,0.316
+3600,O2,memory,MemTip full (adaptive),Stable,0.312
 3600,O2,memory,MemTip full (adaptive),Unidentifiable,0.036
 3600,O3,stable,Rolling variance,Stability-loss warning,0.038
 3600,O3,stable,Rolling variance,Mixed mechanism,0.0
@@ -474,10 +474,10 @@ n,code,truth,method,verdict,share
 3600,O3,stable,Time-varying fGn (H only),Memory-driven change,0.0
 3600,O3,stable,Time-varying fGn (H only),Stable,0.974
 3600,O3,stable,Time-varying fGn (H only),Unidentifiable,0.0
-3600,O3,stable,MemTip full (adaptive),Stability-loss warning,0.026
+3600,O3,stable,MemTip full (adaptive),Stability-loss warning,0.028
 3600,O3,stable,MemTip full (adaptive),Mixed mechanism,0.024
 3600,O3,stable,MemTip full (adaptive),Memory-driven change,0.02
-3600,O3,stable,MemTip full (adaptive),Stable,0.912
+3600,O3,stable,MemTip full (adaptive),Stable,0.91
 3600,O3,stable,MemTip full (adaptive),Unidentifiable,0.018
 3600,O4,memory,Rolling variance,Stability-loss warning,0.662
 3600,O4,memory,Rolling variance,Mixed mechanism,0.0
@@ -514,10 +514,10 @@ n,code,truth,method,verdict,share
 3600,O4,memory,Time-varying fGn (H only),Memory-driven change,0.0
 3600,O4,memory,Time-varying fGn (H only),Stable,1.0
 3600,O4,memory,Time-varying fGn (H only),Unidentifiable,0.0
-3600,O4,memory,MemTip full (adaptive),Stability-loss warning,0.09
+3600,O4,memory,MemTip full (adaptive),Stability-loss warning,0.094
 3600,O4,memory,MemTip full (adaptive),Mixed mechanism,0.004
 3600,O4,memory,MemTip full (adaptive),Memory-driven change,0.28
-3600,O4,memory,MemTip full (adaptive),Stable,0.604
+3600,O4,memory,MemTip full (adaptive),Stable,0.6
 3600,O4,memory,MemTip full (adaptive),Unidentifiable,0.022
 3600,O5,stable,Rolling variance,Stability-loss warning,0.04
 3600,O5,stable,Rolling variance,Mixed mechanism,0.0
@@ -554,10 +554,10 @@ n,code,truth,method,verdict,share
 3600,O5,stable,Time-varying fGn (H only),Memory-driven change,0.0
 3600,O5,stable,Time-varying fGn (H only),Stable,0.85
 3600,O5,stable,Time-varying fGn (H only),Unidentifiable,0.0
-3600,O5,stable,MemTip full (adaptive),Stability-loss warning,0.03
+3600,O5,stable,MemTip full (adaptive),Stability-loss warning,0.034
 3600,O5,stable,MemTip full (adaptive),Mixed mechanism,0.072
 3600,O5,stable,MemTip full (adaptive),Memory-driven change,0.088
-3600,O5,stable,MemTip full (adaptive),Stable,0.75
+3600,O5,stable,MemTip full (adaptive),Stable,0.746
 3600,O5,stable,MemTip full (adaptive),Unidentifiable,0.06
 3600,T1,tipping,Rolling variance,Stability-loss warning,1.0
 3600,T1,tipping,Rolling variance,Mixed mechanism,0.0
@@ -594,10 +594,10 @@ n,code,truth,method,verdict,share
 3600,T1,tipping,Time-varying fGn (H only),Memory-driven change,0.0
 3600,T1,tipping,Time-varying fGn (H only),Stable,0.804
 3600,T1,tipping,Time-varying fGn (H only),Unidentifiable,0.0
-3600,T1,tipping,MemTip full (adaptive),Stability-loss warning,0.444
+3600,T1,tipping,MemTip full (adaptive),Stability-loss warning,0.46
 3600,T1,tipping,MemTip full (adaptive),Mixed mechanism,0.004
 3600,T1,tipping,MemTip full (adaptive),Memory-driven change,0.034
-3600,T1,tipping,MemTip full (adaptive),Stable,0.51
+3600,T1,tipping,MemTip full (adaptive),Stable,0.494
 3600,T1,tipping,MemTip full (adaptive),Unidentifiable,0.008
 3600,T2,tipping,Rolling variance,Stability-loss warning,0.968
 3600,T2,tipping,Rolling variance,Mixed mechanism,0.0
@@ -634,10 +634,10 @@ n,code,truth,method,verdict,share
 3600,T2,tipping,Time-varying fGn (H only),Memory-driven change,0.0
 3600,T2,tipping,Time-varying fGn (H only),Stable,0.752
 3600,T2,tipping,Time-varying fGn (H only),Unidentifiable,0.0
-3600,T2,tipping,MemTip full (adaptive),Stability-loss warning,0.454
+3600,T2,tipping,MemTip full (adaptive),Stability-loss warning,0.468
 3600,T2,tipping,MemTip full (adaptive),Mixed mechanism,0.014
 3600,T2,tipping,MemTip full (adaptive),Memory-driven change,0.032
-3600,T2,tipping,MemTip full (adaptive),Stable,0.496
+3600,T2,tipping,MemTip full (adaptive),Stable,0.482
 3600,T2,tipping,MemTip full (adaptive),Unidentifiable,0.004
 3600,T3,tipping,Rolling variance,Stability-loss warning,0.976
 3600,T3,tipping,Rolling variance,Mixed mechanism,0.0
@@ -674,10 +674,10 @@ n,code,truth,method,verdict,share
 3600,T3,tipping,Time-varying fGn (H only),Memory-driven change,0.0
 3600,T3,tipping,Time-varying fGn (H only),Stable,0.862
 3600,T3,tipping,Time-varying fGn (H only),Unidentifiable,0.0
-3600,T3,tipping,MemTip full (adaptive),Stability-loss warning,0.644
+3600,T3,tipping,MemTip full (adaptive),Stability-loss warning,0.654
 3600,T3,tipping,MemTip full (adaptive),Mixed mechanism,0.026
 3600,T3,tipping,MemTip full (adaptive),Memory-driven change,0.044
-3600,T3,tipping,MemTip full (adaptive),Stable,0.27
+3600,T3,tipping,MemTip full (adaptive),Stable,0.26
 3600,T3,tipping,MemTip full (adaptive),Unidentifiable,0.016
 3600,T4,tipping,Rolling variance,Stability-loss warning,1.0
 3600,T4,tipping,Rolling variance,Mixed mechanism,0.0
@@ -714,8 +714,8 @@ n,code,truth,method,verdict,share
 3600,T4,tipping,Time-varying fGn (H only),Memory-driven change,0.0
 3600,T4,tipping,Time-varying fGn (H only),Stable,0.866
 3600,T4,tipping,Time-varying fGn (H only),Unidentifiable,0.0
-3600,T4,tipping,MemTip full (adaptive),Stability-loss warning,0.278
-3600,T4,tipping,MemTip full (adaptive),Mixed mechanism,0.534
-3600,T4,tipping,MemTip full (adaptive),Memory-driven change,0.148
-3600,T4,tipping,MemTip full (adaptive),Stable,0.018
+3600,T4,tipping,MemTip full (adaptive),Stability-loss warning,0.28
+3600,T4,tipping,MemTip full (adaptive),Mixed mechanism,0.538
+3600,T4,tipping,MemTip full (adaptive),Memory-driven change,0.144
+3600,T4,tipping,MemTip full (adaptive),Stable,0.016
 3600,T4,tipping,MemTip full (adaptive),Unidentifiable,0.022

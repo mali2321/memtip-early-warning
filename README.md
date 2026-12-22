@@ -14,9 +14,28 @@ ORCID 0000-0003-1465-7153). License: MIT (code). Data are not redistributed; dow
    in this package; place it one folder above this one, as in the original layout.
 3. Build the VitalDB windows (`bash run_all.sh`, first steps) and run `bash run_v2.sh`, then
    `bash run_v2_eeg_sens.sh`. Every number in the paper is in `output_v2/`.
-4. `python prepare_submission.py` writes the figures in manuscript order and the supplementary tables.
+4. `bash run_revision_checks.sh` adds the checks of Tables S21-S24: winsorizing constant
+   (`sim_robust_tails.py`, k = 3 and 6), Monte Carlo intervals with fixed thresholds (`power_ci.py`), the numerical
+   check of Corollary 1 (`fisher_trend.py`) and the power comparison with thresholds re-estimated in every bootstrap
+   draw (`power_sensitivity.py`, post hoc). `bash run_revision_checks.sh --summary` recomputes these tables from
+   the stored results without new simulations.
+5. `python prepare_submission.py` writes the figures in manuscript order, the supplementary tables (S1-S24) and
+   this package. `python revision_numbers.py` prints every number quoted in the text from the result files.
 
 Quick check that the code runs (about a minute, no data needed): `python check_package.py`.
+
+Two ways to reproduce. From raw data: steps 1-5 (several hours; every `*_raw.csv` is rebuilt). From the stored
+results in this package: every script reuses an existing `*_raw.csv` and only recomputes summaries, so
+`bash run_fix_verdicts.sh` (or deleting the step markers in `output_v2/.done/` and rerunning `run_v2.sh`)
+regenerates all tables and figures in minutes. Use a fresh output folder when you want a clean rerun from data.
+
+MemTip verdicts. The thresholds of the five-way verdict are abstention-aware
+(`comparators.verdict_thresholds`): a record with se(b1) > 1 counts as no signal, exactly as in the alarm
+statistic, so the share of 'stability-loss warning' plus 'mixed mechanism' verdicts equals the reported alarm rate.
+
+Version 1. Every version-1 script (`run_all.sh`, `run_eeg.sh`, `run_siena.sh`, `run_paper_batch*.sh`,
+`run_sensitivity.sh`) sets `MEMTIP_CLIP_K=0` explicitly. Panel 7f shows the pre-registered Siena analysis
+(version 1, `output/siena_methods.csv`); set `SIENA_PREREG_DIR` to read it from elsewhere.
 
 Figures in the paper: Fig. 1 `fig1_twin_series.png`, Fig. 2 `fig6_honesty_plane.png`, Fig. 3
 `fig7_verdict_waffle.png`, Fig. 4 `fig3_abstention_identifiability.png`, Fig. 5 `fig10_vitaldb_audit.png`,
@@ -137,3 +156,8 @@ Worker count defaults to (CPU cores - 1); pass it as the last argument to change
 | `prepare_submission.py`, `run_v2_eeg_sens.sh` | submission figures, supplementary tables and package; EEG sensitivity analyses (version 2) |
 | `run_v2.sh`, `vitaldb_abstention.py` | version 2 pipeline (all analyses with clipping) and the abstention table of Fig. 4 |
 | `sim_robust_tails.py` | robust pre-processing (MAD clipping, normal scores) against heavy tails, recalibrated thresholds |
+| `fisher_trend.py`, `fisher_known.py` | numerical check of Theorem 1 and Corollary 1 (Table S23) |
+| `power_ci.py`, `power_sensitivity.py` | power comparisons with fixed thresholds (Table S22) and with recalibrated thresholds (Table S24) |
+| `run_revision_checks.sh`, `run_fix_verdicts.sh` | revision checks; recomputation of all summaries from stored results |
+| `revision_numbers.py` | prints every number quoted in the manuscript text from the result files |
+| `PREREGISTRATION_siena.md` | Siena pre-registration (committed before the Siena analysis) |

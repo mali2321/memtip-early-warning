@@ -1,6 +1,6 @@
 comparison,test,parameter,alternative,n_cases,median_case_difference,cases_higher_preictal,p,p_holm
-primary: clock-matched within 2 h,H1,st_H,less,1,0.10290888210764537,1,,1.0
-primary: clock-matched within 2 h,H2,log_tc,greater,1,-2.4986415235018136,0,,1.0
+primary: clock-matched within 2 h,H1,st_H,less,1,0.10290888210764537,1,,
+primary: clock-matched within 2 h,H2,log_tc,greater,1,-2.4986415235018136,0,,
 primary: clock-matched within 2 h,H3,st_chi,less,1,0.2909850188560754,1,,
 primary: clock-matched within 2 h,st_alpha,st_alpha,two-sided,1,0.0008857708121252639,1,,
 primary: clock-matched within 2 h,z_full,z_full,two-sided,1,0.00551228885355433,1,,

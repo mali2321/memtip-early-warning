@@ -106,10 +106,10 @@ def main():
     tn = pd.read_csv(os.path.join(out, "sim_noise_thresholds.csv"))
     tn = tn[tn.n == 900].set_index("stat").thr_N1
     thr_real = {s: float(np.quantile(cp.eff_stat(base_cal, s), 0.95)) for s, _ in cp.METHODS_ALL}
-    raw_thr = dict(z_full=float(np.nanquantile(base_cal.z_full, 0.95)),
-                   z_md=float(np.nanquantile(base_cal.z_memdrift.abs(), 0.95)),
-                   z_fn=float(np.nanquantile(base_cal.z_fn, 0.95)),
-                   z_mdfn=float(np.nanquantile(base_cal.z_memdrift_fn.abs(), 0.95)))
+    # verdict thresholds, abstention-aware: the verdict then agrees with alarm_real for the same rows
+    tb, tm = cp.verdict_thresholds(base_cal, "memtip")
+    tbn, tmn = cp.verdict_thresholds(base_cal, "memtip_noise")
+    raw_thr = dict(z_full=tb, z_md=tm, z_fn=tbn, z_mdfn=tmn)
     rows, vrows = [], []
     for arm, truth in ARMS:
         da = r[r.arm == arm]

@@ -107,9 +107,8 @@ def summarize(raw):
                     se = ds.se_b1_full.astype(float)
                     r["abstain"] = float(((se > 1) | ~np.isfinite(se)).mean())
                 rows.append(r)
-        tb = float(np.nanquantile(ref.z_full.astype(float), 0.95))
-        tm = float(np.nanquantile(ref.z_memdrift.astype(float).abs(), 0.95))
-        thr_rows.append(dict(transform=tr, n=n, method="MemTip b1 test (raw z)", stat="z_full_raw", thr_N1=tb))
+        tb, tm = cp.verdict_thresholds(ref)  # abstention-aware, so the verdict agrees with the alarm rate
+        thr_rows.append(dict(transform=tr, n=n, method="MemTip b1 test (verdict)", stat="z_full_raw", thr_N1=tb))
         thr_rows.append(dict(transform=tr, n=n, method="MemTip memory-drift test", stat="z_memdrift", thr_N1=tm))
         for c, ds in dn.groupby("code"):
             for stat, lab in METHODS:

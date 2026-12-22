@@ -169,12 +169,38 @@ def tables():
         ng = ng[ng.method == "MemTip full (adaptive)"]
         ng = ng[ng.n >= 400][["config", "event", "n", "grid_years", "seg", "st_alpha", "st_H", "tc_years",
                                "se_b1_full", "value", "p", "verdict"]].rename(columns={"value": "z"})
-        out += [f"## Table S{k}. NGRIP: MemTip on the stadials with at least 400 samples, three settings", "",
+        out += [f"## Table S{k}. NGRIP: MemTip on the stadials that met the length criterion (at least 2250 years "
+                "after removing the last 50 years before onset), three settings", "",
                 md(ng, False), ""]
         k += 1
     pf = read(V1, "propofol_feasibility.csv")
     if pf is not None:
         out += [f"## Table S{k}. Propofol induction in VitalDB: feasibility of a positive control", "", md(pf, False), ""]
+        k += 1
+    # Revision checks (run_revision_checks.sh)
+    ck = read(V2, "clipk_summary.csv")
+    if ck is not None and "stat" in ck.columns:
+        ck = ck[ck.stat == "memtip"]
+        out += [f"## Table S{k}. Winsorizing constant k: MemTip rows of output_v2/clipk_summary.csv "
+                "(clip3, clip6; compare clip in output/robtails_summary.csv)", "", md(ck, False), ""]
+        k += 1
+    for name, title in (
+            ("power_ci.csv", "Mean worst-case power, Monte Carlo standard error and paired difference MemTip minus "
+                             "each method, thresholds held fixed (power_ci.py)"),
+            ("fisher_trend_summary.csv", "Numerical check of Corollary 1: simulated slope estimates against the "
+                                         "finite-grid and asymptotic predictions (fisher_trend.py)"),
+            ("fisher_trend_theory.csv", "Numerical check of Corollary 1: finite-grid against asymptotic prediction, "
+                                        "no simulation (fisher_trend.py)"),
+            (os.path.join("power_sensitivity", "paired_recalibration.csv"),
+             "Power comparison with thresholds re-estimated in every bootstrap draw, post hoc (power_sensitivity.py)")):
+        t = read(V2, name)
+        if t is None:
+            continue
+        # the two parts of the Corollary 1 check share one table number
+        label = f"S{k}" + (" (continued)" if name == "fisher_trend_theory.csv" else "")
+        out += [f"## Table {label}. {title}", "", md(t, False), ""]
+        if name != "fisher_trend_summary.csv":
+            k += 1
     return "\n".join(out) + "\n"
 
 
@@ -191,6 +217,9 @@ def package(dst):
         os.makedirs(os.path.join(dst, name), exist_ok=True)
         for f in os.listdir(src):
             p = os.path.join(src, f)
+            if os.path.isdir(p) and f == "power_sensitivity" and name == "output_v2":
+                shutil.copytree(p, os.path.join(dst, name, f), dirs_exist_ok=True)
+                continue
             if not os.path.isfile(p) or f.startswith("."):
                 continue
             small = os.path.getsize(p) < 5e6
