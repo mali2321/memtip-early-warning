@@ -18,10 +18,14 @@ sys.path.insert(0, HERE)
 
 MODULES = ["memtip_core", "comparators", "sim_compare", "sim_noise", "sim_offmodel", "sim_robust_tails",
            "sim_robustness", "vitaldb_compare", "vitaldb_abstention", "semisynth", "eeg_build", "eeg_analyze",
-           "eeg_compare", "eeg_clock_match", "siena_build", "siena_match", "ngrip_analyze", "prepare_submission"]
+           "eeg_compare", "eeg_clock_match", "siena_build", "siena_match", "ngrip_analyze", "fisher_trend", "power_ci",
+           "power_sensitivity", "prepare_submission"]
 TABLES = ["compare_summary.csv", "compare_thresholds.csv", "offmodel_summary.csv", "sim_noise_thresholds.csv",
           "vitaldb_compare_methods.csv", "semisynth_summary.csv", "eeg_methods.csv", "siena_methods.csv",
-          "ngrip_verdicts.csv"]
+          "ngrip_verdicts.csv", "power_ci.csv", "fisher_trend_summary.csv", "clipk_summary.csv"]
+TABLES_V1 = ["compare_summary.csv", "offmodel_summary.csv", "robtails_summary.csv", "siena_methods.csv",
+             "siena_replication.csv", "siena30hz_replication.csv", "siena_noexcl_replication.csv",
+             "propofol_feasibility.csv"]
 
 
 def main():
@@ -52,12 +56,12 @@ def main():
         print(f"{name}: ok={ok}, MemTip z={r.get('z_full', float('nan')):.2f}, "
               f"se(b1)={r.get('se_b1_full', float('nan')):.2f}, lambda-only z={r.get('z_lam', float('nan')):.2f}")
     print(f"methods ran in {time.time() - t0:.0f} s")
-    for t in TABLES:
-        p = os.path.join(HERE, "output_v2", t)
-        present = os.path.exists(p)
-        if not present:
-            failed.append(t)
-        print(f"output_v2/{t}: {'present' if present else 'MISSING'}")
+    for folder, names in (("output_v2", TABLES), ("output", TABLES_V1)):
+        for t in names:
+            present = os.path.exists(os.path.join(HERE, folder, t))
+            if not present:
+                failed.append(f"{folder}/{t}")
+            print(f"{folder}/{t}: {'present' if present else 'MISSING'}")
     print("PACKAGE CHECK PASSED" if not failed else f"PACKAGE CHECK FAILED: {failed}")
     sys.exit(1 if failed else 0)
 

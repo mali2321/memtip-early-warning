@@ -5,7 +5,7 @@ Usage:
 
 Writes:
   OUT_DIR/figures/          Fig1.png ... Fig7.png and FigS1.png, FigS2.png in the order of the manuscript
-  OUT_DIR/supplementary_tables.md   Tables S1-S11 (markdown), read from output_v2/ and output/
+  OUT_DIR/supplementary_tables.md   Tables S1-S25 (markdown), read from output_v2/ and output/
   OUT_DIR/replication_package/      code, documentation and result tables for GitHub and the journal
   OUT_DIR/replication_package.zip
 """
@@ -177,7 +177,7 @@ def tables():
     if pf is not None:
         out += [f"## Table S{k}. Propofol induction in VitalDB: feasibility of a positive control", "", md(pf, False), ""]
         k += 1
-    # Revision checks (run_revision_checks.sh)
+    # Robustness analyses (run_robustness.sh)
     ck = read(V2, "clipk_summary.csv")
     if ck is not None and "stat" in ck.columns:
         ck = ck[ck.stat == "memtip"]
@@ -201,6 +201,13 @@ def tables():
         out += [f"## Table {label}. {title}", "", md(t, False), ""]
         if name != "fisher_trend_summary.csv":
             k += 1
+    # Pre-specified Siena sensitivity analyses (run_siena_sensitivity.sh)
+    for name, band in (("siena30hz", "1-30 Hz, 5-15 Hz excluded"), ("siena_noexcl", "1-45 Hz, no exclusion")):
+        for suffix, what in (("methods", "trend methods, AUROC"), ("replication", "level differences")):
+            t = read(V1, f"{name}_{suffix}.csv")
+            if t is not None:
+                out += [f"## Table S{k}. Siena, pre-specified sensitivity analysis, band {band}: {what}", "",
+                        md(t, False), ""]
     return "\n".join(out) + "\n"
 
 

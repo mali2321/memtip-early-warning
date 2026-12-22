@@ -1,0 +1,23 @@
+comparison,test,parameter,alternative,n_cases,median_case_difference,cases_higher_preictal,p,p_holm
+primary: clock-matched within 2 h,H1,st_H,less,1,0.5260571198167507,1,,
+primary: clock-matched within 2 h,H2,log_tc,greater,1,-7.719848315713768,0,,
+primary: clock-matched within 2 h,H3,st_chi,less,1,0.26738490794352576,1,,
+primary: clock-matched within 2 h,st_alpha,st_alpha,two-sided,1,0.00742015754892833,1,,
+primary: clock-matched within 2 h,z_full,z_full,two-sided,1,0.8827884235211138,1,,
+primary: clock-matched within 2 h,z_memdrift,z_memdrift,two-sided,1,17.782637588284487,1,,
+primary: clock-matched within 2 h,tau_var,tau_var,two-sided,1,-0.04275915417582554,0,,
+primary: clock-matched within 2 h,tau_ac1,tau_ac1,two-sided,1,0.24025102551037963,1,,
+primary: clock-matched within 2 h,mb_stat,mb_stat,two-sided,1,1.6028254838069491,1,,
+primary: clock-matched within 2 h,ac1_level,ac1_level,two-sided,1,0.08654329776763914,1,,
+primary: clock-matched within 2 h,logvar_level,logvar_level,two-sided,1,-0.9034903526306151,0,,
+unmatched (descriptive / sensitivity),H1,st_H,less,5,-0.13567756301682218,1,0.3125,0.625
+unmatched (descriptive / sensitivity),H2,log_tc,greater,5,-2.0641941967153214,1,0.6875,0.6875
+unmatched (descriptive / sensitivity),H3,st_chi,less,5,-0.3475464124803146,2,0.15625,
+unmatched (descriptive / sensitivity),st_alpha,st_alpha,two-sided,5,0.027768215032001886,3,0.8125,
+unmatched (descriptive / sensitivity),z_full,z_full,two-sided,5,0.0018321378530161854,4,0.625,
+unmatched (descriptive / sensitivity),z_memdrift,z_memdrift,two-sided,5,4.266735710582522,3,1.0,
+unmatched (descriptive / sensitivity),tau_var,tau_var,two-sided,5,-0.03061913546075723,2,1.0,
+unmatched (descriptive / sensitivity),tau_ac1,tau_ac1,two-sided,5,0.012749283586055926,3,0.8125,
+unmatched (descriptive / sensitivity),mb_stat,mb_stat,two-sided,5,0.13968018565896648,3,0.625,
+unmatched (descriptive / sensitivity),ac1_level,ac1_level,two-sided,5,-0.11709340009838343,1,0.125,
+unmatched (descriptive / sensitivity),logvar_level,logvar_level,two-sided,5,0.7247517665227252,4,0.3125,
