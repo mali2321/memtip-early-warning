@@ -93,6 +93,7 @@ tables in this package, as does `bash run_robustness.sh --summary`. The other st
 | `PROTOCOL_optical_trap.md`, `optical_trap_control.py`, `make_trap_figure.py` | optical-trap positive control: protocol, analysis, Fig. 5 (both controls) and Tables S30-S33 |
 | `PROTOCOL_optical_trap_memory.md`, `optical_trap_memory.py` | same recordings with the memory of the measured force changed at fixed stiffness: protocol and analysis (Tables S34, S35) |
 | `PROTOCOL_optical_trap_color.md`, `optical_trap_color.py` | same recordings with kinds of memory that MemTip does not model: protocol and analysis (Table III, Tables S36, S37) |
+| `PROTOCOL_optical_trap_short.md`, `optical_trap_short.py`, `short_records.py` | trap recordings cut into pieces as long as the recovery time: protocol and analysis; simulation check of Theorem 3 |
 | `power_ci.py`, `power_sensitivity.py` | power comparisons with fixed and with re-estimated thresholds |
 | `make_paper_figures.py`, `make_paper_figures2.py`, `make_paper_figures3.py` | figures |
 | `make_manuscript_figures.py` | Figs. 2-4 with the method names used in the paper |
