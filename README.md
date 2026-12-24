@@ -92,6 +92,7 @@ tables in this package, as does `bash run_robustness.sh --summary`. The other st
 | `fisher_grid.py`, `fisher_known.py`, `fisher_trend.py` | Fig. 4 simulation; numerical checks of Theorem 1 and Corollary 1 |
 | `exact_information.py`, `check_theorem2.py` | Fig. 1, Tables S28 and S29 (exact Gaussian likelihood); numerical check of Theorem 2 and Corollary 2 |
 | `PROTOCOL_optical_trap.md`, `optical_trap_control.py`, `make_trap_figure.py` | optical-trap positive control: protocol, analysis, Fig. 5 and Tables S30-S33 |
+| `PROTOCOL_optical_trap_memory.md`, `optical_trap_memory.py` | same recordings with the memory of the measured force changed at fixed stiffness: protocol and analysis |
 | `power_ci.py`, `power_sensitivity.py` | power comparisons with fixed and with re-estimated thresholds |
 | `make_paper_figures.py`, `make_paper_figures2.py`, `make_paper_figures3.py` | figures |
 | `prepare_submission.py`, `manuscript_numbers.py`, `check_package.py` | submission files, quoted numbers, smoke test |
