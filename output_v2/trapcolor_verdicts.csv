@@ -1,0 +1,81 @@
+arm,power,verdict,share
+color 0.25,all powers,Stability-loss warning,0.32688172043010755
+color 0.25,all powers,Mixed mechanism,0.03655913978494624
+color 0.25,all powers,Memory-driven change,0.3827956989247312
+color 0.25,all powers,Stable,0.07526881720430108
+color 0.25,all powers,Unidentifiable,0.17849462365591398
+color 0.25,9.2 mW,Stability-loss warning,0.16774193548387098
+color 0.25,9.2 mW,Mixed mechanism,0.01935483870967742
+color 0.25,9.2 mW,Memory-driven change,0.5419354838709678
+color 0.25,9.2 mW,Stable,0.2064516129032258
+color 0.25,9.2 mW,Unidentifiable,0.06451612903225806
+color 0.25,6.0 mW,Stability-loss warning,0.7161290322580646
+color 0.25,6.0 mW,Mixed mechanism,0.03225806451612903
+color 0.25,6.0 mW,Memory-driven change,0.01935483870967742
+color 0.25,6.0 mW,Stable,0.0
+color 0.25,6.0 mW,Unidentifiable,0.23225806451612904
+color 0.25,2.3 mW,Stability-loss warning,0.0967741935483871
+color 0.25,2.3 mW,Mixed mechanism,0.05806451612903226
+color 0.25,2.3 mW,Memory-driven change,0.5870967741935483
+color 0.25,2.3 mW,Stable,0.01935483870967742
+color 0.25,2.3 mW,Unidentifiable,0.23870967741935484
+color 0.5,all powers,Stability-loss warning,0.35698924731182796
+color 0.5,all powers,Mixed mechanism,0.18924731182795698
+color 0.5,all powers,Memory-driven change,0.31827956989247314
+color 0.5,all powers,Stable,0.0064516129032258064
+color 0.5,all powers,Unidentifiable,0.12903225806451613
+color 0.5,9.2 mW,Stability-loss warning,0.9612903225806452
+color 0.5,9.2 mW,Mixed mechanism,0.01935483870967742
+color 0.5,9.2 mW,Memory-driven change,0.0064516129032258064
+color 0.5,9.2 mW,Stable,0.0
+color 0.5,9.2 mW,Unidentifiable,0.012903225806451613
+color 0.5,6.0 mW,Stability-loss warning,0.08387096774193549
+color 0.5,6.0 mW,Mixed mechanism,0.1032258064516129
+color 0.5,6.0 mW,Memory-driven change,0.6709677419354839
+color 0.5,6.0 mW,Stable,0.01935483870967742
+color 0.5,6.0 mW,Unidentifiable,0.12258064516129032
+color 0.5,2.3 mW,Stability-loss warning,0.025806451612903226
+color 0.5,2.3 mW,Mixed mechanism,0.44516129032258067
+color 0.5,2.3 mW,Memory-driven change,0.27741935483870966
+color 0.5,2.3 mW,Stable,0.0
+color 0.5,2.3 mW,Unidentifiable,0.25161290322580643
+order falls,all powers,Stability-loss warning,0.0
+order falls,all powers,Mixed mechanism,0.043010752688172046
+order falls,all powers,Memory-driven change,0.24086021505376345
+order falls,all powers,Stable,0.6559139784946236
+order falls,all powers,Unidentifiable,0.060215053763440864
+order falls,9.2 mW,Stability-loss warning,0.0
+order falls,9.2 mW,Mixed mechanism,0.06451612903225806
+order falls,9.2 mW,Memory-driven change,0.14838709677419354
+order falls,9.2 mW,Stable,0.7483870967741936
+order falls,9.2 mW,Unidentifiable,0.03870967741935484
+order falls,6.0 mW,Stability-loss warning,0.0
+order falls,6.0 mW,Mixed mechanism,0.04516129032258064
+order falls,6.0 mW,Memory-driven change,0.24516129032258063
+order falls,6.0 mW,Stable,0.6967741935483871
+order falls,6.0 mW,Unidentifiable,0.012903225806451613
+order falls,2.3 mW,Stability-loss warning,0.0
+order falls,2.3 mW,Mixed mechanism,0.01935483870967742
+order falls,2.3 mW,Memory-driven change,0.32903225806451614
+order falls,2.3 mW,Stable,0.5225806451612903
+order falls,2.3 mW,Unidentifiable,0.12903225806451613
+order rises,all powers,Stability-loss warning,0.08602150537634409
+order rises,all powers,Mixed mechanism,0.010752688172043012
+order rises,all powers,Memory-driven change,0.3053763440860215
+order rises,all powers,Stable,0.5376344086021505
+order rises,all powers,Unidentifiable,0.060215053763440864
+order rises,9.2 mW,Stability-loss warning,0.0967741935483871
+order rises,9.2 mW,Mixed mechanism,0.01935483870967742
+order rises,9.2 mW,Memory-driven change,0.2709677419354839
+order rises,9.2 mW,Stable,0.6
+order rises,9.2 mW,Unidentifiable,0.012903225806451613
+order rises,6.0 mW,Stability-loss warning,0.07096774193548387
+order rises,6.0 mW,Mixed mechanism,0.0
+order rises,6.0 mW,Memory-driven change,0.2903225806451613
+order rises,6.0 mW,Stable,0.6193548387096774
+order rises,6.0 mW,Unidentifiable,0.01935483870967742
+order rises,2.3 mW,Stability-loss warning,0.09032258064516129
+order rises,2.3 mW,Mixed mechanism,0.012903225806451613
+order rises,2.3 mW,Memory-driven change,0.3548387096774194
+order rises,2.3 mW,Stable,0.3935483870967742
+order rises,2.3 mW,Unidentifiable,0.14838709677419354
