@@ -129,7 +129,7 @@ def main():
         for ax in (b, e2):
             if i:
                 ax.axhline(y + 0.5, color="#e5e5e5", lw=0.6, zorder=0)
-    for ax, t in ((b, "Recordings as measured"), (e2, "Memory of the force changed")):
+    for ax, t in ((b, "First control"), (e2, "Second control")):
         ax.axvline(0.05, color="#999999", lw=0.8, ls=":", zorder=0)
         ax.set_xlim(-0.03, 1.03)
         ax.set_xticks([0, 0.25, 0.5, 0.75, 1], ["0", "0.25", "0.5", "0.75", "1"])
@@ -144,7 +144,7 @@ def main():
          Line2D([], [], color="k", marker="o", ms=5, ls="", label="N1 thresholds"),
          Line2D([], [], color=BLUE, marker="D", ms=4.5, lw=1.1, label="no change, highest of three powers"),
          Line2D([], [], color="k", marker="o", ms=5, ls="", mfc="white", label="worst-case thresholds"),
-         Line2D([], [], color=VIO, marker="^", ms=5.5, lw=1.1, label="only memory changed")]
+         Line2D([], [], color=VIO, marker="^", ms=5.5, lw=1.1, label="only long memory changed")]
     b.legend(handles=h, loc="upper center", bbox_to_anchor=(0.72, -0.2), ncol=3, columnspacing=1.4,
              handletextpad=0.5)
     for ax, l in ((a, "a"), (c, "b")):

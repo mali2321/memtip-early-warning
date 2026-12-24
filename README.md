@@ -95,6 +95,7 @@ tables in this package, as does `bash run_robustness.sh --summary`. The other st
 | `PROTOCOL_optical_trap_color.md`, `optical_trap_color.py` | same recordings with kinds of memory that MemTip does not model: protocol and analysis (Table III, Tables S36, S37) |
 | `power_ci.py`, `power_sensitivity.py` | power comparisons with fixed and with re-estimated thresholds |
 | `make_paper_figures.py`, `make_paper_figures2.py`, `make_paper_figures3.py` | figures |
+| `make_manuscript_figures.py` | Figs. 2-4 with the method names used in the paper |
 | `prepare_submission.py`, `manuscript_numbers.py`, `check_package.py` | submission files, quoted numbers, smoke test |
 | `download_*.py` | data downloads |
 
