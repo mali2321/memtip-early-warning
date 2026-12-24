@@ -1,9 +1,9 @@
-"""Figure of the optical-trap control and the check of Corollary 2 on its constant arms.
+"""Figure of the two optical-trap controls and the check of Corollary 2 on its constant arms.
 
 Usage:
     python make_trap_figure.py ../optical_trap_data output_v2
 
-Run after optical_trap_control.py. Reads its tables and the three .mat files; writes trap_se_check.csv and
+Run after optical_trap_control.py and optical_trap_memory.py. Reads its tables and the three .mat files; writes trap_se_check.csv and
 fig_trap.png to the output folder. The comparison of standard errors was not part of the protocol (post hoc).
 """
 import os
@@ -64,8 +64,10 @@ def main():
                          "ytick.labelsize": 8, "axes.spines.top": False, "axes.spines.right": False,
                          "legend.frameon": False, "savefig.dpi": 400, "savefig.bbox": "tight"})
     fig = plt.figure(figsize=(6.9, 5.9))
-    gs = fig.add_gridspec(2, 2, height_ratios=[1, 1.12], hspace=0.42, wspace=0.34)
-    a, c, b = fig.add_subplot(gs[0, 0]), fig.add_subplot(gs[0, 1]), fig.add_subplot(gs[1, :])
+    gs = fig.add_gridspec(2, 1, height_ratios=[1, 1.12], hspace=0.5)
+    g0, g1 = gs[0].subgridspec(1, 2, wspace=0.34), gs[1].subgridspec(1, 2, wspace=0.08)
+    a, c, b = fig.add_subplot(g0[0]), fig.add_subplot(g0[1]), fig.add_subplot(g1[0])
+    e2 = fig.add_subplot(g1[1], sharey=b)
 
     fs = 1 / (STEP * DT)
     for p, (e, fc) in POWER.items():
@@ -106,38 +108,49 @@ def main():
     c.set_xlabel("Predicted se($b_1$)")
     c.set_ylabel("Fitted se($b_1$), constant power")
 
+    RED, BLUE, VIO = "#b5460f", "#1f4e9c", "#7b3fa0"
     R = rates[rates.n == 3600]
+    M = pd.read_csv(os.path.join(out, "trapmem_rates.csv"))
+    M = M[M.n == 3600]
+
+    def mark(ax, r, y, color, mk, ms, fill):
+        ax.plot([r.lo, r.hi], [y] * 2, color=color, lw=1.1)
+        ax.plot(r.alarm, y, mk, ms=ms, color=color, mfc=color if fill else "white", clip_on=False, zorder=3)
     for i, (stat, name) in enumerate(NAMES):
         y = len(NAMES) - 1 - i
         for cal, dy, fill in (("N1", 0.17, True), ("worst", -0.17, False)):
             q = R[(R.stat == stat) & (R.calibration == cal)].set_index("arm")
-            r = q.loc["slowing"]
-            b.plot([r.lo, r.hi], [y + dy] * 2, color="#b5460f", lw=1.1)
-            b.plot(r.alarm, y + dy, "o", ms=5.5, color="#b5460f", mfc="#b5460f" if fill else "white", clip_on=False,
-                   zorder=3)
+            mark(b, q.loc["slowing"], y + dy, RED, "o", 5.5, fill)
             k = q.loc[[v for v in q.index if v.startswith("constant")]]
-            r = k.loc[k.alarm.idxmax()]
-            b.plot([r.lo, r.hi], [y + dy] * 2, color="#1f4e9c", lw=1.1)
-            b.plot(r.alarm, y + dy, "D", ms=4.5, color="#1f4e9c", mfc="#1f4e9c" if fill else "white", clip_on=False,
-                   zorder=3)
-        if i:
-            b.axhline(y + 0.5, color="#e5e5e5", lw=0.6, zorder=0)
-    b.axvline(0.05, color="#999999", lw=0.8, ls=":", zorder=0)
+            mark(b, k.loc[k.alarm.idxmax()], y + dy, BLUE, "D", 4.5, fill)
+            q = M[(M.stat == stat) & (M.calibration == cal)].set_index("arm")
+            mark(e2, q.loc["slowing"], y + dy, RED, "o", 5.5, fill)
+            mark(e2, q.loc["memory, all powers"], y + dy, VIO, "^", 5.5, fill)
+        for ax in (b, e2):
+            if i:
+                ax.axhline(y + 0.5, color="#e5e5e5", lw=0.6, zorder=0)
+    for ax, t in ((b, "Recordings as measured"), (e2, "Memory of the force changed")):
+        ax.axvline(0.05, color="#999999", lw=0.8, ls=":", zorder=0)
+        ax.set_xlim(-0.03, 1.03)
+        ax.set_xticks([0, 0.25, 0.5, 0.75, 1], ["0", "0.25", "0.5", "0.75", "1"])
+        ax.set_xlabel("Share of records with an alarm")
+        ax.set_title(t, fontsize=9, loc="center", pad=5)
+        ax.tick_params(axis="y", length=0)
     b.set_yticks(range(len(NAMES)), [n for _, n in NAMES][::-1])
-    b.tick_params(axis="y", length=0)
     b.set_ylim(-0.5, len(NAMES) - 0.5)
-    b.set_xlim(-0.02, 1.02)
-    b.set_xlabel("Share of records with an alarm ($n=3600$)")
+    e2.tick_params(axis="y", labelleft=False)
     from matplotlib.lines import Line2D
-    h = [Line2D([], [], color="#b5460f", marker="o", ms=5.5, lw=1.1, label="power lowered (slowing)"),
-         Line2D([], [], color="#1f4e9c", marker="D", ms=4.5, lw=1.1, label="constant power, highest of three"),
+    h = [Line2D([], [], color=RED, marker="o", ms=5.5, lw=1.1, label="trap softened (slowing)"),
          Line2D([], [], color="k", marker="o", ms=5, ls="", label="N1 thresholds"),
-         Line2D([], [], color="k", marker="o", ms=5, ls="", mfc="white", label="worst-case thresholds")]
-    b.legend(handles=h, loc="upper center", bbox_to_anchor=(0.36, -0.2), ncol=4, columnspacing=1.2,
-             handletextpad=0.4)
+         Line2D([], [], color=BLUE, marker="D", ms=4.5, lw=1.1, label="no change, highest of three powers"),
+         Line2D([], [], color="k", marker="o", ms=5, ls="", mfc="white", label="worst-case thresholds"),
+         Line2D([], [], color=VIO, marker="^", ms=5.5, lw=1.1, label="only memory changed")]
+    b.legend(handles=h, loc="upper center", bbox_to_anchor=(0.72, -0.2), ncol=3, columnspacing=1.4,
+             handletextpad=0.5)
     for ax, l in ((a, "a"), (c, "b")):
         ax.text(-0.24, 1.04, f"({l})", transform=ax.transAxes, fontweight="bold")
-    b.text(-0.315, 1.02, "(c)", transform=b.transAxes, fontweight="bold")
+    b.text(-0.62, 1.04, "(c)", transform=b.transAxes, fontweight="bold")
+    e2.text(0.0, 1.04, "(d)", transform=e2.transAxes, fontweight="bold")
     fig.savefig(os.path.join(out, "fig_trap.png"))
     return fig
 

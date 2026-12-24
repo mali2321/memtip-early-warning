@@ -1,0 +1,166 @@
+n,arm,verdict,share
+900,unchanged 9.2 mW,Stability-loss warning,0.034666666666666665
+900,unchanged 9.2 mW,Mixed mechanism,0.05333333333333334
+900,unchanged 9.2 mW,Memory-driven change,0.048
+900,unchanged 9.2 mW,Stable,0.7466666666666667
+900,unchanged 9.2 mW,Unidentifiable,0.11733333333333333
+900,memory 9.2 mW,Stability-loss warning,0.144
+900,memory 9.2 mW,Mixed mechanism,0.0026666666666666666
+900,memory 9.2 mW,Memory-driven change,0.176
+900,memory 9.2 mW,Stable,0.5386666666666666
+900,memory 9.2 mW,Unidentifiable,0.13866666666666666
+900,unchanged 6.0 mW,Stability-loss warning,0.029333333333333333
+900,unchanged 6.0 mW,Mixed mechanism,0.037333333333333336
+900,unchanged 6.0 mW,Memory-driven change,0.048
+900,unchanged 6.0 mW,Stable,0.6533333333333333
+900,unchanged 6.0 mW,Unidentifiable,0.232
+900,memory 6.0 mW,Stability-loss warning,0.10933333333333334
+900,memory 6.0 mW,Mixed mechanism,0.0026666666666666666
+900,memory 6.0 mW,Memory-driven change,0.17866666666666667
+900,memory 6.0 mW,Stable,0.34933333333333333
+900,memory 6.0 mW,Unidentifiable,0.36
+900,unchanged 2.3 mW,Stability-loss warning,0.005333333333333333
+900,unchanged 2.3 mW,Mixed mechanism,0.016
+900,unchanged 2.3 mW,Memory-driven change,0.032
+900,unchanged 2.3 mW,Stable,0.328
+900,unchanged 2.3 mW,Unidentifiable,0.6186666666666667
+900,memory 2.3 mW,Stability-loss warning,0.02666666666666667
+900,memory 2.3 mW,Mixed mechanism,0.0026666666666666666
+900,memory 2.3 mW,Memory-driven change,0.09066666666666667
+900,memory 2.3 mW,Stable,0.09066666666666667
+900,memory 2.3 mW,Unidentifiable,0.7893333333333333
+900,slowing,Stability-loss warning,0.24
+900,slowing,Mixed mechanism,0.024
+900,slowing,Memory-driven change,0.062
+900,slowing,Stable,0.33
+900,slowing,Unidentifiable,0.344
+900,"slowing, memory rises",Stability-loss warning,0.236
+900,"slowing, memory rises",Mixed mechanism,0.078
+900,"slowing, memory rises",Memory-driven change,0.124
+900,"slowing, memory rises",Stable,0.096
+900,"slowing, memory rises",Unidentifiable,0.466
+900,"slowing, memory falls",Stability-loss warning,0.054
+900,"slowing, memory falls",Mixed mechanism,0.142
+900,"slowing, memory falls",Memory-driven change,0.12
+900,"slowing, memory falls",Stable,0.284
+900,"slowing, memory falls",Unidentifiable,0.4
+900,"unchanged, all powers",Stability-loss warning,0.02311111111111111
+900,"unchanged, all powers",Mixed mechanism,0.035555555555555556
+900,"unchanged, all powers",Memory-driven change,0.042666666666666665
+900,"unchanged, all powers",Stable,0.576
+900,"unchanged, all powers",Unidentifiable,0.32266666666666666
+900,"memory, all powers",Stability-loss warning,0.09333333333333334
+900,"memory, all powers",Mixed mechanism,0.0026666666666666666
+900,"memory, all powers",Memory-driven change,0.14844444444444443
+900,"memory, all powers",Stable,0.32622222222222225
+900,"memory, all powers",Unidentifiable,0.42933333333333334
+1800,unchanged 9.2 mW,Stability-loss warning,0.03529411764705882
+1800,unchanged 9.2 mW,Mixed mechanism,0.027450980392156862
+1800,unchanged 9.2 mW,Memory-driven change,0.047058823529411764
+1800,unchanged 9.2 mW,Stable,0.8588235294117647
+1800,unchanged 9.2 mW,Unidentifiable,0.03137254901960784
+1800,memory 9.2 mW,Stability-loss warning,0.09803921568627451
+1800,memory 9.2 mW,Mixed mechanism,0.00784313725490196
+1800,memory 9.2 mW,Memory-driven change,0.2901960784313726
+1800,memory 9.2 mW,Stable,0.5411764705882353
+1800,memory 9.2 mW,Unidentifiable,0.06274509803921569
+1800,unchanged 6.0 mW,Stability-loss warning,0.0392156862745098
+1800,unchanged 6.0 mW,Mixed mechanism,0.0196078431372549
+1800,unchanged 6.0 mW,Memory-driven change,0.054901960784313725
+1800,unchanged 6.0 mW,Stable,0.7843137254901961
+1800,unchanged 6.0 mW,Unidentifiable,0.10196078431372549
+1800,memory 6.0 mW,Stability-loss warning,0.09411764705882353
+1800,memory 6.0 mW,Mixed mechanism,0.011764705882352941
+1800,memory 6.0 mW,Memory-driven change,0.34901960784313724
+1800,memory 6.0 mW,Stable,0.4392156862745098
+1800,memory 6.0 mW,Unidentifiable,0.10588235294117647
+1800,unchanged 2.3 mW,Stability-loss warning,0.011764705882352941
+1800,unchanged 2.3 mW,Mixed mechanism,0.011764705882352941
+1800,unchanged 2.3 mW,Memory-driven change,0.07450980392156863
+1800,unchanged 2.3 mW,Stable,0.5137254901960784
+1800,unchanged 2.3 mW,Unidentifiable,0.38823529411764707
+1800,memory 2.3 mW,Stability-loss warning,0.027450980392156862
+1800,memory 2.3 mW,Mixed mechanism,0.01568627450980392
+1800,memory 2.3 mW,Memory-driven change,0.24313725490196078
+1800,memory 2.3 mW,Stable,0.10196078431372549
+1800,memory 2.3 mW,Unidentifiable,0.611764705882353
+1800,slowing,Stability-loss warning,0.4160919540229885
+1800,slowing,Mixed mechanism,0.020689655172413793
+1800,slowing,Memory-driven change,0.034482758620689655
+1800,slowing,Stable,0.4482758620689655
+1800,slowing,Unidentifiable,0.08045977011494253
+1800,"slowing, memory rises",Stability-loss warning,0.31264367816091954
+1800,"slowing, memory rises",Mixed mechanism,0.29195402298850576
+1800,"slowing, memory rises",Memory-driven change,0.22758620689655173
+1800,"slowing, memory rises",Stable,0.052873563218390804
+1800,"slowing, memory rises",Unidentifiable,0.11494252873563218
+1800,"slowing, memory falls",Stability-loss warning,0.06896551724137931
+1800,"slowing, memory falls",Mixed mechanism,0.31264367816091954
+1800,"slowing, memory falls",Memory-driven change,0.19770114942528735
+1800,"slowing, memory falls",Stable,0.335632183908046
+1800,"slowing, memory falls",Unidentifiable,0.08505747126436781
+1800,"unchanged, all powers",Stability-loss warning,0.02875816993464052
+1800,"unchanged, all powers",Mixed mechanism,0.0196078431372549
+1800,"unchanged, all powers",Memory-driven change,0.058823529411764705
+1800,"unchanged, all powers",Stable,0.7189542483660131
+1800,"unchanged, all powers",Unidentifiable,0.1738562091503268
+1800,"memory, all powers",Stability-loss warning,0.07320261437908497
+1800,"memory, all powers",Mixed mechanism,0.011764705882352941
+1800,"memory, all powers",Memory-driven change,0.29411764705882354
+1800,"memory, all powers",Stable,0.3607843137254902
+1800,"memory, all powers",Unidentifiable,0.2601307189542484
+3600,unchanged 9.2 mW,Stability-loss warning,0.025806451612903226
+3600,unchanged 9.2 mW,Mixed mechanism,0.03225806451612903
+3600,unchanged 9.2 mW,Memory-driven change,0.01935483870967742
+3600,unchanged 9.2 mW,Stable,0.896774193548387
+3600,unchanged 9.2 mW,Unidentifiable,0.025806451612903226
+3600,memory 9.2 mW,Stability-loss warning,0.12258064516129032
+3600,memory 9.2 mW,Mixed mechanism,0.0064516129032258064
+3600,memory 9.2 mW,Memory-driven change,0.4258064516129032
+3600,memory 9.2 mW,Stable,0.41935483870967744
+3600,memory 9.2 mW,Unidentifiable,0.025806451612903226
+3600,unchanged 6.0 mW,Stability-loss warning,0.04516129032258064
+3600,unchanged 6.0 mW,Mixed mechanism,0.0
+3600,unchanged 6.0 mW,Memory-driven change,0.05161290322580645
+3600,unchanged 6.0 mW,Stable,0.864516129032258
+3600,unchanged 6.0 mW,Unidentifiable,0.03870967741935484
+3600,memory 6.0 mW,Stability-loss warning,0.07096774193548387
+3600,memory 6.0 mW,Mixed mechanism,0.0
+3600,memory 6.0 mW,Memory-driven change,0.6709677419354839
+3600,memory 6.0 mW,Stable,0.21935483870967742
+3600,memory 6.0 mW,Unidentifiable,0.03870967741935484
+3600,unchanged 2.3 mW,Stability-loss warning,0.012903225806451613
+3600,unchanged 2.3 mW,Mixed mechanism,0.03870967741935484
+3600,unchanged 2.3 mW,Memory-driven change,0.0967741935483871
+3600,unchanged 2.3 mW,Stable,0.6838709677419355
+3600,unchanged 2.3 mW,Unidentifiable,0.16774193548387098
+3600,memory 2.3 mW,Stability-loss warning,0.025806451612903226
+3600,memory 2.3 mW,Mixed mechanism,0.025806451612903226
+3600,memory 2.3 mW,Memory-driven change,0.5870967741935483
+3600,memory 2.3 mW,Stable,0.05161290322580645
+3600,memory 2.3 mW,Unidentifiable,0.3096774193548387
+3600,slowing,Stability-loss warning,0.7
+3600,slowing,Mixed mechanism,0.02727272727272727
+3600,slowing,Memory-driven change,0.051515151515151514
+3600,slowing,Stable,0.19393939393939394
+3600,slowing,Unidentifiable,0.02727272727272727
+3600,"slowing, memory rises",Stability-loss warning,0.19090909090909092
+3600,"slowing, memory rises",Mixed mechanism,0.6787878787878788
+3600,"slowing, memory rises",Memory-driven change,0.08787878787878788
+3600,"slowing, memory rises",Stable,0.006060606060606061
+3600,"slowing, memory rises",Unidentifiable,0.03636363636363636
+3600,"slowing, memory falls",Stability-loss warning,0.03939393939393939
+3600,"slowing, memory falls",Mixed mechanism,0.6181818181818182
+3600,"slowing, memory falls",Memory-driven change,0.12727272727272726
+3600,"slowing, memory falls",Stable,0.16363636363636364
+3600,"slowing, memory falls",Unidentifiable,0.051515151515151514
+3600,"unchanged, all powers",Stability-loss warning,0.02795698924731183
+3600,"unchanged, all powers",Mixed mechanism,0.023655913978494623
+3600,"unchanged, all powers",Memory-driven change,0.05591397849462366
+3600,"unchanged, all powers",Stable,0.8150537634408602
+3600,"unchanged, all powers",Unidentifiable,0.07741935483870968
+3600,"memory, all powers",Stability-loss warning,0.07311827956989247
+3600,"memory, all powers",Mixed mechanism,0.010752688172043012
+3600,"memory, all powers",Memory-driven change,0.5612903225806452
+3600,"memory, all powers",Stable,0.23010752688172043
+3600,"memory, all powers",Unidentifiable,0.12473118279569892

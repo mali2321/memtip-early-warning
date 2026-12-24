@@ -91,8 +91,8 @@ tables in this package, as does `bash run_robustness.sh --summary`. The other st
 | `ngrip_analyze.py` | NGRIP stadials |
 | `fisher_grid.py`, `fisher_known.py`, `fisher_trend.py` | Fig. 4 simulation; numerical checks of Theorem 1 and Corollary 1 |
 | `exact_information.py`, `check_theorem2.py` | Fig. 1, Tables S28 and S29 (exact Gaussian likelihood); numerical check of Theorem 2 and Corollary 2 |
-| `PROTOCOL_optical_trap.md`, `optical_trap_control.py`, `make_trap_figure.py` | optical-trap positive control: protocol, analysis, Fig. 5 and Tables S30-S33 |
-| `PROTOCOL_optical_trap_memory.md`, `optical_trap_memory.py` | same recordings with the memory of the measured force changed at fixed stiffness: protocol and analysis |
+| `PROTOCOL_optical_trap.md`, `optical_trap_control.py`, `make_trap_figure.py` | optical-trap positive control: protocol, analysis, Fig. 5 (both controls) and Tables S30-S33 |
+| `PROTOCOL_optical_trap_memory.md`, `optical_trap_memory.py` | same recordings with the memory of the measured force changed at fixed stiffness: protocol and analysis (Tables S34, S35) |
 | `power_ci.py`, `power_sensitivity.py` | power comparisons with fixed and with re-estimated thresholds |
 | `make_paper_figures.py`, `make_paper_figures2.py`, `make_paper_figures3.py` | figures |
 | `prepare_submission.py`, `manuscript_numbers.py`, `check_package.py` | submission files, quoted numbers, smoke test |
@@ -106,7 +106,7 @@ version of the manuscript.
 
 ## Additional reproducibility notes
 
-The optical-trap protocol was made public in commit `53806f8` before the script was run. To repeat it, run `python optical_trap_control.py ../optical_trap_data output_v2` and then `python make_trap_figure.py ../optical_trap_data output_v2`.
+The optical-trap protocol was made public in commit `53806f8` before the script was run. To repeat it, run `python optical_trap_control.py ../optical_trap_data output_v2`, `python optical_trap_memory.py ../optical_trap_data output_v2` (protocol public in commit `6084e3c` before the run) and then `python make_trap_figure.py ../optical_trap_data output_v2`.
 
 Run `python validation_checks.py` after `python participant_checks.py` to reproduce Table S27 and the exact paired test using the distributed files. Each simulated record is tested once, with thresholds learned on the other four folds. The file `output_v2/crossfit_cells.csv` contains counts for each scenario. To recompute the two pressure AUROCs from the locally built cohort, run `python validation_checks.py work/vitaldb_pilot_cohort.csv` after steps 2 and 5. The package includes the aggregate comparison in `output_v2/pressure_auc_sensitivity.csv`. It does not include the local cohort file.
 
