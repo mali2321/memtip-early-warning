@@ -1,7 +1,7 @@
 # Memory or tipping point? Replication package
 
-Code and result tables for: M. A. BALCI, "Memory or tipping point? Identifiability limits of early-warning
-signals under fractional dynamics". Author: Mehmet Ali BALCI, Department of Mathematics, Faculty of Science,
+Code and result tables for: M. A. BALCI, "Memory or tipping point? Forcing memory and intrinsic memory
+confound early-warning signals differently". Author: Mehmet Ali BALCI, Department of Mathematics, Faculty of Science,
 Mugla Sitki Kocman University, Mugla, Turkiye (mehmetalibalci@mu.edu.tr, ORCID 0000-0003-1465-7153).
 The MIT license covers the code. The package contains derived scores, coded window identifiers, summary tables, figures and processed ice-core segments. It contains no raw clinical waveforms.
 
@@ -89,15 +89,17 @@ tables in this package, as does `bash run_robustness.sh --summary`. The other st
 | `siena_build.py`, `siena_match.py` | Siena windows and pre-specified tests |
 | `ngrip_analyze.py` | NGRIP stadials |
 | `fisher_grid.py`, `fisher_known.py`, `fisher_trend.py` | Fig. 4 simulation; numerical checks of Theorem 1 and Corollary 1 |
+| `exact_information.py`, `check_theorem2.py` | Fig. 1, Tables S28 and S29 (exact Gaussian likelihood); numerical check of Theorem 2 and Corollary 2 |
 | `power_ci.py`, `power_sensitivity.py` | power comparisons with fixed and with re-estimated thresholds |
 | `make_paper_figures.py`, `make_paper_figures2.py`, `make_paper_figures3.py` | figures |
 | `prepare_submission.py`, `manuscript_numbers.py`, `check_package.py` | submission files, quoted numbers, smoke test |
 | `download_*.py` | data downloads |
 
-Figure files: Fig. 1 `fig1_twin_series.png`, Fig. 2 `fig6_honesty_plane.png`, Fig. 3 `fig7_verdict_waffle.png`,
-Fig. 4 `fig3_abstention_identifiability.png`, Fig. 5 `fig10_vitaldb_audit.png`, Fig. 6
-`fig9_real_background_benchmark.png`, Fig. 7 `fig5_eeg_levels_and_auroc.png`, Fig. S1
-`figS2_verdict_waffle_3600.png`, Fig. S2 `fig8_ngrip_atlas.png`.
+Figure files: Fig. 1 `fig_memory_price.png`, Fig. 2 `fig3_abstention_identifiability.png`, Fig. 3 `fig1_twin_series.png`,
+Fig. 4 `fig6_honesty_plane.png`, Fig. 5 `fig10_vitaldb_audit.png`, Fig. S1 `fig7_verdict_waffle.png`, Fig. S2
+`figS2_verdict_waffle_3600.png`, Fig. S3 `fig9_real_background_benchmark.png`, Fig. S4 `fig5_eeg_levels_and_auroc.png`,
+Fig. S5 `fig8_ngrip_atlas.png`. Other text in this file and `prepare_submission.py` use the figure numbers of an earlier
+version of the manuscript.
 
 ## Additional reproducibility notes
 
