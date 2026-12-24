@@ -1,7 +1,6 @@
 # Memory or tipping point? Replication package
 
-Code and result tables for: M. A. BALCI, "Memory or tipping point? Forcing memory and intrinsic memory
-confound early-warning signals differently". Author: Mehmet Ali BALCI, Department of Mathematics, Faculty of Science,
+Code and result tables for: M. A. BALCI, "Which kinds of memory can be told from critical slowing down in a short record?". Author: Mehmet Ali BALCI, Department of Mathematics, Faculty of Science,
 Mugla Sitki Kocman University, Mugla, Turkiye (mehmetalibalci@mu.edu.tr, ORCID 0000-0003-1465-7153).
 The MIT license covers the code. The package contains derived scores, coded window identifiers, summary tables, figures and processed ice-core segments. It contains no raw clinical waveforms.
 
@@ -93,14 +92,14 @@ tables in this package, as does `bash run_robustness.sh --summary`. The other st
 | `exact_information.py`, `check_theorem2.py` | Fig. 1, Tables S28 and S29 (exact Gaussian likelihood); numerical check of Theorem 2 and Corollary 2 |
 | `PROTOCOL_optical_trap.md`, `optical_trap_control.py`, `make_trap_figure.py` | optical-trap positive control: protocol, analysis, Fig. 5 (both controls) and Tables S30-S33 |
 | `PROTOCOL_optical_trap_memory.md`, `optical_trap_memory.py` | same recordings with the memory of the measured force changed at fixed stiffness: protocol and analysis (Tables S34, S35) |
-| `PROTOCOL_optical_trap_color.md`, `optical_trap_color.py` | same recordings with kinds of memory that MemTip does not model: protocol and analysis (Table IV, Tables S36, S37) |
+| `PROTOCOL_optical_trap_color.md`, `optical_trap_color.py` | same recordings with kinds of memory that MemTip does not model: protocol and analysis (Table III, Tables S36, S37) |
 | `power_ci.py`, `power_sensitivity.py` | power comparisons with fixed and with re-estimated thresholds |
 | `make_paper_figures.py`, `make_paper_figures2.py`, `make_paper_figures3.py` | figures |
 | `prepare_submission.py`, `manuscript_numbers.py`, `check_package.py` | submission files, quoted numbers, smoke test |
 | `download_*.py` | data downloads |
 
 Figure files: Fig. 1 `fig_memory_price.png`, Fig. 2 `fig3_abstention_identifiability.png`, Fig. 3 `fig1_twin_series.png`,
-Fig. 4 `fig6_honesty_plane.png`, Fig. 5 `fig_trap.png`, Fig. 6 `fig10_vitaldb_audit.png`, Fig. S1 `fig7_verdict_waffle.png`, Fig. S2
+Fig. 4 `fig6_honesty_plane.png`, Fig. 5 `fig_trap.png`, Fig. S6 `fig10_vitaldb_audit.png`, Fig. S1 `fig7_verdict_waffle.png`, Fig. S2
 `figS2_verdict_waffle_3600.png`, Fig. S3 `fig9_real_background_benchmark.png`, Fig. S4 `fig5_eeg_levels_and_auroc.png`,
 Fig. S5 `fig8_ngrip_atlas.png`. Other text in this file and `prepare_submission.py` use the figure numbers of an earlier
 version of the manuscript.
