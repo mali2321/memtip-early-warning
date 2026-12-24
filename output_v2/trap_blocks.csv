@@ -1,0 +1,151 @@
+n,arm,calibration,block,records,alarm
+900,slowing,N1,1,100,0.32
+900,slowing,N1,2,100,0.25
+900,slowing,N1,3,100,0.28
+900,slowing,N1,4,100,0.29
+900,slowing,N1,5,100,0.3
+900,slowing,worst,1,100,0.21
+900,slowing,worst,2,100,0.15
+900,slowing,worst,3,100,0.17
+900,slowing,worst,4,100,0.22
+900,slowing,worst,5,100,0.14
+900,speeding,N1,1,100,0.02
+900,speeding,N1,2,100,0.05
+900,speeding,N1,3,100,0.0
+900,speeding,N1,4,100,0.01
+900,speeding,N1,5,100,0.01
+900,speeding,worst,1,100,0.01
+900,speeding,worst,2,100,0.03
+900,speeding,worst,3,100,0.0
+900,speeding,worst,4,100,0.01
+900,speeding,worst,5,100,0.01
+900,constant 9.2 mW,N1,1,100,0.09
+900,constant 9.2 mW,N1,2,100,0.08
+900,constant 9.2 mW,N1,3,100,0.08
+900,constant 9.2 mW,N1,4,100,0.06
+900,constant 9.2 mW,N1,5,100,0.06
+900,constant 9.2 mW,worst,1,100,0.03
+900,constant 9.2 mW,worst,2,100,0.02
+900,constant 9.2 mW,worst,3,100,0.01
+900,constant 9.2 mW,worst,4,100,0.01
+900,constant 9.2 mW,worst,5,100,0.03
+900,constant 6.0 mW,N1,1,100,0.07
+900,constant 6.0 mW,N1,2,100,0.06
+900,constant 6.0 mW,N1,3,100,0.06
+900,constant 6.0 mW,N1,4,100,0.04
+900,constant 6.0 mW,N1,5,100,0.03
+900,constant 6.0 mW,worst,1,100,0.03
+900,constant 6.0 mW,worst,2,100,0.01
+900,constant 6.0 mW,worst,3,100,0.02
+900,constant 6.0 mW,worst,4,100,0.02
+900,constant 6.0 mW,worst,5,100,0.0
+900,constant 2.3 mW,N1,1,100,0.03
+900,constant 2.3 mW,N1,2,100,0.04
+900,constant 2.3 mW,N1,3,100,0.0
+900,constant 2.3 mW,N1,4,100,0.01
+900,constant 2.3 mW,N1,5,100,0.02
+900,constant 2.3 mW,worst,1,100,0.02
+900,constant 2.3 mW,worst,2,100,0.04
+900,constant 2.3 mW,worst,3,100,0.0
+900,constant 2.3 mW,worst,4,100,0.0
+900,constant 2.3 mW,worst,5,100,0.02
+1800,slowing,N1,1,100,0.46
+1800,slowing,N1,2,100,0.4
+1800,slowing,N1,3,100,0.51
+1800,slowing,N1,4,100,0.37
+1800,slowing,N1,5,100,0.53
+1800,slowing,worst,1,100,0.38
+1800,slowing,worst,2,100,0.33
+1800,slowing,worst,3,100,0.39
+1800,slowing,worst,4,100,0.31
+1800,slowing,worst,5,100,0.42
+1800,speeding,N1,1,100,0.02
+1800,speeding,N1,2,100,0.0
+1800,speeding,N1,3,100,0.0
+1800,speeding,N1,4,100,0.0
+1800,speeding,N1,5,100,0.0
+1800,speeding,worst,1,100,0.02
+1800,speeding,worst,2,100,0.0
+1800,speeding,worst,3,100,0.0
+1800,speeding,worst,4,100,0.0
+1800,speeding,worst,5,100,0.0
+1800,constant 9.2 mW,N1,1,79,0.02531645569620253
+1800,constant 9.2 mW,N1,2,79,0.0379746835443038
+1800,constant 9.2 mW,N1,3,79,0.05063291139240506
+1800,constant 9.2 mW,N1,4,79,0.02531645569620253
+1800,constant 9.2 mW,N1,5,79,0.06329113924050633
+1800,constant 9.2 mW,worst,1,79,0.02531645569620253
+1800,constant 9.2 mW,worst,2,79,0.012658227848101266
+1800,constant 9.2 mW,worst,3,79,0.0379746835443038
+1800,constant 9.2 mW,worst,4,79,0.02531645569620253
+1800,constant 9.2 mW,worst,5,79,0.012658227848101266
+1800,constant 6.0 mW,N1,1,79,0.06329113924050633
+1800,constant 6.0 mW,N1,2,79,0.11392405063291139
+1800,constant 6.0 mW,N1,3,79,0.06329113924050633
+1800,constant 6.0 mW,N1,4,79,0.0379746835443038
+1800,constant 6.0 mW,N1,5,79,0.0379746835443038
+1800,constant 6.0 mW,worst,1,79,0.0379746835443038
+1800,constant 6.0 mW,worst,2,79,0.10126582278481013
+1800,constant 6.0 mW,worst,3,79,0.06329113924050633
+1800,constant 6.0 mW,worst,4,79,0.02531645569620253
+1800,constant 6.0 mW,worst,5,79,0.02531645569620253
+1800,constant 2.3 mW,N1,1,79,0.02531645569620253
+1800,constant 2.3 mW,N1,2,79,0.0
+1800,constant 2.3 mW,N1,3,79,0.02531645569620253
+1800,constant 2.3 mW,N1,4,79,0.02531645569620253
+1800,constant 2.3 mW,N1,5,79,0.02531645569620253
+1800,constant 2.3 mW,worst,1,79,0.012658227848101266
+1800,constant 2.3 mW,worst,2,79,0.0
+1800,constant 2.3 mW,worst,3,79,0.0
+1800,constant 2.3 mW,worst,4,79,0.012658227848101266
+1800,constant 2.3 mW,worst,5,79,0.012658227848101266
+3600,slowing,N1,1,100,0.7
+3600,slowing,N1,2,100,0.79
+3600,slowing,N1,3,100,0.79
+3600,slowing,N1,4,100,0.68
+3600,slowing,N1,5,100,0.76
+3600,slowing,worst,1,100,0.59
+3600,slowing,worst,2,100,0.67
+3600,slowing,worst,3,100,0.65
+3600,slowing,worst,4,100,0.6
+3600,slowing,worst,5,100,0.65
+3600,speeding,N1,1,100,0.0
+3600,speeding,N1,2,100,0.0
+3600,speeding,N1,3,100,0.0
+3600,speeding,N1,4,100,0.0
+3600,speeding,N1,5,100,0.0
+3600,speeding,worst,1,100,0.0
+3600,speeding,worst,2,100,0.0
+3600,speeding,worst,3,100,0.0
+3600,speeding,worst,4,100,0.0
+3600,speeding,worst,5,100,0.0
+3600,constant 9.2 mW,N1,1,39,0.02564102564102564
+3600,constant 9.2 mW,N1,2,39,0.05128205128205128
+3600,constant 9.2 mW,N1,3,39,0.05128205128205128
+3600,constant 9.2 mW,N1,4,39,0.07692307692307693
+3600,constant 9.2 mW,N1,5,39,0.07692307692307693
+3600,constant 9.2 mW,worst,1,39,0.02564102564102564
+3600,constant 9.2 mW,worst,2,39,0.02564102564102564
+3600,constant 9.2 mW,worst,3,39,0.05128205128205128
+3600,constant 9.2 mW,worst,4,39,0.0
+3600,constant 9.2 mW,worst,5,39,0.05128205128205128
+3600,constant 6.0 mW,N1,1,39,0.07692307692307693
+3600,constant 6.0 mW,N1,2,39,0.07692307692307693
+3600,constant 6.0 mW,N1,3,39,0.10256410256410256
+3600,constant 6.0 mW,N1,4,39,0.1282051282051282
+3600,constant 6.0 mW,N1,5,39,0.0
+3600,constant 6.0 mW,worst,1,39,0.02564102564102564
+3600,constant 6.0 mW,worst,2,39,0.02564102564102564
+3600,constant 6.0 mW,worst,3,39,0.05128205128205128
+3600,constant 6.0 mW,worst,4,39,0.05128205128205128
+3600,constant 6.0 mW,worst,5,39,0.0
+3600,constant 2.3 mW,N1,1,39,0.05128205128205128
+3600,constant 2.3 mW,N1,2,39,0.0
+3600,constant 2.3 mW,N1,3,39,0.02564102564102564
+3600,constant 2.3 mW,N1,4,39,0.02564102564102564
+3600,constant 2.3 mW,N1,5,39,0.05128205128205128
+3600,constant 2.3 mW,worst,1,39,0.05128205128205128
+3600,constant 2.3 mW,worst,2,39,0.0
+3600,constant 2.3 mW,worst,3,39,0.02564102564102564
+3600,constant 2.3 mW,worst,4,39,0.02564102564102564
+3600,constant 2.3 mW,worst,5,39,0.0

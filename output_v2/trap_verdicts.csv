@@ -1,0 +1,76 @@
+n,arm,verdict,share
+900,slowing,Stability-loss warning,0.268
+900,slowing,Mixed mechanism,0.02
+900,slowing,Memory-driven change,0.058
+900,slowing,Stable,0.346
+900,slowing,Unidentifiable,0.308
+900,speeding,Stability-loss warning,0.004
+900,speeding,Mixed mechanism,0.014
+900,speeding,Memory-driven change,0.066
+900,speeding,Stable,0.722
+900,speeding,Unidentifiable,0.194
+900,constant 9.2 mW,Stability-loss warning,0.04
+900,constant 9.2 mW,Mixed mechanism,0.034
+900,constant 9.2 mW,Memory-driven change,0.052
+900,constant 9.2 mW,Stable,0.734
+900,constant 9.2 mW,Unidentifiable,0.14
+900,constant 6.0 mW,Stability-loss warning,0.016
+900,constant 6.0 mW,Mixed mechanism,0.036
+900,constant 6.0 mW,Memory-driven change,0.064
+900,constant 6.0 mW,Stable,0.622
+900,constant 6.0 mW,Unidentifiable,0.262
+900,constant 2.3 mW,Stability-loss warning,0.008
+900,constant 2.3 mW,Mixed mechanism,0.012
+900,constant 2.3 mW,Memory-driven change,0.046
+900,constant 2.3 mW,Stable,0.29
+900,constant 2.3 mW,Unidentifiable,0.644
+1800,slowing,Stability-loss warning,0.438
+1800,slowing,Mixed mechanism,0.016
+1800,slowing,Memory-driven change,0.036
+1800,slowing,Stable,0.43
+1800,slowing,Unidentifiable,0.08
+1800,speeding,Stability-loss warning,0.002
+1800,speeding,Mixed mechanism,0.002
+1800,speeding,Memory-driven change,0.064
+1800,speeding,Stable,0.846
+1800,speeding,Unidentifiable,0.086
+1800,constant 9.2 mW,Stability-loss warning,0.012658227848101266
+1800,constant 9.2 mW,Mixed mechanism,0.027848101265822784
+1800,constant 9.2 mW,Memory-driven change,0.035443037974683546
+1800,constant 9.2 mW,Stable,0.8784810126582279
+1800,constant 9.2 mW,Unidentifiable,0.04556962025316456
+1800,constant 6.0 mW,Stability-loss warning,0.030379746835443037
+1800,constant 6.0 mW,Mixed mechanism,0.03291139240506329
+1800,constant 6.0 mW,Memory-driven change,0.06835443037974684
+1800,constant 6.0 mW,Stable,0.810126582278481
+1800,constant 6.0 mW,Unidentifiable,0.05822784810126582
+1800,constant 2.3 mW,Stability-loss warning,0.012658227848101266
+1800,constant 2.3 mW,Mixed mechanism,0.007594936708860759
+1800,constant 2.3 mW,Memory-driven change,0.06329113924050633
+1800,constant 2.3 mW,Stable,0.5544303797468354
+1800,constant 2.3 mW,Unidentifiable,0.3620253164556962
+3600,slowing,Stability-loss warning,0.716
+3600,slowing,Mixed mechanism,0.028
+3600,slowing,Memory-driven change,0.036
+3600,slowing,Stable,0.2
+3600,slowing,Unidentifiable,0.02
+3600,speeding,Stability-loss warning,0.0
+3600,speeding,Mixed mechanism,0.0
+3600,speeding,Memory-driven change,0.058
+3600,speeding,Stable,0.93
+3600,speeding,Unidentifiable,0.012
+3600,constant 9.2 mW,Stability-loss warning,0.015384615384615385
+3600,constant 9.2 mW,Mixed mechanism,0.041025641025641026
+3600,constant 9.2 mW,Memory-driven change,0.06666666666666667
+3600,constant 9.2 mW,Stable,0.8666666666666667
+3600,constant 9.2 mW,Unidentifiable,0.010256410256410256
+3600,constant 6.0 mW,Stability-loss warning,0.046153846153846156
+3600,constant 6.0 mW,Mixed mechanism,0.03076923076923077
+3600,constant 6.0 mW,Memory-driven change,0.035897435897435895
+3600,constant 6.0 mW,Stable,0.8615384615384616
+3600,constant 6.0 mW,Unidentifiable,0.02564102564102564
+3600,constant 2.3 mW,Stability-loss warning,0.010256410256410256
+3600,constant 2.3 mW,Mixed mechanism,0.020512820512820513
+3600,constant 2.3 mW,Memory-driven change,0.11794871794871795
+3600,constant 2.3 mW,Stable,0.6461538461538462
+3600,constant 2.3 mW,Unidentifiable,0.20512820512820512

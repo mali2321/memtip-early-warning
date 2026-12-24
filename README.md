@@ -12,6 +12,7 @@ The pressure and EEG analyses use existing, publicly released, de-identified rec
 - [VitalDB](https://physionet.org/content/vitaldb/1.0.0/), CC BY 4.0. The scripts use the [VitalDB API](https://vitaldb.net/).
 - [CHB-MIT](https://physionet.org/content/chbmit/1.0.0/), Open Data Commons Attribution License 1.0.
 - [Siena](https://physionet.org/content/siena-scalp-eeg/1.0.0/), CC BY 4.0.
+- [Optical tweezers tutorial](https://github.com/softmatterlab/OpticalTweezersTutorial), commit `5954c09` (Gieseler et al. 2021). Downloaded by `optical_trap_control.py`; not redistributed here.
 - [NGRIP and Greenland chronology](https://nbi.ku.dk/english/research/pice/centre-for-ice-and-climate/data/). See the manuscript for source publications.
 
 The original Siena protocol is preserved at commit `946d325`. Its background counts CHB-MIT case codes. The final analysis groups two recordings of the same individual for participant-level resampling. The Siena matched analysis did not reach the protocol minimum of six people.
@@ -90,18 +91,21 @@ tables in this package, as does `bash run_robustness.sh --summary`. The other st
 | `ngrip_analyze.py` | NGRIP stadials |
 | `fisher_grid.py`, `fisher_known.py`, `fisher_trend.py` | Fig. 4 simulation; numerical checks of Theorem 1 and Corollary 1 |
 | `exact_information.py`, `check_theorem2.py` | Fig. 1, Tables S28 and S29 (exact Gaussian likelihood); numerical check of Theorem 2 and Corollary 2 |
+| `PROTOCOL_optical_trap.md`, `optical_trap_control.py`, `make_trap_figure.py` | optical-trap positive control: protocol, analysis, Fig. 5 and Tables S30-S33 |
 | `power_ci.py`, `power_sensitivity.py` | power comparisons with fixed and with re-estimated thresholds |
 | `make_paper_figures.py`, `make_paper_figures2.py`, `make_paper_figures3.py` | figures |
 | `prepare_submission.py`, `manuscript_numbers.py`, `check_package.py` | submission files, quoted numbers, smoke test |
 | `download_*.py` | data downloads |
 
 Figure files: Fig. 1 `fig_memory_price.png`, Fig. 2 `fig3_abstention_identifiability.png`, Fig. 3 `fig1_twin_series.png`,
-Fig. 4 `fig6_honesty_plane.png`, Fig. 5 `fig10_vitaldb_audit.png`, Fig. S1 `fig7_verdict_waffle.png`, Fig. S2
+Fig. 4 `fig6_honesty_plane.png`, Fig. 5 `fig_trap.png`, Fig. 6 `fig10_vitaldb_audit.png`, Fig. S1 `fig7_verdict_waffle.png`, Fig. S2
 `figS2_verdict_waffle_3600.png`, Fig. S3 `fig9_real_background_benchmark.png`, Fig. S4 `fig5_eeg_levels_and_auroc.png`,
 Fig. S5 `fig8_ngrip_atlas.png`. Other text in this file and `prepare_submission.py` use the figure numbers of an earlier
 version of the manuscript.
 
 ## Additional reproducibility notes
+
+The optical-trap protocol was made public in commit `53806f8` before the script was run. To repeat it, run `python optical_trap_control.py ../optical_trap_data output_v2` and then `python make_trap_figure.py ../optical_trap_data output_v2`.
 
 Run `python validation_checks.py` after `python participant_checks.py` to reproduce Table S27 and the exact paired test using the distributed files. Each simulated record is tested once, with thresholds learned on the other four folds. The file `output_v2/crossfit_cells.csv` contains counts for each scenario. To recompute the two pressure AUROCs from the locally built cohort, run `python validation_checks.py work/vitaldb_pilot_cohort.csv` after steps 2 and 5. The package includes the aggregate comparison in `output_v2/pressure_auc_sensitivity.csv`. It does not include the local cohort file.
 
