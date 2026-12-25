@@ -1,0 +1,193 @@
+control,arm,method,calibration,records,clusters,alarm,lo,hi
+first,constant,Rolling variance,N1,585,15,0.05811965811965812,0.03917005918527014,0.0770692570540461
+first,constant,Rolling variance,worst,585,15,0.0,0.0,0.0
+first,constant,Lag-1 autocorrelation,N1,585,15,0.02905982905982906,0.01400692744863417,0.04411273067102395
+first,constant,Lag-1 autocorrelation,worst,585,15,0.0,0.0,0.0
+first,constant,DFA exponent (Livina-Lenton),N1,585,15,0.041025641025641026,0.022589676977767897,0.059461605073514154
+first,constant,DFA exponent (Livina-Lenton),worst,585,15,0.0,0.0,0.0
+first,constant,PS exponent (Prettyman),N1,585,15,0.039316239316239315,0.02426333770504442,0.05436914092743421
+first,constant,PS exponent (Prettyman),worst,585,15,0.005128205128205128,0.0,0.011007367731793984
+first,constant,Morr-Boers OU red noise,N1,585,15,0.12478632478632479,0.049483556366247766,0.2000890932064018
+first,constant,Morr-Boers OU red noise,worst,585,15,0.0,0.0,0.0
+first,constant,Time-varying OU (lambda only),N1,585,15,0.02905982905982906,0.01606051143476693,0.04205914668489119
+first,constant,Time-varying OU (lambda only),worst,585,15,0.0,0.0,0.0
+first,constant,Time-varying fGn (H only),N1,585,15,0.0905982905982906,0.057572487505825824,0.12362409369075536
+first,constant,Time-varying fGn (H only),worst,585,15,0.05641025641025641,0.02946854875635683,0.08335196406415599
+first,constant,MemTip full (adaptive),N1,585,15,0.0547008547008547,0.03471554480799835,0.07468616459371105
+first,constant,MemTip full (adaptive),worst,585,15,0.02735042735042735,0.01600772277973933,0.03869313192111537
+first,slowing,Rolling variance,N1,500,5,1.0,1.0,1.0
+first,slowing,Rolling variance,worst,500,5,0.002,0.0,0.007552890210395598
+first,slowing,Lag-1 autocorrelation,N1,500,5,1.0,1.0,1.0
+first,slowing,Lag-1 autocorrelation,worst,500,5,0.022,0.005810682152912933,0.03818931784708707
+first,slowing,DFA exponent (Livina-Lenton),N1,500,5,0.962,0.9458106821529129,0.9781893178470871
+first,slowing,DFA exponent (Livina-Lenton),worst,500,5,0.148,0.10932859454451774,0.18667140545548225
+first,slowing,PS exponent (Prettyman),N1,500,5,0.438,0.34126170370260467,0.5347382962973953
+first,slowing,PS exponent (Prettyman),worst,500,5,0.138,0.09932859454451776,0.17667140545548227
+first,slowing,Morr-Boers OU red noise,N1,500,5,0.996,0.9891991261934174,1.0
+first,slowing,Morr-Boers OU red noise,worst,500,5,0.128,0.09354522234848656,0.16245477765151345
+first,slowing,Time-varying OU (lambda only),N1,500,5,0.992,0.9758106821529129,1.0
+first,slowing,Time-varying OU (lambda only),worst,500,5,0.284,0.25045208615073333,0.3175479138492666
+first,slowing,Time-varying fGn (H only),N1,500,5,0.15,0.10976548796546512,0.19023451203453487
+first,slowing,Time-varying fGn (H only),worst,500,5,0.094,0.05226087785527874,0.13573912214472125
+first,slowing,MemTip full (adaptive),N1,500,5,0.744,0.6803230925368937,0.8076769074631063
+first,slowing,MemTip full (adaptive),worst,500,5,0.632,0.5886305410339125,0.6753694589660875
+first,speeding,Rolling variance,N1,500,5,0.0,0.0,0.0
+first,speeding,Rolling variance,worst,500,5,0.0,0.0,0.0
+first,speeding,Lag-1 autocorrelation,N1,500,5,0.0,0.0,0.0
+first,speeding,Lag-1 autocorrelation,worst,500,5,0.0,0.0,0.0
+first,speeding,DFA exponent (Livina-Lenton),N1,500,5,0.0,0.0,0.0
+first,speeding,DFA exponent (Livina-Lenton),worst,500,5,0.0,0.0,0.0
+first,speeding,PS exponent (Prettyman),N1,500,5,0.002,0.0,0.007552890210395597
+first,speeding,PS exponent (Prettyman),worst,500,5,0.0,0.0,0.0
+first,speeding,Morr-Boers OU red noise,N1,500,5,0.0,0.0,0.0
+first,speeding,Morr-Boers OU red noise,worst,500,5,0.0,0.0,0.0
+first,speeding,Time-varying OU (lambda only),N1,500,5,0.0,0.0,0.0
+first,speeding,Time-varying OU (lambda only),worst,500,5,0.0,0.0,0.0
+first,speeding,Time-varying fGn (H only),N1,500,5,0.08,0.03271884357980151,0.1272811564201985
+first,speeding,Time-varying fGn (H only),worst,500,5,0.036,0.0024520861507333763,0.06954791384926662
+first,speeding,MemTip full (adaptive),N1,500,5,0.0,0.0,0.0
+first,speeding,MemTip full (adaptive),worst,500,5,0.0,0.0,0.0
+second,memory,Rolling variance,N1,465,15,0.9182795698924732,0.8905500472645983,0.946009092520348
+second,memory,Rolling variance,worst,465,15,0.0,0.0,0.0
+second,memory,Lag-1 autocorrelation,N1,465,15,0.967741935483871,0.9415918332188475,0.9938920377488945
+second,memory,Lag-1 autocorrelation,worst,465,15,0.015053763440860216,0.0,0.0314077436788416
+second,memory,DFA exponent (Livina-Lenton),N1,465,15,0.7677419354838709,0.7254681834541379,0.810015687513604
+second,memory,DFA exponent (Livina-Lenton),worst,465,15,0.043010752688172046,0.02313361671056601,0.06288788866577807
+second,memory,PS exponent (Prettyman),N1,465,15,0.210752688172043,0.1645295108460284,0.2569758654980576
+second,memory,PS exponent (Prettyman),worst,465,15,0.04086021505376344,0.02008591956011625,0.061634510547410634
+second,memory,Morr-Boers OU red noise,N1,465,15,0.9698924731182795,0.9502460273830846,0.9895389188534744
+second,memory,Morr-Boers OU red noise,worst,465,15,0.3053763440860215,0.13167106520990102,0.47908162296214196
+second,memory,Time-varying OU (lambda only),N1,465,15,0.6537634408602151,0.38858656127413105,0.9189403204462991
+second,memory,Time-varying OU (lambda only),worst,465,15,0.02795698924731183,0.004697930603145686,0.051216047891477975
+second,memory,Time-varying fGn (H only),N1,465,15,0.04516129032258064,0.015117110187619989,0.07520547045754129
+second,memory,Time-varying fGn (H only),worst,465,15,0.03225806451612903,0.010906595425826986,0.05360953360643107
+second,memory,MemTip full (adaptive),N1,465,15,0.08387096774193549,0.052345901422500264,0.11539603406137072
+second,memory,MemTip full (adaptive),worst,465,15,0.04516129032258064,0.020078993366490473,0.0702435872786708
+second,slowing,Rolling variance,N1,330,5,1.0,1.0,1.0
+second,slowing,Rolling variance,worst,330,5,0.00909090909090909,0.0,0.019395263343306927
+second,slowing,Lag-1 autocorrelation,N1,330,5,0.996969696969697,0.9885562269539461,1.0
+second,slowing,Lag-1 autocorrelation,worst,330,5,0.006060606060606061,0.0,0.022887546092107875
+second,slowing,DFA exponent (Livina-Lenton),N1,330,5,0.9727272727272728,0.956987111610855,0.9884674338436905
+second,slowing,DFA exponent (Livina-Lenton),worst,330,5,0.16666666666666666,0.13692055815943088,0.19641277517390243
+second,slowing,PS exponent (Prettyman),N1,330,5,0.49393939393939396,0.4467189105901408,0.5411598772886471
+second,slowing,PS exponent (Prettyman),worst,330,5,0.15757575757575756,0.0687349321394062,0.24641658301210895
+second,slowing,Morr-Boers OU red noise,N1,330,5,0.996969696969697,0.9885562269539461,1.0
+second,slowing,Morr-Boers OU red noise,worst,330,5,0.11515151515151516,0.06260941174356582,0.1676936185594645
+second,slowing,Time-varying OU (lambda only),N1,330,5,0.9939393939393939,0.9836350396869961,1.0
+second,slowing,Time-varying OU (lambda only),worst,330,5,0.296969696969697,0.2365916910250164,0.35734770291437756
+second,slowing,Time-varying fGn (H only),N1,330,5,0.12424242424242424,0.07554594589800004,0.17293890258684844
+second,slowing,Time-varying fGn (H only),worst,330,5,0.08484848484848485,0.034018312349596035,0.13567865734737367
+second,slowing,MemTip full (adaptive),N1,330,5,0.7272727272727273,0.6485719216906387,0.8059735328548159
+second,slowing,MemTip full (adaptive),worst,330,5,0.6181818181818182,0.5580976242286417,0.6782660121349946
+second,"slowing, memory falls",Rolling variance,N1,330,5,0.39090909090909093,0.291894308364904,0.48992387345327787
+second,"slowing, memory falls",Rolling variance,worst,330,5,0.0,0.0,0.0
+second,"slowing, memory falls",Lag-1 autocorrelation,N1,330,5,0.051515151515151514,0.022983686540175116,0.08004661649012791
+second,"slowing, memory falls",Lag-1 autocorrelation,worst,330,5,0.0,0.0,0.0
+second,"slowing, memory falls",DFA exponent (Livina-Lenton),N1,330,5,0.3242424242424242,0.3074154842109224,0.34106936427392603
+second,"slowing, memory falls",DFA exponent (Livina-Lenton),worst,330,5,0.0,0.0,0.0
+second,"slowing, memory falls",PS exponent (Prettyman),N1,330,5,0.20303030303030303,0.1131990253010115,0.29286158075959456
+second,"slowing, memory falls",PS exponent (Prettyman),worst,330,5,0.04242424242424243,0.00623653957424266,0.0786119452742422
+second,"slowing, memory falls",Morr-Boers OU red noise,N1,330,5,0.7363636363636363,0.6558840569034188,0.8168432158238539
+second,"slowing, memory falls",Morr-Boers OU red noise,worst,330,5,0.06363636363636363,0.027448660786363863,0.0998240664863634
+second,"slowing, memory falls",Time-varying OU (lambda only),N1,330,5,0.06666666666666667,0.029993201103498908,0.10334013222983443
+second,"slowing, memory falls",Time-varying OU (lambda only),worst,330,5,0.0,0.0,0.0
+second,"slowing, memory falls",Time-varying fGn (H only),N1,330,5,0.02727272727272727,0.01153256615630955,0.04301288838914499
+second,"slowing, memory falls",Time-varying fGn (H only),worst,330,5,0.021212121212121213,0.010907766959723382,0.03151647546451904
+second,"slowing, memory falls",MemTip full (adaptive),N1,330,5,0.6575757575757576,0.5738627878943037,0.7412887272572115
+second,"slowing, memory falls",MemTip full (adaptive),worst,330,5,0.49393939393939396,0.42532962227788074,0.5625491656009072
+second,"slowing, memory rises",Rolling variance,N1,330,5,1.0,1.0,1.0
+second,"slowing, memory rises",Rolling variance,worst,330,5,0.37575757575757573,0.2944031925597089,0.45711195895544254
+second,"slowing, memory rises",Lag-1 autocorrelation,N1,330,5,1.0,1.0,1.0
+second,"slowing, memory rises",Lag-1 autocorrelation,worst,330,5,0.10909090909090909,0.04474023740989659,0.17344158077192157
+second,"slowing, memory rises",DFA exponent (Livina-Lenton),N1,330,5,1.0,1.0,1.0
+second,"slowing, memory rises",DFA exponent (Livina-Lenton),worst,330,5,0.703030303030303,0.6640186474556199,0.7420419586049861
+second,"slowing, memory rises",PS exponent (Prettyman),N1,330,5,0.7363636363636363,0.6389706796747879,0.8337565930524847
+second,"slowing, memory rises",PS exponent (Prettyman),worst,330,5,0.3787878787878788,0.3122735580996148,0.44530219947614275
+second,"slowing, memory rises",Morr-Boers OU red noise,N1,330,5,1.0,1.0,1.0
+second,"slowing, memory rises",Morr-Boers OU red noise,worst,330,5,0.996969696969697,0.9885562269539461,1.0
+second,"slowing, memory rises",Time-varying OU (lambda only),N1,330,5,0.3939393939393939,0.34981878495772484,0.438060002921063
+second,"slowing, memory rises",Time-varying OU (lambda only),worst,330,5,0.3393939393939394,0.29217345604468625,0.3866144227431926
+second,"slowing, memory rises",Time-varying fGn (H only),N1,330,5,0.1393939393939394,0.055892633691363436,0.22289524509651537
+second,"slowing, memory rises",Time-varying fGn (H only),worst,330,5,0.09696969696969697,0.0411610505153944,0.15277834342399954
+second,"slowing, memory rises",MemTip full (adaptive),N1,330,5,0.8696969696969697,0.8206384307664029,0.9187555086275366
+second,"slowing, memory rises",MemTip full (adaptive),worst,330,5,0.7696969696969697,0.7451677002316862,0.7942262391622531
+second,unchanged,Rolling variance,N1,465,15,0.07526881720430108,0.04532596680194666,0.1052116676066555
+second,unchanged,Rolling variance,worst,465,15,0.0,0.0,0.0
+second,unchanged,Lag-1 autocorrelation,N1,465,15,0.047311827956989246,0.022169018736944154,0.07245463717703433
+second,unchanged,Lag-1 autocorrelation,worst,465,15,0.0,0.0,0.0
+second,unchanged,DFA exponent (Livina-Lenton),N1,465,15,0.04946236559139785,0.028253717295244337,0.07067101388755136
+second,unchanged,DFA exponent (Livina-Lenton),worst,465,15,0.0,0.0,0.0
+second,unchanged,PS exponent (Prettyman),N1,465,15,0.043010752688172046,0.018980467055290155,0.06704103832105393
+second,unchanged,PS exponent (Prettyman),worst,465,15,0.002150537634408602,0.0,0.006762982124552532
+second,unchanged,Morr-Boers OU red noise,N1,465,15,0.14193548387096774,0.060687602889932274,0.2231833648520032
+second,unchanged,Morr-Boers OU red noise,worst,465,15,0.002150537634408602,0.0,0.006762982124552532
+second,unchanged,Time-varying OU (lambda only),N1,465,15,0.03655913978494624,0.013300081140780098,0.059818198429112374
+second,unchanged,Time-varying OU (lambda only),worst,465,15,0.0,0.0,0.0
+second,unchanged,Time-varying fGn (H only),N1,465,15,0.060215053763440864,0.03599579836109267,0.08443430916578906
+second,unchanged,Time-varying fGn (H only),worst,465,15,0.03225806451612903,0.012002282401317687,0.05251384663094037
+second,unchanged,MemTip full (adaptive),N1,465,15,0.05161290322580645,0.03535210881894577,0.06787369763266712
+second,unchanged,MemTip full (adaptive),worst,465,15,0.023655913978494623,0.011084509368472077,0.03622731858851717
+third,color 0.25,Rolling variance,N1,465,15,0.9548387096774194,0.9306822799461433,0.9789951394086954
+third,color 0.25,Rolling variance,worst,465,15,0.002150537634408602,0.0,0.006762982124552532
+third,color 0.25,Lag-1 autocorrelation,N1,465,15,0.9763440860215054,0.9525042680072753,1.0
+third,color 0.25,Lag-1 autocorrelation,worst,465,15,0.002150537634408602,0.0,0.006762982124552532
+third,color 0.25,DFA exponent (Livina-Lenton),N1,465,15,0.6365591397849463,0.4888682844526348,0.7842499951172577
+third,color 0.25,DFA exponent (Livina-Lenton),worst,465,15,0.04086021505376344,0.008856744065982587,0.0728636860415443
+third,color 0.25,PS exponent (Prettyman),N1,465,15,0.24516129032258063,0.13952005553686952,0.35080252510829174
+third,color 0.25,PS exponent (Prettyman),worst,465,15,0.05591397849462366,0.009888477814895831,0.10193947917435148
+third,color 0.25,Morr-Boers OU red noise,N1,465,15,0.44516129032258067,0.3527807103886985,0.5375418702564628
+third,color 0.25,Morr-Boers OU red noise,worst,465,15,0.053763440860215055,0.0038417761912839174,0.1036851055291462
+third,color 0.25,Time-varying OU (lambda only),N1,465,15,0.6494623655913978,0.38580269962381064,0.913122031558985
+third,color 0.25,Time-varying OU (lambda only),worst,465,15,0.012903225806451613,0.0038445646572230884,0.02196188695568014
+third,color 0.25,Time-varying fGn (H only),N1,465,15,0.04516129032258064,0.026304183407546824,0.06401839723761446
+third,color 0.25,Time-varying fGn (H only),worst,465,15,0.025806451612903226,0.00899428803902742,0.042618615186779035
+third,color 0.25,MemTip full (adaptive),N1,465,15,0.3634408602150538,0.20345199754956392,0.5234297228805437
+third,color 0.25,MemTip full (adaptive),worst,465,15,0.32688172043010755,0.16041327400576408,0.493350166854451
+third,color 0.5,Rolling variance,N1,465,15,0.9505376344086022,0.907374560112119,0.9937007087050853
+third,color 0.5,Rolling variance,worst,465,15,0.0,0.0,0.0
+third,color 0.5,Lag-1 autocorrelation,N1,465,15,0.8924731182795699,0.8034944305624807,0.981451805996659
+third,color 0.5,Lag-1 autocorrelation,worst,465,15,0.06236559139784946,0.006497047261540531,0.11823413553415839
+third,color 0.5,DFA exponent (Livina-Lenton),N1,465,15,0.9376344086021505,0.8997593658384989,0.9755094513658021
+third,color 0.5,DFA exponent (Livina-Lenton),worst,465,15,0.17634408602150536,0.11488052805059842,0.2378076439924123
+third,color 0.5,PS exponent (Prettyman),N1,465,15,0.3827956989247312,0.27976149371522374,0.48582990413423865
+third,color 0.5,PS exponent (Prettyman),worst,465,15,0.13978494623655913,0.0826257169008585,0.19694417557225974
+third,color 0.5,Morr-Boers OU red noise,N1,465,15,0.6086021505376344,0.5614030068104966,0.6558012942647723
+third,color 0.5,Morr-Boers OU red noise,worst,465,15,0.06451612903225806,0.015827288339205596,0.11320496972531052
+third,color 0.5,Time-varying OU (lambda only),N1,465,15,0.3720430107526882,0.11583724387093047,0.6282487776344459
+third,color 0.5,Time-varying OU (lambda only),worst,465,15,0.08387096774193549,0.014421232264516803,0.15332070321935418
+third,color 0.5,Time-varying fGn (H only),N1,465,15,0.023655913978494623,0.009386059841177434,0.03792576811581181
+third,color 0.5,Time-varying fGn (H only),worst,465,15,0.012903225806451613,0.0038445646572230884,0.02196188695568014
+third,color 0.5,MemTip full (adaptive),N1,465,15,0.546236559139785,0.3522473679200424,0.7402257503595275
+third,color 0.5,MemTip full (adaptive),worst,465,15,0.47956989247311826,0.2648982396700672,0.6942415452761693
+third,order falls,Rolling variance,N1,465,15,0.0,0.0,0.0
+third,order falls,Rolling variance,worst,465,15,0.0,0.0,0.0
+third,order falls,Lag-1 autocorrelation,N1,465,15,0.0,0.0,0.0
+third,order falls,Lag-1 autocorrelation,worst,465,15,0.0,0.0,0.0
+third,order falls,DFA exponent (Livina-Lenton),N1,465,15,0.0,0.0,0.0
+third,order falls,DFA exponent (Livina-Lenton),worst,465,15,0.0,0.0,0.0
+third,order falls,PS exponent (Prettyman),N1,465,15,0.010752688172043012,0.0,0.026825490198385628
+third,order falls,PS exponent (Prettyman),worst,465,15,0.0,0.0,0.0
+third,order falls,Morr-Boers OU red noise,N1,465,15,0.0,0.0,0.0
+third,order falls,Morr-Boers OU red noise,worst,465,15,0.0,0.0,0.0
+third,order falls,Time-varying OU (lambda only),N1,465,15,0.0,0.0,0.0
+third,order falls,Time-varying OU (lambda only),worst,465,15,0.0,0.0,0.0
+third,order falls,Time-varying fGn (H only),N1,465,15,0.1010752688172043,0.0759324595971592,0.12621807803724938
+third,order falls,Time-varying fGn (H only),worst,465,15,0.043010752688172046,0.024315512346287486,0.06170599303005661
+third,order falls,MemTip full (adaptive),N1,465,15,0.043010752688172046,0.02693795066182943,0.059083554714514666
+third,order falls,MemTip full (adaptive),worst,465,15,0.023655913978494623,0.011084509368472077,0.03622731858851717
+third,order rises,Rolling variance,N1,465,15,0.9741935483870968,0.9587967850647832,0.9895903117094105
+third,order rises,Rolling variance,worst,465,15,0.002150537634408602,0.0,0.006762982124552532
+third,order rises,Lag-1 autocorrelation,N1,465,15,0.9827956989247312,0.9713638530575911,0.9942275447918713
+third,order rises,Lag-1 autocorrelation,worst,465,15,0.002150537634408602,0.0,0.006762982124552532
+third,order rises,DFA exponent (Livina-Lenton),N1,465,15,0.7032258064516129,0.629200537168646,0.7772510757345799
+third,order rises,DFA exponent (Livina-Lenton),worst,465,15,0.034408602150537634,0.01723869290316148,0.05157851139791379
+third,order rises,PS exponent (Prettyman),N1,465,15,0.17204301075268819,0.11774699031259211,0.22633903119278426
+third,order rises,PS exponent (Prettyman),worst,465,15,0.025806451612903226,0.007689129314446177,0.04392377391136028
+third,order rises,Morr-Boers OU red noise,N1,465,15,0.9139784946236559,0.859264270158141,0.9686927190891708
+third,order rises,Morr-Boers OU red noise,worst,465,15,0.008602150537634409,0.0,0.021173555147656953
+third,order rises,Time-varying OU (lambda only),N1,465,15,0.989247311827957,0.9805306110729491,0.9979640125829649
+third,order rises,Time-varying OU (lambda only),worst,465,15,0.3827956989247312,0.2993153683992601,0.4662760294502023
+third,order rises,Time-varying fGn (H only),N1,465,15,0.17849462365591398,0.13377531515927066,0.2232139321525573
+third,order rises,Time-varying fGn (H only),worst,465,15,0.09247311827956989,0.05376468513028808,0.13118155142885168
+third,order rises,MemTip full (adaptive),N1,465,15,0.0967741935483871,0.0636966398668662,0.129851747229908
+third,order rises,MemTip full (adaptive),worst,465,15,0.043010752688172046,0.024315512346287486,0.06170599303005661
