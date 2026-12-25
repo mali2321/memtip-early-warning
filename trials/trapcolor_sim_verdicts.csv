@@ -1,0 +1,81 @@
+arm,power,verdict,share
+color 0.25,all powers,Stability-loss warning,0.3
+color 0.25,all powers,Mixed mechanism,0.06666666666666667
+color 0.25,all powers,Memory-driven change,0.43333333333333335
+color 0.25,all powers,Stable,0.0
+color 0.25,all powers,Unidentifiable,0.2
+color 0.25,9.2 mW,Stability-loss warning,0.2
+color 0.25,9.2 mW,Mixed mechanism,0.0
+color 0.25,9.2 mW,Memory-driven change,0.7
+color 0.25,9.2 mW,Stable,0.0
+color 0.25,9.2 mW,Unidentifiable,0.1
+color 0.25,6.0 mW,Stability-loss warning,0.6
+color 0.25,6.0 mW,Mixed mechanism,0.1
+color 0.25,6.0 mW,Memory-driven change,0.0
+color 0.25,6.0 mW,Stable,0.0
+color 0.25,6.0 mW,Unidentifiable,0.3
+color 0.25,2.3 mW,Stability-loss warning,0.1
+color 0.25,2.3 mW,Mixed mechanism,0.1
+color 0.25,2.3 mW,Memory-driven change,0.6
+color 0.25,2.3 mW,Stable,0.0
+color 0.25,2.3 mW,Unidentifiable,0.2
+color 0.5,all powers,Stability-loss warning,0.3333333333333333
+color 0.5,all powers,Mixed mechanism,0.2
+color 0.5,all powers,Memory-driven change,0.16666666666666666
+color 0.5,all powers,Stable,0.06666666666666667
+color 0.5,all powers,Unidentifiable,0.23333333333333334
+color 0.5,9.2 mW,Stability-loss warning,0.8
+color 0.5,9.2 mW,Mixed mechanism,0.0
+color 0.5,9.2 mW,Memory-driven change,0.0
+color 0.5,9.2 mW,Stable,0.0
+color 0.5,9.2 mW,Unidentifiable,0.2
+color 0.5,6.0 mW,Stability-loss warning,0.2
+color 0.5,6.0 mW,Mixed mechanism,0.2
+color 0.5,6.0 mW,Memory-driven change,0.3
+color 0.5,6.0 mW,Stable,0.2
+color 0.5,6.0 mW,Unidentifiable,0.1
+color 0.5,2.3 mW,Stability-loss warning,0.0
+color 0.5,2.3 mW,Mixed mechanism,0.4
+color 0.5,2.3 mW,Memory-driven change,0.2
+color 0.5,2.3 mW,Stable,0.0
+color 0.5,2.3 mW,Unidentifiable,0.4
+order falls,all powers,Stability-loss warning,0.03333333333333333
+order falls,all powers,Mixed mechanism,0.06666666666666667
+order falls,all powers,Memory-driven change,0.3
+order falls,all powers,Stable,0.4666666666666667
+order falls,all powers,Unidentifiable,0.13333333333333333
+order falls,9.2 mW,Stability-loss warning,0.0
+order falls,9.2 mW,Mixed mechanism,0.1
+order falls,9.2 mW,Memory-driven change,0.3
+order falls,9.2 mW,Stable,0.6
+order falls,9.2 mW,Unidentifiable,0.0
+order falls,6.0 mW,Stability-loss warning,0.0
+order falls,6.0 mW,Mixed mechanism,0.1
+order falls,6.0 mW,Memory-driven change,0.2
+order falls,6.0 mW,Stable,0.5
+order falls,6.0 mW,Unidentifiable,0.2
+order falls,2.3 mW,Stability-loss warning,0.1
+order falls,2.3 mW,Mixed mechanism,0.0
+order falls,2.3 mW,Memory-driven change,0.4
+order falls,2.3 mW,Stable,0.3
+order falls,2.3 mW,Unidentifiable,0.2
+order rises,all powers,Stability-loss warning,0.16666666666666666
+order rises,all powers,Mixed mechanism,0.0
+order rises,all powers,Memory-driven change,0.16666666666666666
+order rises,all powers,Stable,0.5666666666666667
+order rises,all powers,Unidentifiable,0.1
+order rises,9.2 mW,Stability-loss warning,0.0
+order rises,9.2 mW,Mixed mechanism,0.0
+order rises,9.2 mW,Memory-driven change,0.1
+order rises,9.2 mW,Stable,0.9
+order rises,9.2 mW,Unidentifiable,0.0
+order rises,6.0 mW,Stability-loss warning,0.2
+order rises,6.0 mW,Mixed mechanism,0.0
+order rises,6.0 mW,Memory-driven change,0.1
+order rises,6.0 mW,Stable,0.7
+order rises,6.0 mW,Unidentifiable,0.0
+order rises,2.3 mW,Stability-loss warning,0.3
+order rises,2.3 mW,Mixed mechanism,0.0
+order rises,2.3 mW,Memory-driven change,0.3
+order rises,2.3 mW,Stable,0.1
+order rises,2.3 mW,Unidentifiable,0.3

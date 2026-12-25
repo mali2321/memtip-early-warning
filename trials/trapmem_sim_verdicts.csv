@@ -1,0 +1,56 @@
+n,arm,verdict,share
+3600,unchanged 9.2 mW,Stability-loss warning,0.04
+3600,unchanged 9.2 mW,Mixed mechanism,0.0
+3600,unchanged 9.2 mW,Memory-driven change,0.0
+3600,unchanged 9.2 mW,Stable,0.96
+3600,unchanged 9.2 mW,Unidentifiable,0.0
+3600,memory 9.2 mW,Stability-loss warning,0.14
+3600,memory 9.2 mW,Mixed mechanism,0.02
+3600,memory 9.2 mW,Memory-driven change,0.48
+3600,memory 9.2 mW,Stable,0.3
+3600,memory 9.2 mW,Unidentifiable,0.06
+3600,unchanged 6.0 mW,Stability-loss warning,0.04
+3600,unchanged 6.0 mW,Mixed mechanism,0.02
+3600,unchanged 6.0 mW,Memory-driven change,0.04
+3600,unchanged 6.0 mW,Stable,0.88
+3600,unchanged 6.0 mW,Unidentifiable,0.02
+3600,memory 6.0 mW,Stability-loss warning,0.08
+3600,memory 6.0 mW,Mixed mechanism,0.0
+3600,memory 6.0 mW,Memory-driven change,0.56
+3600,memory 6.0 mW,Stable,0.32
+3600,memory 6.0 mW,Unidentifiable,0.04
+3600,unchanged 2.3 mW,Stability-loss warning,0.04
+3600,unchanged 2.3 mW,Mixed mechanism,0.0
+3600,unchanged 2.3 mW,Memory-driven change,0.0
+3600,unchanged 2.3 mW,Stable,0.64
+3600,unchanged 2.3 mW,Unidentifiable,0.32
+3600,memory 2.3 mW,Stability-loss warning,0.02
+3600,memory 2.3 mW,Mixed mechanism,0.02
+3600,memory 2.3 mW,Memory-driven change,0.42
+3600,memory 2.3 mW,Stable,0.0
+3600,memory 2.3 mW,Unidentifiable,0.54
+3600,slowing,Stability-loss warning,0.84
+3600,slowing,Mixed mechanism,0.0
+3600,slowing,Memory-driven change,0.04
+3600,slowing,Stable,0.08
+3600,slowing,Unidentifiable,0.04
+3600,"slowing, memory rises",Stability-loss warning,0.18
+3600,"slowing, memory rises",Mixed mechanism,0.7
+3600,"slowing, memory rises",Memory-driven change,0.08
+3600,"slowing, memory rises",Stable,0.0
+3600,"slowing, memory rises",Unidentifiable,0.04
+3600,"slowing, memory falls",Stability-loss warning,0.02
+3600,"slowing, memory falls",Mixed mechanism,0.64
+3600,"slowing, memory falls",Memory-driven change,0.08
+3600,"slowing, memory falls",Stable,0.18
+3600,"slowing, memory falls",Unidentifiable,0.08
+3600,"unchanged, all powers",Stability-loss warning,0.04
+3600,"unchanged, all powers",Mixed mechanism,0.006666666666666667
+3600,"unchanged, all powers",Memory-driven change,0.013333333333333334
+3600,"unchanged, all powers",Stable,0.8266666666666667
+3600,"unchanged, all powers",Unidentifiable,0.11333333333333333
+3600,"memory, all powers",Stability-loss warning,0.08
+3600,"memory, all powers",Mixed mechanism,0.013333333333333334
+3600,"memory, all powers",Memory-driven change,0.4866666666666667
+3600,"memory, all powers",Stable,0.20666666666666667
+3600,"memory, all powers",Unidentifiable,0.21333333333333335

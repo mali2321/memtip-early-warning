@@ -93,6 +93,7 @@ tables in this package, as does `bash run_robustness.sh --summary`. The other st
 | `PROTOCOL_optical_trap.md`, `optical_trap_control.py`, `make_trap_figure.py` | optical-trap positive control: protocol, analysis, Fig. 5 (both controls) and Tables S30-S33 |
 | `PROTOCOL_optical_trap_memory.md`, `optical_trap_memory.py` | same recordings with the memory of the measured force changed at fixed stiffness: protocol and analysis (Tables S34, S35) |
 | `PROTOCOL_optical_trap_color.md`, `optical_trap_color.py` | same recordings with kinds of memory that MemTip does not model: protocol and analysis (Table III, Tables S36, S37) |
+| `trials/` | trials on simulated data made before the trap protocols were fixed |
 | `viscoelastic_spectrum.py` | spectrum of the open recording in a viscoelastic fluid: not described by the fractional model (Limitations) |
 | `check_corollary2_drift.py` | Corollary 2 when H itself drifts, and the effect of the assumed amplitude law |
 | `check_independence.py` | linear independence of the matrices in Theorem 3 at n = 6 (Lemma 2; needs mpmath) |

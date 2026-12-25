@@ -1,0 +1,111 @@
+n,arm,calibration,block,records,alarm
+3600,unchanged 9.2 mW,N1,1,10,0.1
+3600,unchanged 9.2 mW,N1,2,10,0.0
+3600,unchanged 9.2 mW,N1,3,10,0.0
+3600,unchanged 9.2 mW,N1,4,10,0.0
+3600,unchanged 9.2 mW,N1,5,10,0.1
+3600,unchanged 9.2 mW,worst,1,10,0.0
+3600,unchanged 9.2 mW,worst,2,10,0.0
+3600,unchanged 9.2 mW,worst,3,10,0.0
+3600,unchanged 9.2 mW,worst,4,10,0.0
+3600,unchanged 9.2 mW,worst,5,10,0.0
+3600,memory 9.2 mW,N1,1,10,0.1
+3600,memory 9.2 mW,N1,2,10,0.1
+3600,memory 9.2 mW,N1,3,10,0.1
+3600,memory 9.2 mW,N1,4,10,0.3
+3600,memory 9.2 mW,N1,5,10,0.2
+3600,memory 9.2 mW,worst,1,10,0.1
+3600,memory 9.2 mW,worst,2,10,0.1
+3600,memory 9.2 mW,worst,3,10,0.1
+3600,memory 9.2 mW,worst,4,10,0.1
+3600,memory 9.2 mW,worst,5,10,0.0
+3600,unchanged 6.0 mW,N1,1,10,0.2
+3600,unchanged 6.0 mW,N1,2,10,0.0
+3600,unchanged 6.0 mW,N1,3,10,0.0
+3600,unchanged 6.0 mW,N1,4,10,0.0
+3600,unchanged 6.0 mW,N1,5,10,0.1
+3600,unchanged 6.0 mW,worst,1,10,0.2
+3600,unchanged 6.0 mW,worst,2,10,0.0
+3600,unchanged 6.0 mW,worst,3,10,0.0
+3600,unchanged 6.0 mW,worst,4,10,0.0
+3600,unchanged 6.0 mW,worst,5,10,0.1
+3600,memory 6.0 mW,N1,1,10,0.0
+3600,memory 6.0 mW,N1,2,10,0.1
+3600,memory 6.0 mW,N1,3,10,0.0
+3600,memory 6.0 mW,N1,4,10,0.1
+3600,memory 6.0 mW,N1,5,10,0.2
+3600,memory 6.0 mW,worst,1,10,0.0
+3600,memory 6.0 mW,worst,2,10,0.1
+3600,memory 6.0 mW,worst,3,10,0.0
+3600,memory 6.0 mW,worst,4,10,0.0
+3600,memory 6.0 mW,worst,5,10,0.1
+3600,unchanged 2.3 mW,N1,1,10,0.1
+3600,unchanged 2.3 mW,N1,2,10,0.0
+3600,unchanged 2.3 mW,N1,3,10,0.0
+3600,unchanged 2.3 mW,N1,4,10,0.1
+3600,unchanged 2.3 mW,N1,5,10,0.0
+3600,unchanged 2.3 mW,worst,1,10,0.1
+3600,unchanged 2.3 mW,worst,2,10,0.0
+3600,unchanged 2.3 mW,worst,3,10,0.0
+3600,unchanged 2.3 mW,worst,4,10,0.0
+3600,unchanged 2.3 mW,worst,5,10,0.0
+3600,memory 2.3 mW,N1,1,10,0.1
+3600,memory 2.3 mW,N1,2,10,0.1
+3600,memory 2.3 mW,N1,3,10,0.0
+3600,memory 2.3 mW,N1,4,10,0.0
+3600,memory 2.3 mW,N1,5,10,0.0
+3600,memory 2.3 mW,worst,1,10,0.1
+3600,memory 2.3 mW,worst,2,10,0.0
+3600,memory 2.3 mW,worst,3,10,0.0
+3600,memory 2.3 mW,worst,4,10,0.0
+3600,memory 2.3 mW,worst,5,10,0.0
+3600,slowing,N1,1,10,0.7
+3600,slowing,N1,2,10,1.0
+3600,slowing,N1,3,10,0.9
+3600,slowing,N1,4,10,0.9
+3600,slowing,N1,5,10,0.7
+3600,slowing,worst,1,10,0.6
+3600,slowing,worst,2,10,0.7
+3600,slowing,worst,3,10,0.8
+3600,slowing,worst,4,10,0.8
+3600,slowing,worst,5,10,0.6
+3600,"slowing, memory rises",N1,1,10,1.0
+3600,"slowing, memory rises",N1,2,10,0.9
+3600,"slowing, memory rises",N1,3,10,0.8
+3600,"slowing, memory rises",N1,4,10,0.9
+3600,"slowing, memory rises",N1,5,10,0.8
+3600,"slowing, memory rises",worst,1,10,0.9
+3600,"slowing, memory rises",worst,2,10,0.8
+3600,"slowing, memory rises",worst,3,10,0.8
+3600,"slowing, memory rises",worst,4,10,0.9
+3600,"slowing, memory rises",worst,5,10,0.7
+3600,"slowing, memory falls",N1,1,10,0.7
+3600,"slowing, memory falls",N1,2,10,0.7
+3600,"slowing, memory falls",N1,3,10,0.8
+3600,"slowing, memory falls",N1,4,10,0.7
+3600,"slowing, memory falls",N1,5,10,0.4
+3600,"slowing, memory falls",worst,1,10,0.6
+3600,"slowing, memory falls",worst,2,10,0.5
+3600,"slowing, memory falls",worst,3,10,0.7
+3600,"slowing, memory falls",worst,4,10,0.5
+3600,"slowing, memory falls",worst,5,10,0.3
+3600,"unchanged, all powers",N1,1,30,0.13333333333333333
+3600,"unchanged, all powers",N1,2,30,0.0
+3600,"unchanged, all powers",N1,3,30,0.0
+3600,"unchanged, all powers",N1,4,30,0.03333333333333333
+3600,"unchanged, all powers",N1,5,30,0.06666666666666667
+3600,"unchanged, all powers",worst,1,30,0.1
+3600,"unchanged, all powers",worst,2,30,0.0
+3600,"unchanged, all powers",worst,3,30,0.0
+3600,"unchanged, all powers",worst,4,30,0.0
+3600,"unchanged, all powers",worst,5,30,0.03333333333333333
+3600,"memory, all powers",N1,1,30,0.06666666666666667
+3600,"memory, all powers",N1,2,30,0.1
+3600,"memory, all powers",N1,3,30,0.03333333333333333
+3600,"memory, all powers",N1,4,30,0.13333333333333333
+3600,"memory, all powers",N1,5,30,0.13333333333333333
+3600,"memory, all powers",worst,1,30,0.06666666666666667
+3600,"memory, all powers",worst,2,30,0.06666666666666667
+3600,"memory, all powers",worst,3,30,0.03333333333333333
+3600,"memory, all powers",worst,4,30,0.03333333333333333
+3600,"memory, all powers",worst,5,30,0.03333333333333333
