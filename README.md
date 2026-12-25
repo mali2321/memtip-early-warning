@@ -1,6 +1,6 @@
 # Memory or tipping point? Replication package
 
-Code and result tables for: M. A. BALCI, "Which kinds of memory can be told from critical slowing down in a short record?". Author: Mehmet Ali BALCI, Department of Mathematics, Faculty of Science,
+Code and result tables for: M. A. BALCI, "Limits on distinguishing memory from critical slowing down in short records". Author: Mehmet Ali BALCI, Department of Mathematics, Faculty of Science,
 Mugla Sitki Kocman University, Mugla, Turkiye (mehmetalibalci@mu.edu.tr, ORCID 0000-0003-1465-7153).
 The MIT license covers the code. The package contains derived scores, coded window identifiers, summary tables, figures and processed ice-core segments. It contains no raw clinical waveforms.
 
